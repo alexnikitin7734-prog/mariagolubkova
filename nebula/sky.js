@@ -99,7 +99,36 @@
   const rnd = (a, b) => a + Math.random() * (b - a);
   const gauss = () => (Math.random() + Math.random() + Math.random() - 1.5) / 1.5;
 
-  const d = await loadWorks();
+  const gate = document.getElementById('gate'), sndBtn = document.getElementById('snd');
+  const enterBtn = document.getElementById('enter'), silentBtn = document.getElementById('silent');
+  let ready = false, requested = false;
+  function reveal() {
+    gate.inert = true;
+    gate.classList.add('out');
+    introT = performance.now();
+  }
+  function enter(sound) {
+    if (requested) return;
+    requested = true;
+    if (sound) Snd.start(); else sndBtn.classList.add('muted');
+    if (ready) return reveal();
+    enterBtn.disabled = silentBtn.disabled = true;
+    gate.querySelector('p').textContent = en ? 'Loading the artworks…' : 'Загружаю работы…';
+  }
+  enterBtn.onclick = () => enter(true);
+  silentBtn.onclick = () => enter(false);
+
+  let d;
+  try {
+    d = await loadWorks();
+  } catch {
+    gate.querySelector('p').textContent = en ? 'Could not load the artworks.' : 'Не удалось загрузить работы.';
+    enterBtn.textContent = en ? 'Try again' : 'Попробовать ещё раз';
+    enterBtn.disabled = false;
+    silentBtn.hidden = true;
+    enterBtn.onclick = () => location.reload();
+    return;
+  }
   const works = d.sections.flatMap(s => s.works.map(w => ({...w, section: s.title})));
   const ARMS = 3, TW = 2.6;
   const stars = works.map((w, i) => {
@@ -460,13 +489,8 @@
   });
   document.querySelector('.dismiss').onclick = close;
   zoom.addEventListener('click', close);
-  const gate = document.getElementById('gate'), sndBtn = document.getElementById('snd');
-  const enter = sound => {
-    if (sound) Snd.start(); else sndBtn.classList.add('muted');
-    gate.inert = true; gate.classList.add('out'); introT = performance.now();
-  };
-  document.getElementById('enter').onclick = () => enter(true);
-  document.getElementById('silent').onclick = () => enter(false);
+  ready = true;
+  if (requested) reveal();
   sndBtn.onclick = () => sndBtn.classList.toggle('muted', !Snd.toggle());
   addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   requestAnimationFrame(frame);
