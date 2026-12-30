@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>House of Horrors — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/165335.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>House of Horrors<i></i></h1><p>Castle · Mystery · Novella · 2022 &nbsp;<span class="age">12+</span></p><p>There’s blood, but no body. Richard Castle and Detective Kate Beckett head to the House of Horrors to investigate.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt"><p>“This is going to be epic! Mwahahaha!” Castle’s face contorted horribly as he let out a villainous laugh. A couple of seconds later he choked and started coughing.</p>
+<p>“Dad, that evil laugh of yours is a health hazard!” Alexis scolded him.</p>
+<p>Richard Castle looked sheepish at this rebuke from his teenage daughter. He picked up a glass of water and took a long swallow to soothe his throat.</p>
+<p>“About the party, though…” Alexis returned to the subject at hand. “I was actually planning on going over to Kira’s…” Her voice trailed off and she peered guiltily up at her father from under her brows.</p>
+<p>“Kira’s?!” Rick forgot about the glass in his hand and nearly shattered it, bringing it down on the breakfast bar with a resounding clunk.</p>
+<p>“But Dad, I’m too old to go trick-or-treating…”</p>
+<p>“But it’s a tradition! You and me… and Grams…” He cast a helpless glance at his mother, Martha Rodgers, who was watching him sympathetically. “Costumes and scary movies on cable till all hours!”</p>
+<p>“Richard, darling… Alexis is a big girl now. It’s perfectly natural for her to have more fun with her friends,” Martha told her son.</p>
+<p>“But what about tradition?” he protested feebly. “We’ve got this year and next year, and then she’ll go off to college, and then she’ll start a family… This is the last year!” he cried, horrified by his own words as the fleeting nature of time suddenly hit him.</p>
+<p>“Dad, would it help if I promised to be a failure and move back home after college and live with you like Grams?”</p>
+<p>Richard grinned. Martha rolled her eyes.</p>
+<p>“No, honey.” He kissed his daughter’s forehead. “But I appreciate the thought.”</p>
+<p>* * *</p>
+<p>“Oh, the Westchester House of Horrors! Wow! This is so cool!”</p>
+<p>“You know it?” Beckett arched a skeptical eyebrow.</p>
+<p>“Oh, yeah! Of course!” Castle was as excited as a kid. “Picture this. An ancient mansion with a gruesome past…”</p>
+<p>“In Westchester?” Beckett inquired drily.</p>
+<p>“Oh, ye of little faith! Beckett, you can’t go through life being this suspicious of everything mysterious…”</p>
+<p>“Castle, I’m a police detective. Being suspicious is my job.”</p>
+<p>“Bo-ring!”</p>
+<p>“So what’s the deal with the house?” Kevin Ryan cut in. He and Detective Esposito were standing a little way from Kate Beckett and Castle, openly enjoying the sparring match.</p>
+<p>“Oh, I’m so glad you asked, Ryan.” Castle turned his attention to him. Kate barely resisted rolling her eyes. “Long, long ago, on the very edge of Westchester, in the little town of Mohegan Lake, there lived in a crumbling old house on the lakeshore a certain Mr. Bronheck. Now, there’d been all kinds of sinister rumors about Lake Mohegan for years…”</p>
+<p>“Ooooooh,” Ryan and Espo chorused, falling silent the instant Kate fixed them with a baleful stare.</p>
+<p>“But this story isn’t about the lake,” Castle continued smoothly, delighted to have a captive audience. “Old man Bronheck had been a recluse as long as anyone could remember. His wife left him when he was young, taking their two daughters with her. After that he turned mean. Played nasty little tricks on the neighborhood kids, wouldn’t give the boys their balls back… You know the type?” Castle asked rhetorically. Espo and Ryan nodded eagerly, their faces alight with anticipation. “Bronheck lived in this creepy old house that apparently hadn’t seen a lick of paint since the Great Depression. Kids used to dare each other to ring the bell to prove they had the guts…”</p>
+<p>“Castle, are you planning to finish this story today? We’ve got a ton of work to do.”</p>
+<p>“Aw, Beckett!” Espo protested. “You’re killing the mood!”</p>
+<p>“Yeah, a good horror story is all about atmosphere,” Ryan agreed.</p>
+<p>Kate made a face and pointedly walked over to the murder board, which so far had very little on it.</p>
+<p>Castle moved a little closer to the detectives and lowered his voice.</p>
+<p>“When Bronheck died at the age of a hundred and three, they found the bodies of his wife and daughters inside the walls of the house. Turns out they’d never left…”</p>
+<p>“I knew it!” Ryan slapped his thigh.</p>
+<p>“Sure you did,” Esposito snorted.</p>
+<p>“I did! I swear!” Ryan looked a little embarrassed.</p>
+<p>“Then some enterprising young guy bought the house and turned it into an attraction called Real Terror. I’ve always wanted to go,” Castle sighed dreamily.</p>
+<p>“So why haven’t you?” Kate asked.</p>
+<p>Castle spread his hands.</p>
+<p>“They’re booked solid for years.”</p>
+<p>“There’s a waiting list?” Esposito sounded incredulous.</p>
+<p>“And they wouldn’t make an exception for world-famous author Richard Castle?” Kate teased good-naturedly.</p>
+<p>“The owner’s a man of principle. The experience costs several thousand…”</p>
+<p>Espo whistled.</p>
+<p>“But it’s worth it!” Castle protested hotly. “Once a month a group of five people gets to go inside the mansion and live through some genuine horrors. The house has a YouTube channel…”</p>
+<p>“You pay several thousand dollars for somebody to scare you?” Kate asked in disbelief.</p>
+<p>“It’s all completely real!” Castle enthused. “You sign a waiver before you go in because they can actually hurt you!”</p>
+<p>“Ouch,” Ryan commented.</p>
+<p>“Now there’s a job,” Espo said wistfully.</p>
+<p>“Well, while you’re still employed here, how about getting to work?” Kate called them to order.</p>
+<p>Ryan and Espo sobered up instantly.</p>
+<p>“Ryan, find that YouTube channel and watch their videos. Espo, look into the guy who owns the attraction. I want to know everything about him.”</p>
+<p>“On it!” the detectives chorused as they left.</p>
+<p>“Much as I love this whole House of Horrors thing, I still don’t get why you’re interested in it.” Castle turned to Beckett.</p>
+<p>Kate sighed heavily.</p>
+<p>“Captain Montgomery assigned us this one for Interagency Cooperation Week. This year the Westchester PD decided to give us an actual case. Usually we send somebody up to Larchmont to work on their tan and they send somebody down here to collect Starbucks mugs. This time it’s different…”</p>
+<p>“So we have a case?” Castle brightened.</p>
+<p>“Almost…” Beckett qualified cryptically, looking a little embarrassed.</p>
+<p>“What does that mean?” he asked, puzzled.</p>
+<p>“We don’t have a body.”</p>
+<p>* * *</p>
+<p>“What do you think, Lanie?” Kate asked as she walked into the morgue, which doubled as the medical examiner’s office.</p>
+<p>“Hey, Kate. Castle. Well, you lose that much blood, there’s got to be a body somewhere. Nobody survives that.”</p>
+<p>“You’re sure it all came from one person?”</p>
+<p>“For that matter, are we sure it came from a person?” Castle put in, flipping through the photos. It earned him two disapproving looks.</p>
+<p>“Yes, I’m absolutely certain. The guys in Westchester sent samples. And yes, it’s human blood. Our victim’s a woman.”</p>
+<p>The photos in Castle’s hands showed the living room of a Victorian mansion. The entire floor was evenly coated in something reddish.</p>
+<p>“What happened?” Castle asked Beckett, shuffling through the pictures.</p>
+<p>She sighed.</p>
+<p>“A pizza delivery guy got the address wrong and brought an order to…” Kate faltered and reluctantly said the words. “The House of Horrors. He stood on the doorstep for a solid ten minutes. Nobody answered. It wasn’t until he got back in his car that he noticed his shoes and the bottom of his delivery bag were covered in something brown. He realized it wasn’t paint and called the cops. Nobody answered the door for them either, so they broke it down and found a floor awash in blood. It had already congealed. Nobody home. No body, either.”</p>
+<p>“A floor awash in blood…” Castle murmured thoughtfully. “I’ve got it! It was a ritual!”</p>
+<p>“What kind of ritual?” Ryan asked, coming into the morgue.</p>
+<p>“A sinister ritual sacrifice… To the glory of Satan… Or a demon summoning.”</p>
+<p>“Castle! Where are you getting this?” Beckett demanded.</p>
+<p>“Come on!” Castle counted off the points on his fingers. “A cursed house, a dead girl, gallons of blood and an attraction that scares people. Obviously the house is a front for a portal to the other side. All that human fear and terror builds up the energy needed to summon the Devil.” Castle looked at each of them in turn, deadly serious. “And now, with Halloween almost upon us, someone unimaginably evil performs a grisly, deadly ritual to open that portal…”</p>
+<p>Ryan gulped audibly, turning a shade paler.</p>
+<p>“Don’t you think you’re getting a few different cultures and religions all mixed up there, Castle?” Beckett asked wryly.</p>
+<p>“Well, how do you explain it?” Castle asked, hurt.</p>
+<p>“Somebody killed the poor woman and hid the body. And we’ll find the killer without any help from the forces of darkness.”</p>
+<p>Kate turned to Ryan.</p>
+<p>“What have you got, Kevin?”</p>
+<p>“The owner of the attraction, one Bobby Sandman, was out of town. So he says. We’re checking his alibi.”</p>
+<p>“Where was he?”</p>
+<p>“Ahem.” Ryan tried to disguise a chuckle as a cough. “He was in Romania.”</p>
+<p>“He was where?” Beckett stared.</p>
+<p>“No way!” Castle broke in. “Did you know that Vlad the Impaler, the inspiration for Count Dracula, was from Romania?”</p>
+<p>Ryan nodded.</p>
+<p>“Yeah. Count Dracula’s castle is exactly where Sandman went.”</p>
+<p>“Oh God, now we’ve got vampires too… This is officially becoming one of the worst cases of my career,” Kate muttered.</p>
+<p>“Oh God, this is the best Halloween case ever!” Castle exclaimed almost in unison with her.</p>
+<p>* * *</p>
+<p>“What are you reading, Castle?”</p>
+<p>They were taking the back roads to Mohegan Lake. Outside the window, dense woods gave way to farmland, little towns flashed past, then clusters of strip malls and gas stations.</p>
+<p>“The Horror Lover’s Guide to America’s Creepiest Places,” Castle said, tearing himself away from the page with some difficulty. “It says the House of Horrors made the top ten haunted attractions last year.”</p>
+<p>“Do you really believe all those stories about ghosts and vampires and demons?” Kate asked seriously.</p>
+<p>“Of course! All fiction has a kernel of truth. I can’t believe that all those stories, the same themes cropping up in so many cultures over so many years, centuries even, that they’re all made up!”</p>
+<p>“Don’t you think it might just be something about the way our minds work? Human consciousness is such a mystery that we need to believe in something beyond this world?”</p>
+<p>“Either way, it’s a great escape from the daily grind.”</p>
+<p>“Oh, the great novelist Castle knows what the daily grind is? I’m surprised, considering I do all the paperwork…”</p>
+<p>“Ha ha, Beckett! Of course I know what the daily grind is. Although I have to admit my life is considerably more interesting, even, dare I say it, more spectacular than the life of someone who isn’t me…”</p>
+<p>“Oh, I never doubted it. Classic Castle!”</p>
+<p>It was dusk when they pulled up to the shabby old house. Their headlights picked the outlines of crooked shutters and the peeling blue paint of a door out of the indistinct gray jumble of shapes and shadows.</p>
+<p>“Nice atmosphere,” Castle commented, climbing out of the car.</p>
+<p>“Uh-huh.” Beckett slammed her door and headed for the porch.</p>
+<p>“AAAAH!” A scream split the air.</p>
+<p>In a fraction of a second Beckett had drawn her gun and leaped clear of the spot where she’d been standing.</p>
+<p>“Castle! What?!”</p>
+<p>“I think I got caught on something… There’s some kind of thornbush here… I thought somebody grabbed the tail of my coat!”</p>
+<p>“One of these days I’m going to kill you myself, Castle!”</p>
+<p>“It’s not my fault! Who plants thornbushes by a porch? Nobody! You can’t see a thing out here in the dark…”</p>
+<p>“Okay, let’s go. We need to interview Mr. Sandman. Unless, of course, you’re planning another round with that bush.” Grinning, Beckett holstered her gun.</p>
+<p>“Let’s go,” Castle agreed, casting a wary eye around him. By now the last of the twilight had faded and in the pitch dark there was literally nothing to see except the faint outline of Beckett.</p>
+<p>She climbed the porch steps and knocked. For a while there was silence. Then a little dormer window under the roof opened a crack and a head poked out.</p>
+<p>“Hey, hi! I’m up here!” the head called.</p>
+<p>“Uh, hello,” Beckett called back, craning her neck. “Police.” She held up her badge, invisible in the dark anyway. “We’re looking for Mr. Sandman.”</p>
+<p>“That’s me. The living room’s sealed off. Come around to the back door. I’ll be right down.”</p>
+<p>Grumbling, Castle switched on his phone’s flashlight.</p>
+<p>“This guy could use some outdoor lighting… Damn it! I just walked into something!”</p>
+<p>“Castle! Stop it! Follow me. Slowly…”</p>
+<p>“I am going slowly! I can’t see a thing!”</p>
+<p>The back door opened ahead of them and a dim light spilled out, faintly illuminating the uneven path and the rampant vegetation.</p>
+<p>“You could break a leg out here,” Castle grumbled.</p>
+<p>“Sorry about that, but we are in the business of scaring people. The scenery goes with the territory.”</p>
+<p>“Yeah, very… Hey!” Castle’s coat had snagged on something again. He gave the hem a violent tug. “Very atmospheric.”</p>
+<p>They reached the back door and stepped into a small space between the kitchen and the hallway leading to the living room.</p>
+<p>“Mr. Sandman, I’m Detective Kate Beckett. This is Mr. Castle, a consultant. We’d like to know a little more about how all that human blood came to be in your living room.”</p>
+<p>“I swear I have no idea. You see, I wasn’t here. I already told the sheriff…”</p>
+<p>“Yes, we have your statement. When did you leave?”</p>
+<p>“Wednesday. Two days before they found the blood.”</p>
+<p>“How could it have gotten into the house?”</p>
+<p>“No idea!”</p>
+<p>“Who has access to the place?”</p>
+<p>“I have a few people working here when we run the attraction, but nobody else has a key. Not since that time Stan threw a party here…”</p>
+<p>“So you were the only one with access?”</p>
+<p>“Yes, but there’s a broken window on the first floor over on that side. Somebody broke in. I showed your guys.”</p>
+<p>Beckett’s phone rang. She excused herself and stepped away.</p>
+<p>“Yeah, Ryan, go ahead…”</p>
+<p>“Mr. Sandman,” Castle began once Beckett was out of earshot, “you went all the way to Romania, in Europe, for how long? What does that work out to, two days? It’s about twelve hours each way, right?”</p>
+<p>“Oh yeah, and I had to change planes in Reykjavik… A five-hour layover!”</p>
+<p>“Business trip, I take it?”</p>
+<p>“Yes. They’re changing the exhibits at Dracula’s castle and I bought a few of the life-size figures.”</p>
+<p>“You went all that way for some dummies?”</p>
+<p>“For dummies from the actual castle of Dracula!”</p>
+<p>“I get it.”</p>
+<p>“In this business, Mr. Castle, provenance is everything.”</p>
+<p>“So this whole business with the blood can only boost your ratings?”</p>
+<p>“What are you implying?!”</p>
+<p>“Nothing…”</p>
+<p>“I’ll have you know my House of Horrors already ranks high on the list of America’s Scariest Places. I’ve had some very generous offers for it.”</p>
+<p>“You’re looking to sell the attraction?”</p>
+<p>“Not yet. I just sank a lot of money into renovating the west wing. I’m opening a themed inn there, really atmospheric…”</p>
+<p>“Dread and Breakfast? Smart!” Castle said approvingly.</p>
+<p>“What do you mean, they canceled our reservation?!” A snatch of Beckett’s phone conversation reached them. “Yeah, I got it. Thanks, Kevin. Talk to you later.”</p>
+<p>She rejoined the men.</p>
+<p>“Castle, there’s been some sort of plumbing apocalypse at our hotel. The Westchester PD’s offered to put us up for the night in…” Kate grimaced. “A cell. Or we can sleep in the car…”</p>
+<p>Suddenly Castle’s face lit up.</p>
+<p>“Mr. Sandman, are those renovations finished yet?”</p>
+<p>* * *</p>
+<p>“Castle, spending the night in a house that’s potentially a crime scene is a terrible idea!”</p>
+<p>“On the contrary, it’s a great idea! Unless you’re scared?”</p>
+<p>“Of course I’m not!”</p>
+<p>“Then just think! We can soak up the atmosphere of the place, get a feel for whether a murder was actually committed here…”</p>
+<p>“A little while ago you were insisting it was a portal to hell…”</p>
+<p>“Yes, and that would be even more interesting!”</p>
+<p>Around two in the morning Kate woke with a vague sense of unease. Of course she wasn’t afraid of ghosts or demons. She didn’t believe in them for a second. But something had been keeping her awake, tossing and turning in bed, drifting off for brief spells of tentative half sleep. And now she was awake again, silently cursing both the case and the Westchester PD. Downstairs something creaked. A rustling sound. Kate sat bolt upright.</p>
+<p>Floorboards creaking. There was definitely somebody downstairs, sneaking around.</p>
+<p>Kate slipped swiftly and silently out of bed, remembering to pick up her service weapon from the nightstand. Barefoot, wearing only a huge, stretched-out NYPD T-shirt, she eased out into the hall. Mr. Sandman’s “inn” occupied the second floor. The sounds were coming from the first. Castle had the corner room right by the stairs. For a moment Kate considered asking him to come along, then banished the thought.</p>
+<p>She tiptoed silently down the stairs. Up ahead, she thought she could see the reflected glow of a flashlight wandering over the walls. She strained her ears. The last thing she wanted was to jump out half naked, gun drawn, and find the owner had come down for a glass of water.</p>
+<p>A door creaked open up ahead. A scuffling sound, then,</p>
+<p>“Holy Stephen King!..”</p>
+<p>“Castle!” Beckett relaxed even as a wave of irritation swept over her. In three strides, navigating the furniture in the dark with remarkable precision, she was at the door. “What are you doing here?!” she hissed in a furious whisper.</p>
+<p>Judging by the way the beam jerked, Castle had jumped.</p>
+<p>“Beckett! You scared me!”</p>
+<p>“What are you doing here?!” Kate hissed again.</p>
+<p>“Thought I’d have a look around,” Castle said casually. The beam traveled over the walls, across the ceiling, picking out bits of furniture.</p>
+<p>“Castle, we don’t have a warrant…”</p>
+<p>“We’re guests. So technically… I’m looking for the kitchen. I’m really hungry, you know…”</p>
+<p>“Find anything?”</p>
+<p>“So far just some old furniture, some instruments of torture that I’m hoping are props…” Just then his flashlight picked something enormous and hairy out of the darkness.</p>
+<p>Castle leaped backward, slamming into Kate and just barely managing not to scream.</p>
+<p>“What the hell?!”</p>
+<p>“Freeze-dried demon,” Kate muttered irritably, feeling around for the flashlight and taking it from Castle.</p>
+<p>She stepped closer to the enormous figure.</p>
+<p>“Castle, it’s a dummy.”</p>
+<p>“Do you smell that?”</p>
+<p>“Yeah… Look. It’s made out of animal hides. Badly cured animal hides.”</p>
+<p>“That’s disgusting…”</p>
+<p>“Yeah… Look, there’s a whole bunch of figures here… Here’s a wax one…”</p>
+<p>“Oh, it’s Freddy Krueger… That’s a good likeness!”</p>
+<p>“Castle, these are just props for the attraction.”</p>
+<p>“Could’ve been the Gates of Hell…”</p>
+<p>“Sure. Let’s go to bed.”</p>
+<p>“Together?”</p>
+<p>“Separately, Castle.”</p>
+<p>“Worth a shot.”</p>
+<p>* * *</p>
+<p>In the morning, freshly brewed coffee, pancakes, bacon and an omelet awaited them in the kitchen.</p>
+<p>“Sorry, detectives, I’m still making breakfast myself… And the dining room hasn’t been renovated yet…”</p>
+<p>“This is fine, Mr. Sandman. Thank you,” Kate said.</p>
+<p>“Mr. Sandman, yesterday you mentioned you’d had offers to buy the House of Horrors. Could you give us a list of the prospective buyers?” Castle asked.</p>
+<p>“Sure, of course.”</p>
+<p>“We’ll also need a list of your employees and customers,” Beckett added.</p>
+<p>“Why the customers?”</p>
+<p>“We’re looking into everyone connected with this place.”</p>
+<p>“O-okay, sure…”</p>
+<p>The doorbell rang.</p>
+<p>“Damn, that’s my delivery!” Mr. Sandman jumped up. “I should’ve put up a sign telling people to use the back door!”</p>
+<p>He rushed upstairs to give the delivery guy directions through the window.</p>
+<p>By the time Kate and Castle finished breakfast they could barely squeeze out the back door. Sandman was taking delivery of enormous wooden crates as tall as a man and several rolled-up rugs.</p>
+<p>“What’s all this, Mr. Sandman?” Castle couldn’t resist asking.</p>
+<p>“New dummies. We’re expanding. I want to put them in the guest rooms. And the basement.”</p>
+<p>“The ones from Romania? That was quick!”</p>
+<p>“N-no… These are different ones. Those won’t be here for another month. I’m putting them in the shed.”</p>
+<p>* * *</p>
+<p>Kate and Castle’s first stop was the local sheriff’s office.</p>
+<p>“Detective Beckett, Mr. Castle, I’m Sheriff Brownwick. The department’s asked me to turn over all the case files and give you every assistance.”</p>
+<p>“Good morning, Mr. Brownwick.” Kate shook the proffered hand. “I’d like to hear your thoughts on who our presumed victim might be.”</p>
+<p>The sheriff shrugged.</p>
+<p>“Nobody’s missing around here. So somebody from out of town.”</p>
+<p>“Any security cameras near the House of Horrors?”</p>
+<p>“You been out there already?”</p>
+<p>“Oh, yeah! Dread and Breakfast,” Castle chimed in. “Breakfast, by the way, was pretty mediocre.”</p>
+<p>The sheriff chuckled.</p>
+<p>“Then you’ve seen how isolated the house is. We don’t have near as many cameras as you do in New York, of course. Couple on the shopping strip, by the mall.”</p>
+<p>“Am I right in thinking the only way to drive into town is on Route 6?”</p>
+<p>The sheriff nodded.</p>
+<p>“I’ll need footage from any cameras facing the highway so we can put together a list of all the out-of-town vehicles coming in. Any other way to get here?” Kate asked.</p>
+<p>“Yeah. Bus comes through twice a day.”</p>
+<p>“Get their passenger lists and run the names against the national missing persons database.”</p>
+<p>“How far back do you want us to go?”</p>
+<p>Kate considered.</p>
+<p>“Good question. Start with a week. If we come up empty, go back further.”</p>
+<p>“Okay, got it.”</p>
+<p>A corkboard hung on the wall in a corner of the small office.</p>
+<p>“Sheriff, mind if we borrow your board?”</p>
+<p>“Be my guest! Whatever you need. Biggest thing I can remember around here was a guy poisoning his neighbor’s cattle, so I’m sorry we don’t have all the high-tech gear you’re used to…”</p>
+<p>“That’s fine, Sheriff. The board will do nicely,” Kate assured him.</p>
+<p>“Right…” The sheriff went over to the board and took down a few printed bulletins and a rather cheerful postcard.</p>
+<p>By the time the sheriff left Kate and Castle alone in the office, Kate was already working her magic on the board. In the center was a sheet of paper bearing a dark female silhouette and the words “Jane Doe.” On the right, under “Suspects,” hung a photograph of Sandman and two lists, one of House of Horrors employees (three names) and one of prospective buyers (two names).</p>
+<p>“Remind me why Kevin and Javier aren’t here yet?” Castle grumbled.</p>
+<p>“Somebody not a fan of routine police work?” Kate grinned.</p>
+<p>“Interviewing witnesses is boring,” he complained.</p>
+<p>“Who are you and what have you done with Castle?” Kate asked, surprised.</p>
+<p>He heaved a sigh.</p>
+<p>“I was just hoping for something a little more exciting than a turf war between rival businesses.”</p>
+<p>“You think that’s what this is about?”</p>
+<p>“Of course! Either Sandman’s trying to drive up the price of the house and he’s staging this whole circus to make it worth more.”</p>
+<p>“He said he wasn’t looking to sell the attraction…”</p>
+<p>“He could be lying.”</p>
+<p>“Okay. Or?”</p>
+<p>“Or what?”</p>
+<p>“You said ‘either.’”</p>
+<p>“Oh. Or it’s a competitor or one of the buyers. They wanted a scandal to drive the price down or get the place shut down altogether.”</p>
+<p>“Seems to be having the opposite effect.”</p>
+<p>“Yeah, that theory needs work. Or we’re looking for a particularly dim competitor.”</p>
+<p>“Every killer’s a little dim, Castle. Every single one of them honestly believes they’ll get away with it.”</p>
+<p>“What worries me is, what if somebody killed a total stranger? For the sake of business…”</p>
+<p>“It’s a small town. A stranger should be even easier to identify. I hope…”</p>
+<p>* * *</p>
+<p>They were in the car when Beckett’s phone rang. She switched hands on the wheel and fished around in her pocket for the phone. Pulling it out, she checked the display and handed it to Castle.</p>
+<p>“It’s Lanie. Put her on speaker.”</p>
+<p>Castle did as he was told.</p>
+<p>“Hey, Kate! How’s that romantic country getaway going?”</p>
+<p>“Fine. What have you got for me, Lanie?”</p>
+<p>“I’ve got a burning question. Are you and Castle sharing a room?”</p>
+<p>Kate shot Castle a sideways glance.</p>
+<p>“Lanie, you’re on speaker.”</p>
+<p>“Hey, Lanie,” Castle offered.</p>
+<p>“Hey, Castle. So what about the room?”</p>
+<p>“Separate rooms, unfortunately. But that wasn’t my idea!”</p>
+<p>Kate sighed heavily.</p>
+<p>“Anything on the case, by any chance?”</p>
+<p>“Yes, actually. That’s why I’m calling.”</p>
+<p>“So what is it?”</p>
+<p>“The lab and I managed to narrow down the probable time of death.”</p>
+<p>“To when?”</p>
+<p>“You’re looking at Thursday. Most likely sometime in the afternoon or evening.”</p>
+<p>“Most likely?”</p>
+<p>“Without a body, that’s about as close as we’re gonna get.”</p>
+<p>“Okay, Lanie. Thanks.”</p>
+<p>“So Sandman’s got an alibi,” Castle sighed mournfully when the medical examiner hung up.</p>
+<p>“Does that upset you, Castle?”</p>
+<p>“Of course! It would’ve been so poetic. Haunted attraction owner kills to make the house even more authentic.”</p>
+<p>“What I keep wondering is, where’s the body?”</p>
+<p>“Did they search the house?”</p>
+<p>“Yeah, according to the report they checked every room, the basement and the attic.”</p>
+<p>“Maybe out in the yard?”</p>
+<p>“I walked the grounds this morning. No sign of any fresh digging.”</p>
+<p>“When did you have time to do that?” Castle asked in surprise.</p>
+<p>“At dawn.” For some reason Beckett looked embarrassed.</p>
+<p>“Aha!” Castle bellowed, pointing a finger at Kate.</p>
+<p>She jumped so violently the car swerved.</p>
+<p>“What?! Castle! Stop yelling like that out of the blue!”</p>
+<p>“I knew it!”</p>
+<p>“Knew what?”</p>
+<p>“You got scared! You were scared and you couldn’t sleep!”</p>
+<p>“Whaaat? No! No… I slept fine. I’m just an early riser.”</p>
+<p>“Sure. I totally buy that.”</p>
+<p>* * *</p>
+<p>“Why are you driving?” Detectives Ryan and Javier Esposito were on their way to Mohegan Lake in an unmarked police car.</p>
+<p>“Because I’m a better driver,” Esposito replied smugly.</p>
+<p>“Who told you that?” Kevin asked, offended.</p>
+<p>“Just go through the files, wiseass.” Espo nodded at the papers in his partner’s lap. “Who’s up first?”</p>
+<p>“Stan Weird. His place is the first one we’ll hit.”</p>
+<p>“How about that sheriff’s office, huh? Doesn’t even have an interrogation room.”</p>
+<p>“Yeah, well, it’s a small town. No big surprise.”</p>
+<p>“So what do you think about all those crazy supernatural theories of Castle’s?”</p>
+<p>“I think there’s a lot in this world we’ll never understand.”</p>
+<p>“That all those Irish fairy tales talking?”</p>
+<p>“More like horror stories from Catholic school… What, you don’t believe in anything?” Kevin turned to his partner.</p>
+<p>“I believe in firepower. Anything that goes bump in the night’s gonna run like hell when it sees what we’re packing.” Espo patted his holster.</p>
+<p>“Right,” Kevin muttered without much enthusiasm.</p>
+<p>It was getting on toward lunchtime when they finally reached the farm belonging to Stan’s father, Mr. Weird.</p>
+<p>“Whew. Made it.” Espo climbed out of the car and stretched.</p>
+<p>“Man, we’re out in the sticks.” Ryan had gotten dust on his pants climbing out and was now vigorously brushing off one leg.</p>
+<p>“City boy. I could spot you a mile away.”</p>
+<p>“We can’t all be Navy SEALs.”</p>
+<p>“I was a Green Beret, not a Navy SEAL,” Espo protested. “And you know it.”</p>
+<p>“Yeah, but you’re so cute when you get mad…” Ryan grinned.</p>
+<p>A screen door creaked and a guy with tousled red hair, a plaid shirt and denim overalls stepped out onto the porch. He was sucking on a matchstick, rolling it from one side of his mouth to the other.</p>
+<p>“Damn, that’s laying it on a little thick,” Espo muttered under his breath.</p>
+<p>“Who the hell are you?” the guy demanded.</p>
+<p>“Mr. Weird? We’re with the police…”</p>
+<p>“Mr. Weird’s my father. I’m Stan Corncob.”</p>
+<p>Kevin and Javier exchanged a look.</p>
+<p>“Uh, Mr. Corncob, we need to ask you a few questions,” Ryan ventured.</p>
+<p>“If you’re cops, where’s the sheriff? Or are you Feds?”</p>
+<p>“We’re from New York. They turned the case over to us.”</p>
+<p>Stan whistled.</p>
+<p>“This about the House of Horrors? Somebody get whacked?”</p>
+<p>“That’s what we think.”</p>
+<p>“Okay, come on in.”</p>
+<p>Stan swung the door wide and held it while they went inside. He settled them on the living room couch and headed for the kitchen.</p>
+<p>“So, fellas, beer?”</p>
+<p>“Uh, no thanks, Mr.… uh… Corncob.” Ryan shot an irritated look at Esposito, who’d snorted into his fist. “What’s your connection to the House?”</p>
+<p>“I work for Bobby. Three years now.”</p>
+<p>“What exactly do you do there?”</p>
+<p>“Oh, you know. Little of this, little of that…”</p>
+<p>“No, we don’t know.”</p>
+<p>“Scare those rich nutjobs.”</p>
+<p>“Nutjobs?”</p>
+<p>“Well, what else would you call ’em? Pay that kind of money to have somebody scare the crap out of you or draw blood? No thanks!”</p>
+<p>“People got hurt during the shows?”</p>
+<p>“Pfft! Sure! Little stuff. They practically wet themselves with joy.”</p>
+<p>“Anybody ever have a bad enough time there to want to get back at you?”</p>
+<p>Stan shrugged.</p>
+<p>“How would I know? They all looked happy enough.”</p>
+<p>“Okay. Mr.… uh… Corncob, where were you Thursday?”</p>
+<p>“All day?”</p>
+<p>“Yeah, walk us through your whole day.”</p>
+<p>“Well, here and there…”</p>
+<p>“Could you be a little more specific?” Esposito asked impatiently.</p>
+<p>“Bobby gave us some time off, so I got drunk. Spent the evening in the loving care of the sheriff, sleeping it off in a cell.”</p>
+<p>“Do you have keys to the House?”</p>
+<p>“Used to. Bobby took ’em away after I had some city chicks over there one time. We accidentally set fire to one of his precious stuffed critters…”</p>
+<p>Espo’s eyebrow shot up.</p>
+<p>“Any idea whose blood that might be?”</p>
+<p>“Probably one of those crazy ladies snuck in and dropped dead of fright.”</p>
+<p>“So where’s the body?”</p>
+<p>“You know the history of that house? It’s not that simple! There really is something evil about the place…”</p>
+<p>“Oh, sure!” Espo rolled his eyes.</p>
+<p>“I’m serious!”</p>
+<p>“What do you mean?” Kevin perked up.</p>
+<p>“All kinds of stuff. I hear noises, I look, nobody there. Something goes missing, then it turns up again…”</p>
+<p>“So why do you work there?”</p>
+<p>“Hell, I don’t believe in any of that stuff.”</p>
+<p>Espo gave a snort of amusement.</p>
+<p>“But somebody does.” Stan shrugged.</p>
+<p>“Astonishingly profound,” Ryan remarked when the door closed behind them.</p>
+<p>“Yeah,” Espo grunted.</p>
+<p>* * *</p>
+<p>“Who’s next?” Esposito asked, pulling onto Route 6.</p>
+<p>Ryan flipped open his notebook.</p>
+<p>“One Colin Bravery. Javi, didn’t you just miss the turn?”</p>
+<p>“What? What makes you say that? No! It’s up ahead…”</p>
+<p>About five minutes later it became clear that they had, in fact, missed the turn.</p>
+<p>“So about that turn, Detective Esposito?” Ryan asked, grinning from ear to ear.</p>
+<p>“Shut up,” Espo snapped, swinging the car around. “Just shut up!”</p>
+<p>A mere thirty minutes and three more missed turns later, they pulled up to Mr. Bravery’s house.</p>
+<p>“It’s not my fault!”</p>
+<p>“Of course not!”</p>
+<p>“Gentlemen?” A man stood in the driveway.</p>
+<p>“Mr. Bravery?” The man nodded. “You’re not easy to find!” Espo grumbled irritably.</p>
+<p>“Rookie mistake. Yeah, it’s a tricky turn. What can I do for you?”</p>
+<p>“Detectives Ryan and Esposito, NYPD…”</p>
+<p>“NYPD? What happened?”</p>
+<p>“We’re here about the blood at the House of Horrors…”</p>
+<p>“What’s New York got to do with that? I don’t get it!”</p>
+<p>“Interagency cooperation. We’ve been assigned the case.”</p>
+<p>“Wow! That’s very interesting…”</p>
+<p>“Yeah. You work for Mr. Sandman, Mr. Bravery?”</p>
+<p>“Yes… Although, you know, I’m really much more than an employee. I’m Bobby’s right-hand man. I handle everything, from the books to the legal tangles, even the advertising.”</p>
+<p>“I see. Whose blood do you think it is?”</p>
+<p>“I really couldn’t say. There must be some mistake. An accident, maybe.”</p>
+<p>“Walk us through your Thursday, please.”</p>
+<p>“Okay… uh, let me think… I believe I was in the office all day. It’s downtown. And that evening I was at the local bar.”</p>
+<p>“Can anybody confirm that?”</p>
+<p>“Of course! My secretary can vouch for the daytime, and half the town was at the bar that night.”</p>
+<p>“Why don’t you have keys to the House?”</p>
+<p>“No need. I mostly handle the paperwork. Drawing up contracts…”</p>
+<p>“Have any customers complained about the attraction? Anybody go away unhappy?”</p>
+<p>“We’ve had our share of issues, but we’ve always settled out of court.”</p>
+<p>“Mr. Bravery, we’ll need a list of all your customers, especially the unhappy ones. Mr. Sandman said you could provide us with one.”</p>
+<p>“Of course! Anything I can do to help.”</p>
+<p>* * *</p>
+<p>“Beckett, don’t you think it’s a little creepy here?”</p>
+<p>They’d pulled into a small trailer park on the edge of town. The sky was so overcast that even in the middle of the day it felt distinctly like night was closing in. A high wind howled through some rusty lengths of pipe somebody had left lying around. The chains of a swing set creaked as the swings rocked in the wind.</p>
+<p>“What? No. Castle, you see ‘creepy’ everywhere.”</p>
+<p>“But it is! This whole town…” Beckett knocked on the door of trailer number thirteen. “…is like the picture next to ‘creepy’ in the dictionary come to life. Everything here contributes to the effect. The houses… the things that happen…” Footsteps sounded deep inside the trailer. “…even the weather!” The door opened on a tall, skinny man with a gaunt face and enormous ears. Castle lowered his voice to a whisper. “But especially the people!”</p>
+<p>“Mr. Aaron Broshek?” Beckett asked, ignoring Castle. Broshek nodded. “Detective Beckett. This is Mr. Castle. We need to ask you a few questions.”</p>
+<p>Broshek stepped aside to let his visitors in.</p>
+<p>Once inside, Castle looked around. The trailer looked more like an auto repair shop. Workbenches piled high with bits of machinery and scrap metal lined the walls. Coils of wire rubbed shoulders with empty Chinese takeout cartons and pizza boxes.</p>
+<p>“You live here?” Castle couldn’t help asking. He hoped the distaste in his voice wasn’t too obvious.</p>
+<p>“This is my workshop. I sleep in another trailer.”</p>
+<p>“Mr. Broshek, do you know why we’re here?”</p>
+<p>Broshek leaned back against a workbench and folded his arms.</p>
+<p>“Is it about the House? The blood?”</p>
+<p>“That’s right. Know anything about it?”</p>
+<p>“No.”</p>
+<p>There was a pause.</p>
+<p>“Any theories?”</p>
+<p>Broshek shrugged.</p>
+<p>“Nothing?”</p>
+<p>“Mr. Weird has a theory…” Castle began.</p>
+<p>“Something supernatural, I bet.”</p>
+<p>“You don’t think so?”</p>
+<p>“Of course not! Mr. Castle, we’re grown men. Believing in fairy tales is stupid!”</p>
+<p>“Right.” Castle smiled crookedly.</p>
+<p>“What do you do at the House?”</p>
+<p>“I’m an engineer. I build mechanical traps and design puzzles for Sandman.”</p>
+<p>Looking around, Castle touched a little box with one finger. Something inside clicked and pinched him.</p>
+<p>“Ow!” Castle yelped.</p>
+<p>“Don’t touch anything in here!” Broshek warned.</p>
+<p>“Mr. Broshek, you’re an engineer,” Beckett began. “Presumably with a good education…”</p>
+<p>“MIT.” Castle whistled at that. He was examining another mysterious mechanical contraption, hands prudently clasped behind his back.</p>
+<p>“How’d you end up living here in a trailer?”</p>
+<p>Broshek sighed sadly.</p>
+<p>“Ex-wife. I pay through the nose in alimony.”</p>
+<p>Once Beckett had taken down Broshek’s alibi, she and Castle stepped outside.</p>
+<p>“Beckett, didn’t you think he was a little…”</p>
+<p>“Let me guess, Castle,” Kate said cheerfully. “Creepy?”</p>
+<p>“Exactly! This is practically a remake of some horror movie. The Hills Have Eyes or Wrong Turn…”</p>
+<p>“Well, Mr. Broshek didn’t look much like a mutant to me.”</p>
+<p>“I’m surprised you even know what I’m talking about… Okay, then, Saw! Tell me that’s not John Kramer. Creepy engineer in a trailer park… The guy’s a textbook psychopathic killer!”</p>
+<p>“I thought he was sweet…”</p>
+<p>“Sweet?! Beckett, how can you be such a lousy judge of character?!”</p>
+<p>“I try to tell myself that as often as possible.” Kate grinned.</p>
+<p>Castle gave her a long look and suddenly seemed a little embarrassed.</p>
+<p>“You’re talking about me, aren’t you?”</p>
+<p>Beckett wore an enigmatic smile.</p>
+<p>“Come on, Castle. Next up, Mrs. McCready, prospective buyer of the House of Horrors.”</p>
+<p>* * *</p>
+<p>The outside of Mrs. McCready’s little store had a fishing theme. Weathered planks gone green, nets tangled with dried seaweed and all manner of tackle were strung under the eaves and around the windows.</p>
+<p>Castle pushed the door open to the thin tinkle of a bell. Nobody was behind the counter, giving Castle time to cast an admiring eye over the entire store, packed to the rafters with occult paraphernalia, before a wiry little old lady appeared in the doorway behind the counter.</p>
+<p>“Good afternoon, Mrs. McCready. I’m Detective Kate Beckett. This is Mr. Castle, a consultant with the police. We’d like to talk about your relationship with Mr. Sandman.”</p>
+<p>“Relationship? We don’t have a ‘relationship’! I’m old enough to be his mother!”</p>
+<p>“I meant your interest in his attraction. The House of Horrors.”</p>
+<p>“Oh, that… What exactly do you want to know?”</p>
+<p>“You wanted to buy the House from Sandman?” Castle asked.</p>
+<p>Lois nodded.</p>
+<p>“Yes. Still do. This business…” She swept a hand around the shop. “…came to me from my father, and to him from my grandfather. It was always their dream to make Lake Mohegan the stuff of legend…”</p>
+<p>“Like Loch Ness?” Castle’s eyes gleamed with anticipation. Beckett just clenched her jaw a little tighter.</p>
+<p>“Pfft!” Mrs. McCready threw up her hands, curling her lip in contempt. “Nessie’s for gullible fools.” Beckett smiled, sliding a glance at Castle. He looked wounded to the core. “Now Mohegan, there’s a genuine wellspring of magic and mystery…”</p>
+<p>“You’ve got your own Nessie?” Castle still sounded a little hurt.</p>
+<p>“No! No dinosaurs! Lake Mohegan is home to water sprites!”</p>
+<p>“To what?” Castle’s disappointment was palpable. Beckett barely suppressed a laugh.</p>
+<p>“Water sprites!” Mrs. McCready nodded solemnly. “Yes! They’re magical folk, little like gnomes and covered in scales. They have webbed hands and feet…”</p>
+<p>“That’s all very interesting, Mrs. McCready, but let’s get back to Mr. Sandman and the House of Horrors,” Beckett cut in.</p>
+<p>“All right,” the woman agreed. “You see, Bobby’s one of the new generation… All that murder, blood, guts… What do they call them?” She snapped her fingers. “Ah, yes, that’s it. Slash-ers! Murder! That’s what young people want! No romance… None of that genuine air of mystery, of magic, of the unknown…”</p>
+<p>“And you wanted to buy his attraction to change that?”</p>
+<p>“Of course! Mohegan should be famous for its water sprites, not the House Where They Torture You!”</p>
+<p>“And when Sandman refused to sell you the house, you killed somebody and planted the blood there?”</p>
+<p>“What? No! I did no such thing!”</p>
+<p>“What were you doing Thursday, Mrs. McCready?”</p>
+<p>“I was out of town! I went to visit my mother in her nursing home. She’d taken a sudden turn for the worse.”</p>
+<p>“Thank you, Mrs. McCready. We’ll check that out.”</p>
+<p>“Goodbye, Detective.”</p>
+<p>On her way out Beckett opened the shop door, setting the bell tinkling. Castle had lingered by the display case, leafing through a brochure on water sprites, when Mrs. McCready muttered,</p>
+<p>“Shame Millie left… She’d have talked some sense into him!”</p>
+<p>“Who’s Millie?” Castle asked absently, still reading the brochure.</p>
+<p>“Millie Jones. Sandman’s girlfriend.”</p>
+<p>Castle put down the flyer. Beckett turned in the doorway.</p>
+<p>“He didn’t mention a girlfriend.”</p>
+<p>“I gather they broke up. Haven’t seen her in a month.”</p>
+<p>“And Millie wanted to sell the attraction?”</p>
+<p>“Yes! She approached me about it herself! But Sandman wouldn’t hear of it.” She lowered her voice. “Word is, that’s why they split up! Yep. There you have it!”</p>
+<p>* * *</p>
+<p>“I’ll bet you anything that’s Millie Jones’s blood! They had a fight, Sandman locked her in the house and then he killed her!”</p>
+<p>“A month later? Bit of a stretch, Castle. Besides, he was out of town.”</p>
+<p>“We don’t have a body! Lanie can’t pinpoint the time of death. He could’ve killed her ages ago and saved the blood.”</p>
+<p>“Right, so he could pour it neatly all over the floor a month later…”</p>
+<p>“It was a ritual! I’m telling you!”</p>
+<p>“Castle!”</p>
+<p>* * *</p>
+<p>“It’s Millie Jones’s blood…”</p>
+<p>By early evening they’d all gathered around the corkboard in the sheriff’s office.</p>
+<p>“Aha!” Castle shouted so loudly everyone jumped. He cleared his throat. “I told you…”</p>
+<p>“Only she didn’t go missing a month ago. Her parents didn’t even realize she was missing till the police showed up at their door. Her mother last spoke to her on Thursday,” Ryan explained.</p>
+<p>“The day we think the blood showed up at the House!”</p>
+<p>“Yep. Cold Spring PD got DNA samples from Mr. and Mrs. Jones. Confirmed the family match.”</p>
+<p>“Yo, Beckett,” Espo cut in. “On our way here we stopped by to talk to Sandman’s neighbors. They had quite a story to tell.”</p>
+<p>“Let’s hear it.”</p>
+<p>“There’s a farmer around here, Todd Sonnenfeld. Seems when he gets drunk he’s got a habit of threatening to kill our boy Bobby Sandman.”</p>
+<p>“Really? Wonder why.”</p>
+<p>“It’s an ugly story… We asked Sheriff Brownwick. He confirmed the whole thing,” Ryan said.</p>
+<p>“Basically,” Esposito began, “Sandman had a girlfriend, Abigail. The farmer’s daughter. They dated right out of high school. Abigail got pregnant. Bobby told her he didn’t want the kid, so she went to have an abortion.” Espo fell grimly silent.</p>
+<p>“What happened?” Castle asked.</p>
+<p>“She died. Allergic reaction to the anesthesia.”</p>
+<p>“Whoa! That’s a hell of a motive. Have you talked to Sonnenfeld?”</p>
+<p>Esposito grinned.</p>
+<p>“Took us forever to find him. Guess where he turned out to be.” Espo nodded toward the back of the sheriff’s office, where the holding cells were.</p>
+<p>“Convenient,” Castle remarked.</p>
+<p>“What’s he in for?”</p>
+<p>“Drunk and disorderly.”</p>
+<p>“Got it. See if you can sober him up.”</p>
+<p>The sheriff came over.</p>
+<p>“Detective Beckett, my deputy’s been going through the video like you asked…”</p>
+<p>“He find something?”</p>
+<p>“Once we knew we were looking for Millie Jones, he spotted her Thursday evening. She came in on the bus and caught a cab right at the stop. We got the plate.” He waved a slip of paper in the air.</p>
+<p>“I’ll take that,” Ryan volunteered.</p>
+<p>“Guys, hold off on telling Sandman we know who the victim is,” Beckett said.</p>
+<p>“Why?”</p>
+<p>“I want to check everything out first.”</p>
+<p>“Okay.”</p>
+<p>* * *</p>
+<p>“So, how’d you boys sleep?” Castle asked merrily over breakfast.</p>
+<p>“An orthopedic mattress would’ve been nice,” Ryan complained, rubbing his neck.</p>
+<p>“Yeah, and a breakfast buffet,” Esposito chimed in with a grin.</p>
+<p>“We’re not on vacation,” Beckett pointed out.</p>
+<p>“Feels weird spending the night at a crime scene.” Ryan shuddered. “Right?” He nudged Esposito.</p>
+<p>“Yeah, I wouldn’t stay here on my own dime,” Espo snorted.</p>
+<p>“You’re just not picking up on that air of mystery, Zito,” Castle said.</p>
+<p>“Yeah, he’s got such a thick hide,” Ryan complained, pouring maple syrup over his pancake.</p>
+<p>“In a detective, that’s more of an asset than a liability,” Beckett said in Espo’s defense.</p>
+<p>“I wouldn’t be so sure.” Castle waved a dessert spoon in the air. “When you keep an open mind you can see things other people miss. Subtle connections, the way seemingly insignificant events intersect…” Castle gazed dreamily out the window. “And that’s why I’m such a valuable asset to you guys!” he suddenly concluded. Beckett choked on her coffee, Espo snorted loudly and Ryan looked away.</p>
+<p>“Well, Castle, modesty’s never gonna kill you!” Beckett drawled, amused.</p>
+<p>“Hold up. Did you just call me a bad cop?” Espo turned halfway around to face Castle.</p>
+<p>Castle’s expression went from triumphant to alarmed.</p>
+<p>“No! Espo, that’s not what I meant!”</p>
+<p>“’Cause that’s sure what it sounded like…”</p>
+<p>“Uh, no! That’s not what I was saying. You’re a great cop!” He nodded vigorously for emphasis. Catching Ryan’s eye, he added, “And you, Kevin, you’re a great cop too. It’s an honor to work with you both.”</p>
+<p>At the sound of Beckett’s chuckle, Castle looked up at her.</p>
+<p>“Relax, Castle. Espo’s messing with you.”</p>
+<p>Castle cast a wary glance at Esposito, who was grinning from ear to ear.</p>
+<p>“Relax, bro,” Espo graciously allowed, then added a little more quietly, “I’m watching you, Castle.”</p>
+<p>Castle shivered.</p>
+<p>* * *</p>
+<p>“How’s Sonnenfeld?” was the first thing Beckett asked the sheriff when she got to the office.</p>
+<p>“Good as new!” the sheriff reported cheerfully. “Poured three shots of espresso down him. He’s fine now.”</p>
+<p>“Thanks, Sheriff. I’ll go have a word with him…”</p>
+<p>“Hang on, Detective…”</p>
+<p>“What is it, Sheriff?”</p>
+<p>“We’ve got a full house in the cells today… I had ’em clear out the storage closet for you. You’ll be more comfortable in there. Sort of…”</p>
+<p>“Thanks, Sheriff!” Beckett gave him a warm smile.</p>
+<p>The smile slid off her face the moment she stepped into the makeshift interrogation room. The tiny space barely accommodated a desk and two chairs. Mops, push brooms and a snow shovel hanging on the walls completed the decor. With a heavy sigh Beckett took a seat at the desk.</p>
+<p>* * *</p>
+<p>“Mr. Sonnenfeld, I’m Detective Beckett,” she introduced herself when the sheriff brought Todd Sonnenfeld in.</p>
+<p>“Detective.” He saluted her with a paper cup giving off a powerful aroma of coffee. “To what do I owe the pleasure?”</p>
+<p>“Have you heard about what happened at the House of Horrors?”</p>
+<p>“The blood?” Kate nodded. “Sure. Whole town’s heard.”</p>
+<p>“What do you know about it?”</p>
+<p>“Me? Nothing. But I’m sure Sandman did it and I hope you catch the bastard and he gets the death penalty.”</p>
+<p>“You hate him that much?”</p>
+<p>“He killed my daughter!”</p>
+<p>“And since you couldn’t make him pay through the courts, you took justice into your own hands?”</p>
+<p>“What? You think I’d hurt somebody to frame that son of a bitch?!”</p>
+<p>“I don’t know, Mr. Sonnenfeld. You tell me.”</p>
+<p>“No!” Sonnenfeld slapped his palm down on the desk. “I blame that bastard for the whole thing, that’s true! But I’d never hurt anybody on his account. I’d sooner kill him myself…”</p>
+<p>* * *</p>
+<p>“What do you think?” Castle asked once Sonnenfeld had been released and gone home.</p>
+<p>“I believe him. He doesn’t strike me as the type to go to all that trouble. He seemed like a pretty blunt, straightforward guy. He wouldn’t beat around the bush.”</p>
+<p>“You know what? I agree with you.”</p>
+<p>“Yo, Beckett.” Esposito walked into the office. “Just got a call from the deputy out in Cold Spring. They searched the apartment Millie was renting. Guess what they found in the bathroom?”</p>
+<p>“She was pregnant!” Castle gasped.</p>
+<p>“How’d you know?” Espo asked, surprised.</p>
+<p>“Come on. They broke up a month ago and suddenly she comes back. No phone call, no warning…”</p>
+<p>“How do you know she didn’t call?”</p>
+<p>“Speaking of which, what about her phone?”</p>
+<p>“Ryan’s on it. What’s next?”</p>
+<p>“Now we talk to Sandman. If he found out Millie was pregnant, he might’ve gotten angry.”</p>
+<p>* * *</p>
+<p>The House was in an uproar. Workmen were hauling furniture from floor to floor. Stan was struggling to drag what was clearly a very heavy figure. Sandman was directing operations from outside.</p>
+<p>“What’s going on here?” Kate asked him.</p>
+<p>“The minute you give us the all clear we’re going straight back to work. We’ve got a waiting list for the House, you know. Customers are getting impatient.”</p>
+<p>“Mr. Sandman, we’ve learned something new. Let’s find somewhere quiet to talk.”</p>
+<p>Sandman looked bewildered.</p>
+<p>“All right, Detective. Let’s go to my office.”</p>
+<p>“Oh, I didn’t notice this room before,” Castle said as Sandman led them on a winding route to his office.</p>
+<p>“It’s one of our escape rooms. Players have to get out of these ingenious traps. Like in Saw, you know?” Sandman glanced back over his shoulder and winked at Castle.</p>
+<p>Soon they reached a small, wood-paneled room. A desk stood in the center. Shelves lined the walls, crowded with stuffed birds and small animals.</p>
+<p>“Oh, you’ve kept the theme going even in here,” Castle murmured admiringly. “All you’re missing is a few jars of human body parts.”</p>
+<p>Sandman chuckled.</p>
+<p>“Taxidermy’s a hobby of mine. I’ve got a workshop in the basement. Don’t have much time for it these days, though…”</p>
+<p>“Mr. Sandman, we know whose blood it is,” Beckett said.</p>
+<p>“Really? Whose?”</p>
+<p>“Millie Jones’s.”</p>
+<p>“What?”</p>
+<p>“Did you know her?”</p>
+<p>Sandman stumbled backward and sank limply into a chair.</p>
+<p>“What? Millie?”</p>
+<p>“What was your relationship with her, Mr. Sandman?”</p>
+<p>“I… I loved her…”</p>
+<p>“Why did you break up?”</p>
+<p>“Her family was very religious. They’d never have accepted what I do for a living… Millie wanted me to sell the House so we could move on with our lives. And I… I said no…”</p>
+<p>“Do you regret that?” Castle asked quietly.</p>
+<p>“Yes! Once she left I realized I’d made the wrong choice. But it was too late. She was ignoring me, wouldn’t take my calls…”</p>
+<p>Sandman’s hands were trembling.</p>
+<p>“But who could’ve killed her? She didn’t have any enemies!”</p>
+<p>“That’s what we’re trying to find out, Mr. Sandman,” Beckett assured him.</p>
+<p>Beckett’s phone rang.</p>
+<p>“Excuse me.” She stepped away and spoke quietly into the phone.</p>
+<p>Sandman sat in stunned silence.</p>
+<p>“Mr. Sandman,” Beckett said as she came back, “the cabdriver who picked Millie up at the bus stop says he brought her straight here.”</p>
+<p>“Millie had keys to the house!” Sandman gasped.</p>
+<p>“Why didn’t you tell us that before?”</p>
+<p>Sandman spread his hands.</p>
+<p>“I didn’t think it mattered. Millie and I hadn’t spoken in over a month.”</p>
+<p>“Why didn’t you get your keys back from her, Mr. Sandman?”</p>
+<p>“Like I said, she wouldn’t take my calls. I figured it was no big deal and she needed time…”</p>
+<p>* * *</p>
+<p>“Yo, Beckett, we checked Millie’s phone records. She made several calls that evening.”</p>
+<p>“To Sandman?”</p>
+<p>“Yeah, but apparently he didn’t pick up.”</p>
+<p>“He was already in Europe by then and his phone was off,” Castle guessed.</p>
+<p>“Right.” Esposito nodded. “She also called Stan Weird and Colin Bravery that night.”</p>
+<p>“Bring ’em in.”</p>
+<p>* * *</p>
+<p>“Espo’s bringing in Bravery. I talked to Weird,” Ryan reported. “Millie called to ask him where Sandman was. Weird was plastered and already sleeping it off right here in a cell. The sheriff took him the phone himself. I doubt she understood a word he was babbling.”</p>
+<p>“So he couldn’t be our killer.”</p>
+<p>“Yeah, his alibi’s rock solid.”</p>
+<p>“What about…” Beckett began, only to be cut short by the sudden arrival of Sandman.</p>
+<p>The door flew open and he burst into the sheriff’s office, his face contorted.</p>
+<p>“Did you find something out?” he called from the doorway.</p>
+<p>“Uh, Mr. Sandman, what are you doing here?”</p>
+<p>“I heard you call Stan and I thought you must’ve found something out. Please, I’m begging you, tell me everything! I have to know the truth! I have to know what happened to her!”</p>
+<p>“Mr. Sandman, take it easy,” Beckett tried to soothe him as Castle offered him a cup of water. “We’ll tell you everything as soon as we know.”</p>
+<p>“Millie was pregnant,” Castle said suddenly.</p>
+<p>“What?” Sandman’s knees buckled. Ryan caught him by the elbow just in time. “What? No! That’s impossible… Oh God! Millie! And my… baby…” Sandman sobbed, a tear trickling down his cheek.</p>
+<p>“You wanted a baby?” Beckett’s ears pricked up.</p>
+<p>“You see, something terrible happened to me once before… And it was all my fault! I’d never make a stupid mistake like that again! I’d have done anything Millie wanted…”</p>
+<p>“And she’d have wanted to get married and sell the House…” Castle mused.</p>
+<p>“I think that’s…” Beckett caught on immediately.</p>
+<p>“I know who the killer is!” they cried in unison.</p>
+<p>* * *</p>
+<p>“Colin, we know everything.” Beckett and Castle stood at the bars of the holding cell. Colin Bravery was inside. The cell had been hastily cleared for the interview, all the local drunks packed off home.</p>
+<p>“What are you talking about, Detective? I’m afraid you’ve lost me.”</p>
+<p>“You killed Millie Jones.”</p>
+<p>“Wow! That’s a pretty bold statement coming from people who don’t have a body.”</p>
+<p>“She took the bus to Mohegan Lake that evening. She’d found out she was pregnant. She was so happy, so excited, she went to see her ex-boyfriend Sandman without calling, without giving him any warning. Right?” Bravery shrugged indifferently. “Once she got to town she started calling him. But he was in Romania and couldn’t take her calls. So she got a cab and went straight to the House of Horrors. Nobody there either. But Millie had keys, so she let herself in. When she couldn’t reach Sandman she called Stan Weird. Only he was drunk and couldn’t tell her anything useful. And then she called you, didn’t she, Mr. Bravery?”</p>
+<p>“I don’t know about that colorful backstory of yours…” Bravery waved his hands in front of his face. “But yes, Millie did call me that evening.”</p>
+<p>“What did she want?”</p>
+<p>“To know where Sandman was.”</p>
+<p>“What did you tell her?”</p>
+<p>“That he was away on business. He’d be back in a couple of days.”</p>
+<p>“That’s all?”</p>
+<p>“Yes, that’s all! I was at the bar! I have an alibi!”</p>
+<p>“We checked your alibi again, Mr. Bravery, and you know what’s interesting? You were there. That much is true. But after eight that night, right after Millie Jones called, nobody saw you there again. You left, Mr. Bravery!”</p>
+<p>“Where’d you go, Colin?” Castle asked. “To the House of Horrors? To talk to Millie?”</p>
+<p>“You just wanted to talk, right?” Beckett picked up the thread.</p>
+<p>Colin shook his head helplessly.</p>
+<p>“You don’t have a body!” he kept mumbling.</p>
+<p>“Millie never left the House of Horrors, did she? Forensics is on the way over there and I’ll bet you anything they find her this time.”</p>
+<p>“Why’d you kill her, Colin?”</p>
+<p>“It… it was an accident!” Bravery all but screamed. “She was so happy about the wonderful new life they were going to have, her and Bobby and the baby… And me? What about me?! I put years of my life into that place! I worked so hard! Bobby promised to make me a partner… But if he’d found out about the baby he’d have walked away from it all. I know he would! What happened with Abby really got to him… He loved Millie. That whole month, every single day since they broke up, he’d get drunk and cry on my shoulder about how sorry he was she’d left… He was already thinking about selling the House, running the numbers. If he’d found out she was pregnant that would’ve clinched it!”</p>
+<p>* * *</p>
+<p>“Well, Castle, even without your demons this one gives me the chills!”</p>
+<p>“He confessed to everything?” Espo asked.</p>
+<p>“Yeah,” Beckett confirmed. “Millie thought Bravery was a friend. She told him everything. He snapped and stabbed her. She died instantly.”</p>
+<p>“Why leave the body in the house?”</p>
+<p>Beckett shrugged.</p>
+<p>“He’d been drinking. As far as we know his car was in the shop, so he had no way to move her.”</p>
+<p>“And that’s when he decided to disguise her as one of Sandman’s creepy dummies?”</p>
+<p>“Yeah. He drained as much blood out of the body as he could and glued animal hides all over her in Sandman’s workshop. It was clever. The smell of those badly cured hides masked the smell of the body.”</p>
+<p>“He didn’t have time to clean up the blood because the pizza guy spotted it and Bravery had to go out the window to get away from the cops,” Castle picked up where Beckett left off.</p>
+<p>“One thing I don’t get. How come Sandman didn’t notice the new ‘dummy’?”</p>
+<p>“Aha!” Castle held up a finger. “Bravery thought of that! He told Sandman that while he was out of town he’d been offered an incredible deal and bought some new dummies, and that they’d already started arriving. The minute Sandman got back, Bravery showed up with a couple of dummies he’d bought in a hurry. He put them next to Millie’s body so she wouldn’t stand out. In all the confusion Sandman never paid attention to how many there were or when they’d actually arrived.”</p>
+<p>“The rest of the dummies were delivered on our very first morning there. Sandman looked embarrassed at the time and now we know why! He’d gone all the way to Romania specifically to get new dummies. And here was Bravery buying a whole batch behind his back. But Sandman let it go, figuring it really must’ve been a great deal.”</p>
+<p>“What a horrible way to die,” Ryan said sadly.</p>
+<p>“That really is one hell of a house!” Espo sighed.</p>
+<p>* * *</p>
+<p>“Daaaaddy!” A redheaded whirlwind hurled itself at Castle the moment he opened the door.</p>
+<p>“Hey, honey!” He kissed the top of his daughter’s head.</p>
+<p>“How did your investigation go, darling?” Martha asked, swirling the wine in her glass.</p>
+<p>“Oh, don’t ask! But I’m just about ready to reconsider my position on the horror genre!”</p>
+<p>“That bad?”</p>
+<p>“Worse.”</p>
+<p>“You know, Dad, I’ve decided to spend Halloween with you and Grams after all…” Alexis chirped.</p>
+<p>“Kira’s parents took the whole family off to Europe,” Martha murmured.</p>
+<p>“Got it,” Castle murmured back, then added more loudly, “Well, I’m glad to see family still comes first with you, young Padawan.”</p>
+<p>“Me too, Daddy! Love you.”</p>
+<p>“Love you too, sweetie.”</p></div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

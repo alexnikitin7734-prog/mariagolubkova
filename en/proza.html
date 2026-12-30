@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
+<title>Maria — Fiction</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+.edition{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+.season .edition{grid-column:2/-1;margin-top:0}
+</style>
+<link href="/language.css" rel="stylesheet"/>
+<script defer="" src="/language.js"></script>
+</head>
+<body>
+<a aria-label="Русский" class="language" href="/proza.html" hreflang="ru" lang="ru">RU</a>
+<div class="gate" id="gate"><div><b>18+</b><p>This collection includes stories for adults. By continuing, you confirm that you are at least 18 years old.</p><button id="ok18">I’m 18 or older</button><button onclick="location.href='teksty.html'">Leave</button></div></div>
+<script>
+(function(){var g=document.getElementById('gate'),k='age18';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}
+if(!ok)g.classList.add('on');document.getElementById('ok18').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}g.classList.remove('on')}})();
+</script>
+<div class="top"><a href="teksty.html"><svg viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg>Writing</a></div>
+<header class="hero"><h1>Fiction<i></i></h1><p>Original fiction and stories set in the worlds of Harry Potter, Castle and Gone with the Wind, 2020–2022. Stories for adults are marked 18+.</p></header>
+<div class="sh"><h2>Original fiction</h2><span>no prior reading needed</span></div>
+<section class="list three after"><a class="card" href="proza/165337.html"><div class="meta">2022 · Original fiction <span class="age">12+</span></div><h2>Transmutation</h2><p>Any ordinary morning on any ordinary day could be your last.</p><span class="more">Thriller · Short story</span><span class="edition">English</span></a><a class="card" href="proza/159568.html"><div class="meta">2021 · Original fiction <span class="age a18">18+</span></div><h2>The Path of the Heart</h2><p>Written for round two of Monsieur 2, Kink Edition, in the Pistils and Stamens category. Prompts 15 and 91 were a rescue at auction and wet clothes clinging to the body. The keyword was “island”. Miss a good old-fashioned romance? Suffering from an acute shortage of sunsets, pirates and damsels in distress? We’ve got you covered!</p><span class="more">Parody, historical romance · Short story</span><span class="edition">English</span></a><a class="card" href="proza/158625.html"><div class="meta">2021 · Original fiction <span class="age a18">18+</span></div><h2>They</h2><p>She wanted absolute love. Written for round one of Monsieur 2, Kink Edition, in the Pistils and Stamens category (NC-17). Prompts included touchless intimacy, attraction to inanimate objects, telepathic and empathic bonds, and sex against a wall.</p><span class="more">Romance · Short story</span><span class="edition">English</span></a></section>
+<div class="sh"><h2>Fanfiction</h2><span>best read after the original</span></div>
+<div class="sh sub"><h2>Harry Potter</h2></div>
+<div class="cap" id="season">Protego Maxima Detective Agency · Season One in five parts, in reading order, 2020–2021</div>
+<ol class="season"><li><a href="proza/153503.html"><b>1</b><h3>Protego Maxima Detective Agency</h3><p>How Draco Malfoy and Hermione Granger came to set up the Protego Maxima Detective Agency.</p><div class="meta">2020 · Novella <span class="age">12+</span></div><span class="edition">English</span></a></li><li><a href="proza/154090.html"><b>2</b><h3>Flufflings</h3><p>The agency’s first case. Draco and Hermione agree to help a sweet elderly lady find out what happened to her pets.</p><div class="meta">2020 · Novella <span class="age">12+</span></div><span class="edition">English</span></a></li><li><a href="proza/155880.html"><b>3</b><h3>When Spirits Want to Leave</h3><p>On All Hallows’ Eve, Hermione and Draco have a missing ghost to find.</p><div class="meta">2020 · Novella <span class="age">16+</span></div><span class="edition">English</span></a></li><li><a href="proza/156148.html"><b>4</b><h3>A Sinful, Slutty Outfit</h3><p>A few days at the Protego Maxima Detective Agency will leave their mark on Draco.</p><div class="meta">2020 · Novella <span class="age a18">18+</span></div><span class="edition">English</span></a></li><li><a href="/proza/156751.html"><b>5</b><h3>Shibari</h3><p>Someone is kidnapping and killing Muggle sex workers. As Draco and Hermione follow the trail, they find themselves up against a criminal mastermind.</p><div class="meta">2020 · Novel <span class="age a18">18+</span></div><span class="edition">In Russian</span></a></li></ol>
+<section class="list two after"><a class="card" href="proza/165304.html"><div class="meta">2022 · Harry Potter <span class="age">12+</span></div><h2>Fanfic Noir</h2><p>In this damp grey city, no one has the right to bright, sparkling happiness.</p><span class="more">Drama, parody, AU · Novella</span><span class="edition">English</span></a><a class="card" href="/proza/166519.html"><div class="meta">2021 · Harry Potter <span class="age a18">18+</span></div><h2>The Agreement</h2><p>He turned. She had drawn up her knees and curled up on the unmade bed, her palms tucked under her cheek. “Sing me a lullaby.” Draco gave a wry smile. “Unlikely. Go to sleep, Granger.”</p><span class="more">Romance, humour, hurt/comfort · Novel</span><span class="edition">In Russian</span></a><a class="card" href="proza/159915.html"><div class="meta">2021 · Harry Potter <span class="age a18">18+</span></div><h2>The Curse</h2><p>Written for round two of Monsieur 2, Kink Edition, in the Broomstick Flights category. Prompts 28 and 190 were the temptation to break someone’s vow of abstinence and erotic dreams. “After all of that, how is it possible we’re strangers again?” Sometimes chance makes you do something you couldn’t have imagined in your wildest dreams.</p><span class="more">Supernatural, hurt/comfort · Short story</span><span class="edition">English</span></a><a class="card" href="proza/159960.html"><div class="meta">2021 · Harry Potter <span class="age">6+</span></div><h2>Hatchability</h2><p>For the Harry Cotter category of the Whiskers, Paws and Tail contest. Gather round (closer now!) for a magical tale that may or may not be true. There’ll be beasts of every stripe, a little witch full of bright ideas and a crafty ginger cat.</p><span class="more">Fairy tale · Short story</span><span class="edition">English</span></a></section>
+<div class="sh sub"><h2>Castle</h2></div>
+<section class="list two after"><a class="card" href="proza/165335.html"><div class="meta">2022 · Castle <span class="age">12+</span></div><h2>House of Horrors</h2><p>There’s blood, but no body. Richard Castle and Detective Kate Beckett head to the House of Horrors to investigate.</p><span class="more">Mystery · Novella</span><span class="edition">English</span></a><a class="card" href="proza/173659.html"><div class="meta">2022 · Castle <span class="age a18">18+</span></div><h2>A Little Tradition</h2><p>When you want something big to start small. And soon.</p><span class="more">PWP · Short story</span><span class="edition">English</span></a></section>
+<div class="sh sub"><h2>Gone with the Wind</h2></div>
+<section class="list one after"><a class="card" href="proza/175682.html"><div class="meta">2022 · Gone with the Wind <span class="age a18">18+</span></div><h2>It’s Simple</h2><p>The evening after Scarlett visits Rhett in jail.</p><span class="more">PWP · Short story</span><span class="edition">English</span></a></section>
+<footer>Maria · fiction</footer>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Hatchability — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/159960.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>Hatchability<i></i></h1><p>Harry Potter · Fairy tale · Short story · 2021 &nbsp;<span class="age">6+</span></p><p>For the Harry Cotter category of the Whiskers, Paws and Tail contest. Gather round (closer now!) for a magical tale that may or may not be true. There’ll be beasts of every stripe, a little witch full of bright ideas and a crafty ginger cat.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt">
+<p>(=^･ｪ･^=)</p>
+<p>Once upon a time, in a fairy-tale kingdom far, far away, in a land of enchantment where magic held sway, there lived a little girl called Hermione. And no ordinary little girl was she, but a real, true, honest-to-goodness witch!</p>
+<p>And who should live with her but a great ginger scamp of a cat by the name of Crookshanks. Though, truth be told, he wasn’t altogether a cat. For somewhere in his family tree there’d been a sprinkling of creatures so rare as to be almost mythical, creatures that to this very day are quite unheard of in some parts of the world. Kneazles, they’re called.</p>
+<p>The cat-who-wasn’t-quite-a-cat had a fine life with that little girl, for she was as clever as clever could be. A sweet face, a gentle touch, always a cuddle to spare and a scratch behind the ear. For some reason the other children all stood to attention in her presence, though behind her back they called her a know-it-all, a swot and a terrible bore. Crookshanks paid precious little heed to such trifles. His girl suited him down to the ground. He’d gaze at her through orange eyes narrowed to slits of sheer delight and purr a great infectious purr. He couldn’t believe his luck.</p>
+<p>One summer holiday the girl and her cat went to stay with relations in the prettiest little village by the sea. Crooksy (for that was the girl’s pet name for her half-Kneazle) spent his days strolling grandly about the garden, catching nimble dragonflies of every colour and collecting wriggly lizard tails.</p>
+<p>On the day in question Crooksy was busy, as usual, with important cat business when he heard a curious commotion coming from a low, slightly lopsided shed at the bottom of the garden.</p>
+<p>“Oh, you little… Merlin!” The voice was unmistakably Hermione’s. There was a little squeal, a glug and a sort of hiss.</p>
+<p>Crookshanks padded down the path to the shed. He sprang onto the sill and peered through the cloudy little window. The place was thick with the strangest smoke, all the colours of the rainbow, and there was his girl, coughing fit to burst and waving her arms about in a vain attempt to clear the air.</p>
+<p>Crookshanks gave a loud miaow and a questioning look. The girl caught sight of him, turned scarlet and came out of the shed.</p>
+<p>“Crooksy, I wasn’t doing anything dangerous, cross my heart and hope to die!” she protested, working the door back and forth like a pair of bellows to get the smoke out faster.</p>
+<p>The cat snorted, arched his back, fluffed out his tail and turned round on the spot. Scepticism bristled from every hair.</p>
+<p>“Well, all right, perhaps a little… But nothing like last time!”</p>
+<p>The cat let out a piercing “Mia!” and gave his tail a nervous twitch. He remembered Last Time exceedingly well. Some of the blue checks and raspberry-red spots had yet to fade from his magnificent ginger coat.</p>
+<p>Now, the thing was, Hermione went to a special school for children who could do magic. During the holidays all these children were strictly, expressly forbidden to cast spells. Deep in his conservative little feline soul, Crooksy thoroughly approved of this arrangement.</p>
+<p>Only his girl was an unusual girl. She pined for magic and for new things to learn. And so it had long been her custom, dating back to the days before she even went to magic school, to devote each summer to Brewing.</p>
+<p>When she was still a witless little kitten of a thing, with no inkling of the power that lay asleep inside her, biding its time, the girl would spirit pots and little milk pans away from under her mother’s nose, build a hearth beneath them out of sticks and twigs and straws, and begin to b-r-e-w. She was spellbound by the bubbling, the billowing steam, the way one substance turned into another. It took the child quite some time to recover from the first occasion on which she saw her mother boil an egg and then make a jelly.</p>
+<p>Of course, in the beginning these brews were very little use for anything. Mostly the girl was finding out what happened to various substances when you applied heat. Still, there were some encouraging results. Hermione invented no fewer than three recipes for fragrant hot chocolate, one exquisite cornflower tea, a wonderfully light tadpole soup and her speciality of the house, toffee!</p>
+<p>Oh, the tales the neighbourhood children told of those beetles, leaves, feathers, dragonfly and butterfly wings, caught for ever in sweet, brightly coloured glassy syrup on a stick! (Every last one of their parents, for some reason, was horrified to catch their little darling blissfully licking a candied fly or dung beetle. But there you are. Grown-ups. What can you expect?)</p>
+<p>Her repertoire also included all manner of household brews. A splendid bluey-greeny dye, a perfume that smelt of fresh baking, a repellent for cabbage white butterflies and, for some reason, boys. The precise workings of this last preparation remain a subject for further study. The fact remains that the moment Hermione dabbed a little on her skin, boys would scatter in all directions, yelling blue murder.</p>
+<p>Naturally, once the girl went to Hogwarts School of Witchcraft and Wizardry, her recipes underwent a few changes… So did her aims.</p>
+<p>By now the shed had more or less aired out. Back inside, the girl flew straight to a little cauldron bubbling cosily away on a camping stove. Crookshanks made a graceful entrance. He meant to stay and keep an eye on his clever little simpleton.</p>
+<p>With a neat leap he gained the very top of a shelving unit, a most convenient perch commanding a splendid view of the workbench and the girl. Crookshanks took a lazy look round. Yes, just as he remembered it. Endless shelves running the length of the walls, two enormous shelving units and a great expanse of worktop. Every surface was packed tight with boxes of every size and little drawers of every description. A few, as you might expect, held gardening things and tools. The rest were filling up with the treasures of Crooksy the cat and Hermione the girl.</p>
+<p>There were pebbles, shells, dead little crabs and fish, dried seaweed and coloured sand gathered on walks along the shore. Bugs and spiders, whole and in bits, twigs, leaves, flowers, nests, feathers and samples of soil brought back from the woods. Several little jars of the cat’s own fur, whiskers and claw clippings.</p>
+<p>All these the girl collected with great care for use in future brews. The cat had also proved an inexhaustible source of mice, birds, moles, lizards and even, on one occasion, a grass snake, all proudly presented to his mistress. For all the horror in her eyes and the feebleness of her protests, Hermione carefully dried every last specimen and filed it away in a drawer.</p>
+<p>The girl gave the cauldron a stir with a long-handled spoon, dipped several curious glass tubes with little markings on them into it, one after another, and, muttering to herself, made a note in a fat exercise book.</p>
+<p>Crooksy, curled into a ball, dozed with the occasional glance at his curly-headed little witch of a troublemaker. On the bench lay a stack of books whose spines had something to say about alchemy and witches “from Salem to the present day”.</p>
+<p>A fly flew into the shed. Buzzing fit to deafen the dead, it bounced off the furniture, battered the windowpane and went home by way of the open door, leaving behind the blissful, ringing silence of a summer afternoon.</p>
+<p>“Interesting… Alcohol content eight per cent.” Hermione scribbled in her exercise book. “Boiling point… let’s see…” She dipped another glass rod into the cauldron. “Oh! A hundred and forty-eight degrees! Goodness…” The girl stopped to think. “It was a different consistency last time. And yet the only difference between mixtures eight and three is…” She murmured a string of barely audible figures, leafing through her notes and consulting tables.</p>
+<p>Then she lined up four vessels on the worktop and divided the contents of the cauldron equally between them. She took down several little boxes from various shelves and set them all on the bench, evidently meaning to get out some ingredients.</p>
+<p>In all this bustle Hermione jogged the shelving unit on which the cat had settled, disturbing his peaceful slumber. Crooksy cast a cursory glance round the room and was just about to nod off again when a sharp needle of fear pierced his little heart.</p>
+<p>The fur rose on the back of his neck. He looked wildly about him, every fibre of his being telling him that something was wrong. He drew in great gulps of air, trying to catch the scent of whatever was making him so uneasy. Uneasy? Why, he was in a downright panic!</p>
+<p>The girl turned at the sound of hissing.</p>
+<p>“Crooksy, what’s the matter? Got wind of somebody?” She peered out of the window, saw nothing of interest and returned to her mixtures. She dropped a few blades of grass into three of the vessels, took the lid off the jar of Kneazle whiskers, or vibrissae, and picked out a few.</p>
+<p>And then, with the dreadful certainty that what was about to happen could neither be prevented nor undone, Crookshanks knew the source of his fear. No, his terror! It was Hermione. Or, to be precise, what Hermione was doing at that very moment.</p>
+<p>With a frantic yowl the cat launched himself into the air before he’d even had time to think. If only he could get there in time, if only he could stop… But he couldn’t.</p>
+<p>A brilliant flash, a ringing in his ears so unbearable it itched, and the last thing the cat’s fading consciousness registered was a fine blue ripple of light sweeping up the shed and everything in it, from floor to ceiling. Then darkness.</p>
+<p>Coming to, Crookshanks twitched his whiskers. He cautiously opened one eye and discovered he was lying on the girl’s tummy. She too was gradually coming round, stroking the cat with one hand and nursing a spectacular new bump on the crown of her head with the other.</p>
+<p>“Oops. I think something went a bit wrong…” The girl gave him a guilty look, then gently felt his plump little person all over for injuries. Finding none, she stroked the disgruntled cat’s head. “Oh, come on, nothing terrible happened. And I did learn something new…”</p>
+<p>The cat, who didn’t share her enthusiasm, stretched each paw in turn, wiggled his ears and embarked on a close inspection of his coat, giving himself a thorough wash as he went. He was getting heartily sick of the girl’s experiments, in which he sometimes found himself an unwilling participant. Crooksy fell to wondering what all the other, ordinary children did in summer. He’d seen the children next door tearing through the woods, building a fort in a tree and swimming in the sea. Perhaps, thought Crookshanks, he ought to introduce his girl to somebody…</p>
+<p>Before he could finish the thought, Mrs Granger’s voice floated out from the house, calling her daughter in for some watermelon. Hermione pulled a face, hastily finished an entry in her exercise book, patted the cat on the head and set off for the house.</p>
+<p>Crookshanks was washing his left hind paw as the girl crossed the threshold. All at once he felt every hair on his body stand on end. Frozen in a ridiculous pose with one paw pointing skywards, he surveyed his surroundings suspiciously. There was a faint click behind him. Crooksy whipped round just in time to see a grey pincer disappearing into a bottle of paint thinner that had stood on the floor in a dusty corner since time immemorial.</p>
+<p>The cat blinked in astonishment and shook his head. When he looked again, the bottle was standing firmly on six little grey pincers and looking about it. The cat gulped audibly.</p>
+<p>Just then Hermione came back into the shed, muttering something about an exercise book and her silly head. She collected what she needed, gave the dumbstruck cat a pat and dashed outside again. All this time Crooksy’s astonished gaze had never left the bottle, which had drawn in all its pincers the moment the girl came in and was now pretending to be a perfectly ordinary, run-of-the-mill bottle of paint thinner.</p>
+<p>At first the cat thought he’d imagined the whole thing and must have bumped his head in the fall after all. But the moment Hermione left, that same faint crackling, along with little squeaks and rustlings, began to come from every direction. The cat sprang to all fours, fluffed up his tail and coat, arched his back and hissed, backing into a safe corner. Or so he hoped. For something quite extraordinary was happening in the shed.</p>
+<p>Somehow, by magic, Hermione had brewed a mixture which, on contact with the whiskers of a half-Kneazle, set off a reaction whose shock wave brought every inanimate object in its path to life. Crookshanks could barely keep up with the transformations going on all around him, his head jerking this way and that.</p>
+<p>Every last little thing in the shed was coming alive, sprouting scales, fur, spines, pincers or claws, paws and wings, glittering with beady eyes of every shape and colour. For the first time in his life Crookshanks knew what it was to feel faint. He shot out of the shed like a bullet and went racing off in search of his girl.</p>
+<p>He found Hermione at the dining table on the terrace on the far side of the house, out of sight of the shed at the bottom of the garden. He sprang onto her lap and gave several long, plaintive miaows. This was so unlike her pet that Hermione grew anxious.</p>
+<p>Remembering the recent explosion, she examined him again, while he struggled desperately to get free and yowled at the top of his lungs. Crooksy wanted the girl to follow him to the shed. He’d go a few steps, sit down and look at her for several seconds in invitation. Then back he’d come to Hermione’s feet and extend the invitation all over again. On the third attempt she finally grasped that the cat wanted to take her somewhere.</p>
+<p>“Mum, can I go and play with Crooksy? He wants me to come and see something,” Hermione asked.</p>
+<p>“Go on, then, but don’t be long. The roast’s nearly ready.” Mrs Granger smiled.</p>
+<p>Crooksy waited, shifting impatiently from paw to paw. The moment Hermione set off after him, he gave up all pretence of restraint and made for the shed as fast as four paws could carry him. As he ran in, he saw that the newly fledged wildlife, having got the hang of its assorted little legs and wings, was already spreading out in all directions.</p>
+<p>But the very instant Hermione appeared in the doorway, before she’d even blinked the bright sunlight out of her eyes, every single object resumed its inanimate form and did its best to return to its old place.</p>
+<p>“Well, what was it you wanted to show me?” The girl looked at the cat enquiringly.</p>
+<p>Crooksy was in a state of profound shock. He had no idea what to do next. He’d never expected such behaviour from the new little creatures. A few objects hadn’t quite made it back to their native habitats. Several lighters for the camping stove, for instance, which had turned into adorable hairy little caterpillars, hadn’t made it back onto the bench and now lay scattered on the floor. The cat went up to them, miaowed pointedly and prodded them with a paw.</p>
+<p>“What? You want to play with these?” asked the astonished girl.</p>
+<p>Crookshanks closed his eyes theatrically. He’d spotted an old watercolour in a picture frame. It used to hang on the wall and at the moment of the great transformation had become a big, lacy white butterfly. Now it dangled awkwardly over the edge of the windowsill, a thread caught on a splinter.</p>
+<p>“The picture must have fallen down in the explosion,” Hermione concluded, giving the cat a rub on the back of the neck and heading for the door. “I’ll play with you later, Crooksy. Go and chase some beetles for now. Mum’s waiting for me.” She gave him a warm smile and off she went.</p>
+<p>Of course, the moment she was out of sight everything stirred again, as if hatching out of its everyday shape and turning into beasts, birds and insects the like of which the world had never seen. It wasn’t quite so terrifying the second time round, so Crookshanks had a better look at how it was done.</p>
+<p>More than anything it resembled chicks hatching from eggs, only here absolutely any object could serve as the egg. There’d be a crack and a fine line would creep across the surface of, say, a book. Out would poke a little beak, then a fin, followed by the entire fluffy body of some curious species of shaggy grass snake.</p>
+<p>And yet there was never a scrap of shell left over. The object seemed to be drawn into the new creature, becoming its very flesh. What particularly impressed Crooksy was seeing a swarm of tiny assorted arthropods clamber out of a drawer, whereupon the drawer itself turned into something oddly reminiscent of a tortoise.</p>
+<p>At some point, gazing placidly upon this wild, riotous profusion of life, Crooksy decided that since there was nothing he could do about it, he might as well leave things as they were. He climbed the nearest spreading apple tree and settled comfortably among its branches to watch all manner of creatures creeping away in all directions from the shed at the bottom of the garden.</p>
+<p>After the small fry came the cupboards, the shelves and the bench. Finally the shed itself hatched into an enormous bird with a long neck and three legs. The bird gobbled up an apple from the nearest apple tree, flapped its wings, took off and settled down to roost in the fir next door.</p>
+<p>As it happened, the humans never ventured into the garden that day. After a post-lunch rest they’d set off in a merry throng for the beach, and that evening they had supper by the fire to the lovely, lilting strains of a guitar.</p>
+<p>For all his firm resolve to stop worrying about the shed that had crawled away, Crooksy still felt a certain responsibility. So he kept a close eye on what had gone where and what it was up to. Happily, the creatures proved peaceable and reasonably modest in their appetites. They simply wandered about the neighbourhood getting to know the world.</p>
+<p>Very, very early the following morning, Crookshanks, tucked up in his very own basket in Hermione’s bedroom, woke to the reflections of brilliant blue flashes sweeping across the garden. He had a delicious stretch, jumped onto the windowsill and looked out.</p>
+<p>If cats could laugh, Crookshanks would most certainly have laughed. Somehow, a few moments earlier, the magic that had brought the shed and everything in it to life had run out, and all the objects had resumed their original shapes. Their final whereabouts, however, bore very little resemblance to their original ones.</p>
+<p>The poor old fir tree sagged visibly under the weight of the little shed perched in its branches. And the whole garden, flowerbeds and vegetable patch alike, was now curiously populated by the contents of the shed. Strangest of all were the little drawers which, in their days as tortoise-like creatures, had been making steadily for the sea. Drawers once more, they’d come to a standstill halfway there, frozen in a most peculiar single file.</p>
+<p>Crooksy chuckled inwardly, quietly glad it was all over, stretched himself thoroughly and went back to his basket to see how a most intriguing dream about emerald-green lizards turned out.</p>
+<p>(=^･ｪ･^=)</p>
+</div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

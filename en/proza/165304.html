@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fanfic Noir — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/165304.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>Fanfic Noir<i></i></h1><p>Harry Potter · Drama, parody, AU · Novella · 2022&nbsp;<span class="age">12+</span></p><p>In this damp grey city, no one has the right to bright, sparkling happiness.</p></header>
+<main class="read"><nav class="toc"><a href="#g1">Chapter 1</a><a href="#g2">Chapter 2</a><a href="#g3">Chapter 3</a><a href="#g4">Chapter 4</a><a href="#g5">Chapter 5</a><a href="#g6">Chapter 6</a><a href="#g7">Chapter 7</a></nav><h2 id="g1">Chapter 1</h2><div class="txt"><p>Mr Potter stood looking out of the window. Raindrops ruled the cold glass with fine, close-set vertical lines. Wet grey asphalt, shapeless wads of newsprint. The city wept for its own colourless greyness, cold tears seeping from a washed-out sky that had sprung a leak.</p>
+<p>In every drop that trickled past the detective’s nose you could make out a perfect upside-down replica of the grey room behind him.</p>
+<p>Bloody grey, thought Mr Potter wearily. I’m sick to death of this stale, bloody grey.</p>
+<p>Behind him the bell over the door gave a muffled jangle. Mr Potter spun round to find a tall, statuesque woman.</p>
+<p>‘Miss!’ he greeted the newcomer, tipping his hat, his voice hoarse from long disuse.</p>
+<p>The woman glided into the office and deftly adjusted her fur wrap. In the presence of such opulence the office suddenly looked small, dusty and distinctly shabby.</p>
+<p>Mr Potter cleared his throat and sat down behind the desk, waving his visitor to the armchair opposite.</p>
+<p>‘Mind?’ His eyes indicated the cigarettes.</p>
+<p>The woman smiled languidly and from the folds of fur emerged a delicate white hand with blood-red nails. Between two slender fingers she held a long ebony cigarette holder. She took a snow-white cigarillo from a silver case, fitted it into the holder and leaned gracefully towards him.</p>
+<p>Harry hastily flicked his lighter. Once the cigarillo was lit the woman sank back in her chair. Her features blurred elusively in the blue haze of tobacco smoke.</p>
+<p>Mr Potter grunted and picked up a packet of Horcruxes from the edge of the desk. He tapped it on the desktop, deftly plucked out a cigarette, lit it and took a long, appreciative drag.</p>
+<p>In all that pitch-grey gloom the cheerful little light at the tip of his cigarette seemed utterly alien.</p>
+<p>‘Harry Potter.’ He tipped his hat again with his free hand. ‘To what do I owe the pleasure, Miss…’</p>
+<p>‘Miss Lovegood. Luna Lovegood.’ She batted inexcusably long eyelashes.</p>
+<p>‘Well, Miss Lovegood… What can I do for you?’</p>
+<p>‘Mr Potter, you were recommended to me as a professional. Uncompromising but discreet.’</p>
+<p>Mr Potter’s eyebrows crept up.</p>
+<p>‘By whom, if I may ask?’</p>
+<p>‘A friend of mine,’ Miss Lovegood evaded the question with a languid smile. ‘The fact is, Mr Potter, I need your services.’</p>
+<p>‘Maid pinched the family necklace?’ Mr Potter grinned.</p>
+<p>Miss Lovegood pouted.</p>
+<p>‘No!’ she said petulantly. ‘My father’s been murdered!’</p>
+<p>Mr Potter whistled.</p>
+<p>‘My dear young lady, you want the police for that.’</p>
+<p>‘You don’t understand!’ A note of hysteria crept into Miss Lovegood’s voice. ‘They’ve closed the case! They won’t listen to me!’ She stamped a little foot in a satin slipper. ‘I know who the murderer is.’ Lowering her voice, Miss Lovegood edged up to the desk and leaned towards Mr Potter. ‘It’s my stepmother!’</p>
+<p>She gave a defiant toss of her hair.</p>
+<p>‘I want you to prove my stepmother’s guilt, Mr Potter! I’ll pay!’</p>
+<p>Mr Potter smiled crookedly.</p>
+<p>‘Let’s take it from the top, sweetheart. Do you want me to prove your stepmother’s guilty or find out who killed your father?’</p>
+<p>‘Prove she’s guilty!’</p>
+<p>‘Then I’m afraid we can’t do business, miss. Good day to you and thanks for dropping by.’</p>
+<p>Miss Lovegood glared at Mr Potter. For several seconds a struggle played out across that pretty little face. Leave and slam the door behind her or give in to this contrary detective?</p>
+<p>‘Very well! Have it your way! Mr Potter, I’m asking you to find my father’s murderer. I know perfectly well it was her anyway!’ Miss Lovegood smiled triumphantly.</p>
+<p>‘What makes you so sure?’</p>
+<p>‘Intuition.’ His visitor gave a little smile. ‘Sometimes I hear voices…’</p>
+<p>‘And what do they say?’</p>
+<p>‘That she’s guilty!’</p>
+<p>‘Who needs a judicial system, eh, Miss Lovegood?’</p>
+<p>‘You’re not very tactful!’ Miss Lovegood declared, rising to her feet.</p>
+<p>‘Well, I’m hardly your lady’s companion,’ Mr Potter countered. ‘I’ll take the case, Miss Lovegood.’</p>
+<p>‘Splendid,’ the girl snapped and swept out of the office into the gloom of the chilly night.</p>
+<p>* * *</p>
+<p>Mr Potter hunched against the cold and turned up his coat collar. The abrupt movement dislodged a cold drop of rain from the nap of the coat and sent it racing down his neck, insinuating itself between his shoulder blades. A wave of gooseflesh swept over Mr Potter’s body. He hated it. This endless rain, the slush, the filth, the grey, the damp, the clammy cold. He had only to shut his eyes to see a dazzling radiance, white, clean, smooth, sparkling, bright, warm and tender. Where this lost paradise of his might be he couldn’t say, but his heart ached dully, bleeding longing in the grip of all this drab, everyday ugliness.</p>
+<p>He’d managed to nip into the Third Precinct and get Mr Lovegood’s file from Sergeant Bane for a carton of Horcruxes.</p>
+<p>Mr Lovegood had been a big industrialist. Made a fortune growing something, some rare variety of plum, or discovering some animal or other. Mr Potter hadn’t bothered with the details. The late Xenophilius had recently married again, this time a pretty little starlet, Miss Parkinson (now the widowed Mrs Lovegood).</p>
+<p>The authorities had no questions for Mrs Lovegood, since her brand-new hubby had breathed his last a long way from home. He’d gone to Europe on business and died there quite suddenly. Hence the slapdash, cursory air of both the account of the crime scene and the autopsy findings. Clearly a number of agencies had tossed the case back and forth across borders and from one department to the next. Every report bore a fistful of signatures. You couldn’t have traced a thing if you’d wanted to.</p>
+<p>The pathologist’s report mentioned extensive degenerative changes in the parenchymatous organs and, after several pages of protracted bickering among the experts, concluded that death had resulted from a rare, spontaneous allergy to some foodstuff.</p>
+<p>In other words, the experts had concluded that Mr Lovegood had been poisoned. They just happened to consider it a fluke. An accident. He was abroad. There simply wasn’t anyone there to poison him on purpose. Allegedly.</p>
+<p>The file also contained numerous statements and complaints about the conduct of the investigation from Miss Lovegood, daughter of the deceased.</p>
+<p>Mr Potter chuckled at the memory of that colourful little number.</p>
+<p>Nobody took the highly strung young lady’s statements seriously. Mr Potter was actually surprised that a girl so excitable, with her ‘voices’, seeing conspiracies everywhere and openly accusing the Department of corruption, hadn’t been packed off where she belonged for a little preventive treatment for ‘hysteria’.</p>
+<p>Mr Potter now understood perfectly well what had brought her to him. The case itself, though, had unexpectedly caught his fancy. Suddenly he was curious about this femme fatale and how she’d managed to bump off hubby without arousing the faintest suspicion in anybody. For some reason Mr Potter believed Luna Lovegood. He sensed in her that ache of helplessness, the weariness of never being able to prove a thing. Yet she still fluttered, this butterfly caught in the web of a plodding, indifferent system. Fluttered, shedding precious dust from her fragile wings, but still she beat them, beat them…</p>
+<p>* * *</p>
+<p>Miss Parkinson, as the widowed Mrs Lovegood had entered herself in the register, was staying at the Slytherin Palace Hotel.</p>
+<p>Clearly, while the estate was in probate, the two women had dispensed with the pretence of getting along and gone their separate ways. Miss Lovegood stayed on at the family estate in the country and Mrs flitted off to town and took a room at the hotel.</p>
+<p>Mr Potter knew this because he was a first-rate detective. He had eyes and ears in every hotel in town. So it had taken him no time to locate Mrs Lovegood. Mr Potter knew something else about the Palace too. The hotel (with its more or less legal brothel), the adjoining club (with its underground casino) and the restaurant (where nobody had ever heard of Prohibition) all belonged to the Malfoy family.</p>
+<p>The Malfoys ran a major crime syndicate, one of three in the city.</p>
+<p>The city had long since been carved up into spheres of influence and things now hung in a precarious sort of balance. The authorities turned a blind eye to the mob and its dirty dealings so long as the boys played at being law-abiding citizens and kept their bloody feuds off the public streets.</p>
+<p>Bright and early Mr Potter had installed himself in the hotel bar with an excellent view of the grand staircase leading up to the guest tower, known to all the locals for some reason as the Dungeons. Mr Potter was genuinely puzzled. Why? He’d been upstairs himself. The place was sheer luxury! Gold, marble, brocade, crystal. The Malfoys spared no expense on their guests. Making a show of money was a family trademark.</p>
+<p>Mr Potter watched the play of light in his glass of single malt. It slid down the sides like thick treacle, catching fire in little flares of amber.</p>
+<p>Harry’s neck hurt. So did his head. The front of his head hurt like hell, somewhere round the forehead.</p>
+<p>He grinned.</p>
+<p>Falling to pieces, old man! Sure, you’re tired, but this is a cushy little number! Would you rather be sitting in some alley in a puddle of somebody’s piss? It’s light in here. Warm. Dry! Crystal and beautiful women wreathed in exquisite perfume. Chin up, kid!</p>
+<p>Towards evening, by which time Mr Potter was pretty well oiled at his observation post and finishing his second packet of Horcruxes (he’d even had to send a bellboy to the club for cigarettes), down the stairs she came.</p>
+<p>Mr Potter didn’t know how the ladies brought it off, but she was dazzling. The long slit in the skirt of her black evening gown (mourning, ha ha!) appeared to end a shade above the legal limit. Hair long and dark as the void itself caught the light of a hundred lamps and gave it back a thousandfold, glittering like a jewel set with myriads of black diamonds.</p>
+<p>Mr Potter whistled softly.</p>
+<p>A slim, graceful hand rose, a long cigarette holder poised between delicate fingers. A dozen men made an involuntary start, but only one silent, impeccably trained doorman materialised at this incredible woman’s side to offer her a light. She smiled the smile of a well-fed cat, lit up and floated towards the entrance to the club.</p>
+<p>‘Well, well!’ An appreciative click of the tongue sounded just above Mr Potter’s ear. ‘Some doll!’</p>
+<p>‘That’s not very respectful of you,’ Mr Potter grumbled, fishing a money clip out of his jacket. He meant to settle up and follow Mrs Parkinson-Lovegood into the club.</p>
+<p>‘Oh, sir! With the greatest respect!’ The barman gave him an oily wink. ‘We’ve got quite a flood of beauties here this season.’</p>
+<p>‘Really?’ Mr Potter enquired listlessly, mostly to avoid seeming peculiar and aloof. He patted his pockets for change for a tip.</p>
+<p>‘I could tell you more,’ the barman drawled.</p>
+<p>Mr Potter took a closer look at him. He was casting unmistakable glances at the cigarettes.</p>
+<p>Mr Potter grunted.</p>
+<p>‘Well then…’ Squinting a little, he read the lad’s name badge. ‘Tom.’ He held out the packet. ‘Help yourself.’</p>
+<p>The barman brightened considerably, took a cigarette and, after a furtive glance round, lit up. Drawing the fragrant smoke deep into his lungs, Tom broke into a blissful smile.</p>
+<p>‘Trying to give up,’ he offered by way of excuse, for some reason.</p>
+<p>‘Not in this town,’ Mr Potter replied, for some reason.</p>
+<p>Silence fell. Mr Potter drummed his fingers on the granite counter.</p>
+<p>‘So what’s this about a bumper crop of beauties?’ he prompted.</p>
+<p>‘Oh yes, right. It’s just… something’s brewing. I’m telling you.’ He took a luxurious drag and blew a blue-grey smoke ring. ‘Mark old Tom’s words. That many chicks in one place means trouble.’</p>
+<p>‘What chicks, Tom?’ Mr Potter had to prompt him again.</p>
+<p>‘Beauties, birds, call ’em what you like.’ He shrugged. ‘Mr Weasley’s never had such a selection, no sir! Madame B.’s over the moon. Put her prices up threefold. One of the girls had her kid sister come out to join her, little Asty. Turns out she’s a songbird. Word is the young boss himself has his eye on her.’</p>
+<p>‘Interesting,’ Mr Potter said approvingly. ‘Keep ’em.’ He nodded at the Horcruxes and made for the Chamber of Secrets nightclub.</p></div><h2 id="g2">Chapter 2</h2><div class="txt"><p>Inside, the club was steeped in a pleasant half-light. Blue-grey clouds of smoke hung over the tables. Pretty girls in playful sequinned livery circulated with trays of cigarettes. Mr Potter crooked a finger at one and bought a packet.</p>
+<p>The room was half empty. The regular evening show wasn’t due to start for another couple of hours and the crowd had yet to arrive. In the middle of the room a low platform served as a stage. On it stood a snow-white grand piano and several other instruments.</p>
+<p>This was where the Dragon’s Little Stars performed, Draco Malfoy’s pretty protégées. Alas, none lasted long on this makeshift Olympus. The girls succeeded one another like the days of the week.</p>
+<p>Wide balconies flanked the stage on either side, usually occupied by the chorus line. Adjoining one balcony was a spacious recess enclosed by columns hung with heavy drapes. This alcove served as a private box for the Malfoy family and their intimates.</p>
+<p>Sure enough, Mr Potter had no trouble recognising the tall, broad-shouldered platinum blond up there tonight as Malfoy Junior. Beside him was a great redheaded bruiser Mr Potter took to be Ron Weasley, local pimp and young Malfoy’s right-hand man.</p>
+<p>Mr Potter picked the table deepest in shadow, lit up and took stock. He spotted Miss Parkinson immediately. She sat in regal state in the very centre of the room, a cocktail in a triangular glass before her, an obsequious waiter fussing about her. As far as Mr Potter could tell she never took her eyes off the spot where Ron Weasley was holding forth loudly with much waving of arms.</p>
+<p>Shopping for a new husband already, sweetheart? thought Mr Potter in admiration.</p>
+<p>Miss Parkinson summoned the waiter with a nod and asked him something in an undertone, her eyes still on the young men. The waiter glanced furtively at the boss, bent to her ear and began whispering fervently. She nodded along, one foot swinging gently in time. When the waiter drew back she rewarded him with a conspiratorial smile and a saucy wink. So utterly dazed was the poor fellow that he backed towards the kitchen with a clumsiness that had Mr Potter fearing for everything in his path.</p>
+<p>Mr Potter had got through a glass of whisky that went down like liquid fire when the place began to liven up considerably. The crowd was gathering. A low hum of conversation and laughter rose on all sides. Harry caught a passing cigarette girl, slipped her a couple of notes and asked about the evening’s programme. Tonight, it turned out, another of the Dragon’s little songbirds was due to perform. The sweet-voiced Miss Astoria Greengrass.</p>
+<p>Judging by the girl’s injured pout as she muttered, ‘What does he see in that little squirt anyway?’ the rumours Tom the barman had been spreading were true. Mr Potter grinned, picturing Miss Parkinson and the as yet unknown Miss Greengrass doing battle for young Malfoy’s heart. (Surely our little puss hadn’t set her cap at Weasley!) It’d put an all-out gang war in the shade.</p>
+<p>A stir ran through the management box. First a great hulk of a fellow with long hair tied back in a ponytail came running up and began whispering to Malfoy, gesticulating wildly. Malfoy promptly beckoned a waiter over and now the waiter was making for the kitchen at a brisk trot.</p>
+<p>Something’s up, Mr Potter thought grimly.</p>
+<p>He hadn’t long to wait. Enter, with great pomp, the proprietor of the establishment and head of the family, Lucius Malfoy. He was surrounded by a group of fit-looking men making little effort to conceal the holsters bulging under their roomy overcoats. Lucius bestowed gracious smiles on the regulars and shook hands with a few of the guests. Mr Potter thought sourly that Malfoy looked like a clown taking his bows.</p>
+<p>Malfoy Senior settled beside his son and a glass of something with a distinguished amber gleam was brought to him at once.</p>
+<p>From his table Mr Potter couldn’t hear a word the mobsters were saying, but he had a splendid view of Miss Parkinson. The predatory gleam that kindled in the young lady’s eyes at the sight of Lucius didn’t escape him.</p>
+<p>Soon the Malfoys were joined by the better-looking half of the family, Narcissa Malfoy. She swept gracefully through the room, shedding her furs into the arms of the chauffeur who escorted her.</p>
+<p>Mr Potter knew him. His name was Scabior and he’d been a hell of a good fellow once, before money and power got to him. He’d run errands for Malfoy for a while, then Lucius had assigned him to his wife as bodyguard and chauffeur.</p>
+<p>Mr Potter whistled softly as he saw Scabior’s hand linger, quite by accident of course, a little too long on Mrs Malfoy’s elbow as he helped her out of that sumptuous wrap. Why, those two are having an affair! it struck Mr Potter. Dangerous game you’re playing, pal. Oh, very dangerous!</p>
+<p>Dinner was served to the Malfoys, Scabior left and Miss Parkinson smoked languidly, her beautifully drawn lips pursed in a pout.</p>
+<p>Then the lights dimmed throughout the room and a large bearded man in white silk livery embroidered with gold thread began to play the piano. Some tune that was all the rage these days. Mr Potter didn’t keep up with the city’s musical life. The fellow was a virtuoso.</p>
+<p>White circles of light sprang to life above the stage. A heavy curtain stirred and a creature from another world floated into the spotlight.</p>
+<p>Mr Potter squeezed his eyes shut, fighting an urge to shake his head. When he opened them the nymph was still there. In fact she’d stepped up to the microphone and begun to sing in a voice of pure crystal. She was as insubstantial and unreal as an elusive dream on the edge of sleep, when it’s time to wake up but what you’re dreaming is so sweet you want to linger in bed just a little longer.</p>
+<p>She was a dream come to life, a warm little patch of dancing sunlight that by some extraordinary miracle had strayed into their bleak grey world.</p>
+<p>Tall, slender, fair-haired, the girl seemed to come from somewhere else entirely. Her floor-length gown of snow-white silk fitted like a glove, draping her delicate figure beautifully. Her long blonde hair was dressed in the latest fashion, glossy, swept smoothly back from her forehead and falling in heavy waves down its length.</p>
+<p>And when she sang, the hair stood up on the back of your neck and your mind switched off all by itself and carried you away on a dream, somewhere far, far from here.</p>
+<p>Mr Potter drew breath and unclenched his fists. He looked down at his hand. The packet of cigarettes in it was crushed beyond recognition.</p>
+<p>He swallowed. Nothing like this had ever happened to him. For a few seconds it was as though he could feel his heart. There it was. In his chest. Beating. It had always been there. He’d just never paid it any attention. And now look. One glance at this girl and Mr Potter felt something… It had been so long since he’d felt anything at all.</p>
+<p>And Miss Greengrass sang on. Something about birds and endless fields and bridges. By the second half of the song she’d visibly relaxed, come out of herself, and now the sound of that magical voice poured out freely, enfolding the little room. She wore a dreamy smile, quite lost in her song.</p>
+<p>Recovering himself a little, Mr Potter looked round to gauge the audience’s response. Most of the girls wore neutral expressions. The men, on the other hand, appeared to be taking a keen interest in the proceedings. Young Malfoy’s eyes glittered hungrily, while his mother looked on with ill-concealed displeasure.</p>
+<p>Between numbers Draco Malfoy called out ‘Bravo!’ and Mr Potter caught the frightened, hunted look Miss Greengrass shot the boss. More to this than meets the eye too, thought Mr Potter.</p>
+<p>Suddenly his heart went out to this fragile girl. He wanted to help her somehow, protect her, give her a shoulder to lean on. He beckoned a waiter over and told him to send the girl a bottle of champagne.</p>
+<p>At the end of her act Miss Greengrass thanked the audience with practised ease. Several bouquets and the champagne were brought up on stage. The girl smiled sadly as she took her applause.</p>
+<p>The waiter whispered in her ear and her eyes swept the room, lingering on a couple of men and on him, on Harry. Before he could make sense of that look, there before him, blotting out the whole grey world, was white. A white dress, white hair and a dazzling, snow-white smile.</p>
+<p>‘Hello,’ said the nymph, holding out her hand. ‘I’m Astoria. I’m so glad you enjoyed my act.’</p>
+<p>Mr Potter pressed the slender, cool fingers to his lips.</p>
+<p>‘Call me Harry,’ he introduced himself with a cough. ‘You were enchanting.’</p>
+<p>‘Oh, thank you.’ She gave him a sweet smile.</p>
+<p>‘May I buy you a…’ He didn’t want to let her go.</p>
+<p>‘You already have.’ Astoria’s laugh rang like crystal.</p>
+<p>‘I’d like to get to know you better.’</p>
+<p>She studied him for several seconds, her face utterly serious.</p>
+<p>‘You have kind eyes, Harry.’</p>
+<p>‘And you have sad ones.’</p>
+<p>She smiled wryly.</p>
+<p>‘It was a sad song.’</p>
+<p>‘No, that’s not why.’</p>
+<p>She glanced uneasily over her shoulder. Mr Potter followed her gaze and saw young Malfoy watching them, his lips pressed into a thin line.</p>
+<p>Astoria shivered.</p>
+<p>‘I’m afraid I have to go.’</p>
+<p>Mr Potter caught her hand at the very last moment. He ran a finger gently over the soft skin and raised her hand to his lips.</p>
+<p>‘It’s been a great pleasure meeting you, Miss Greengrass,’ he said, still holding her hand in his.</p>
+<p>‘The pleasure’s mutual, Harry.’ She gently slipped her hand free and covered the place he’d kissed with her other hand. Then she tossed her hair, smiled and walked away.</p>
+<p>Mr Potter lit a cigarette, conscious of Draco Malfoy’s heavy stare. Meanwhile Astoria went round to several other guests to thank them for their flowers and gifts.</p>
+<p>Emerging from the haze of enchantment, Mr Potter resumed his interrupted surveillance of Miss Parkinson. Once he’d spotted her interest in the Malfoys he’d decided to let things ride for a while. Nothing would bring Mr Lovegood back, Miss Parkinson showed no signs of skipping town and he could spare a Malfoy or two in any case. Why, it might work out beautifully. Mr Potter could catch the minx in the act next time she tried her little marriage-and-murder trick. She clearly had no intention of staying in mourning long.</p>
+<p>Scabior strolled in just as Mrs Malfoy finished dinner and retired to the ladies’ room to touch up her face. Lucius too laid down his cutlery and lit a cigar. When Mrs Malfoy returned Scabior helped her into her furs and the three of them made a stately exit. Young Malfoy shot such a venomous look at Scabior’s back that if looks could kill the chauffeur would have dropped dead. He knows! Mr Potter realised.</p>
+<p>* * *</p>
+<p>The evening continued with live music and a few couples drifted out onto the floor to dance. The third number was suddenly announced as ladies’ choice and a beautiful tall dark-haired girl approached Draco.</p>
+<p>‘Ladies ask the gentlemen,’ she said in a deep velvet voice.</p>
+<p>Draco was considerably taken aback but rose to his feet all the same.</p>
+<p>‘Well, then it’s my lucky night.’ He smiled gallantly and offered the lady his hand.</p>
+<p>‘I hope so.’ She returned his smile.</p>
+<p>‘Draco Malfoy,’ Draco introduced himself, leading her onto the dance floor.</p>
+<p>‘Pansy Lovegood. Parkinson before I married. Widow.’</p>
+<p>Draco raised a surprised eyebrow.</p>
+<p>‘To be a widow at your age you’d have had to murder your husband.’ His partner’s widening eyes told Draco the compliment had come out rather badly. ‘I… I meant…’ he began to explain, but a little smile from her stopped him.</p>
+<p>‘What if you’re not far wrong? Aren’t you afraid?’</p>
+<p>‘Terrified.’ He swept her into a graceful turn. ‘What brings you to our city?’</p>
+<p>‘What makes you think I’m from out of town?’</p>
+<p>‘You’re staying at this hotel.’</p>
+<p>‘How observant of you.’</p>
+<p>‘My family owns the hotel and this club.’ Draco couldn’t keep a note of smugness out of his voice.</p>
+<p>‘What a lovely business,’ Pansy said with a smile, apparently little impressed. ‘Draco, could you help me with something?’</p>
+<p>‘At your service.’</p>
+<p>‘As you so rightly observed, I’m new in town and I hardly know a soul. I have a present from my late husband. A racehorse. I’d like to sell him.’</p>
+<p>‘What breed?’ Draco asked with interest.</p>
+<p>‘Purebred Arabian.’</p>
+<p>‘Interesting.’</p>
+<p>‘Do you know much about horses?’</p>
+<p>‘Yes, racing’s a passion of mine.’</p>
+<p>‘Fancy that!’ She smiled sweetly. ‘Care to take a look at him?’</p>
+<p>‘What colour is he?’</p>
+<p>‘Black.’</p>
+<p>Draco considered a moment.</p>
+<p>‘I rather think I would.’</p>
+<p>‘Oh, how perfectly wonderful.’ A dazzling smile lit Pansy’s face.</p></div><h2 id="g3">Chapter 3</h2><div class="txt"><p>Mr Potter watched the young couple dance and wished he could hear what they were saying. He hadn’t missed the way Miss Parkinson slipped the musicians some money to announce ladies’ choice. So she was up to something. Either she wanted to pump young Malfoy for information or she needed to arrange another meeting, in private.</p>
+<p>The moment the dance was over Miss Parkinson took warm leave of Malfoy Junior, who gallantly kissed her hand, and went up to her room. Mr Potter decided to linger at the club a little longer. Astoria was still here. Harry hoped some excuse might present itself to talk to her again.</p>
+<p>She sat in the management alcove slowly sipping champagne from a tall flute, staring blankly ahead. Her thoughts seemed a long way away.</p>
+<p>When Malfoy returned to his table he said something to Weasley that made him guffaw. Astoria flushed and sprang up to leave but Malfoy caught her by the hand and pulled her onto his lap.</p>
+<p>Mr Potter’s fists clenched till the knuckles showed white. Somehow mastering the impulse to charge over there and tear the little bastard’s filthy paws off, Harry sat motionless as stone. Only the muscles working in his jaw and the thunder and lightning in his eyes betrayed any sign of life.</p>
+<p>Astoria tried to get up. Malfoy held her fast. She planted both palms against his shoulders and struggled harder. Weasley guffawed again and Mr Potter finally snapped and leapt to his feet. The moment it became clear the girl wanted no part of this, his patience ran out. He had no idea what he meant to do next, but Harry was quite sure of one thing. That bastard would never lay another finger on her.</p>
+<p>Malfoy, however, seemed to tire quickly of the game. He let the girl go and exchanged a few more words with Weasley, who nodded, stood up and went off somewhere.</p>
+<p>Astoria was saying something heatedly to Malfoy. He nodded lazily along.</p>
+<p>Satisfied the girl was out of danger, Mr Potter signalled to the waiter as though that were what he’d stood up for. He had to order another whisky.</p>
+<p>Ten minutes later the room came alive. A dozen girls in risqué outfits ran in laughing loud and clear. Behind them came Weasley, surveying his charges with a proprietary air and a smug grin.</p>
+<p>In an instant the girls had scattered across the room to settle on the knees of old acquaintances or make new ones.</p>
+<p>Mr Potter noticed Astoria sit up at the girls’ entrance. One slender blonde with an elusive resemblance to Astoria hung back from the others, coming slowly into the room. Her eyes wandered over the faces of the guests. At the sight of her Astoria drew herself up and ran to meet her. The girls embraced.</p>
+<p>Weasley came over and barked something in displeasure. The girls sprang apart in fright. Astoria looked helplessly round at Malfoy, her eyes pleading with him for something. He smirked and said something to Weasley, who threw up his hands in surrender. The girls ventured timid smiles and Astoria took the other girl by the hand and drew her to the nearest table.</p>
+<p>Just then a peal of laughter distracted Mr Potter from his contemplation of the girls. Right beside him stood a heavily painted, half-naked young woman with a tremendous mop of flaming red curls.</p>
+<p>‘Hello, hero. Buy a girl a cocktail?’ she enquired sweetly.</p>
+<p>‘Sit down.’ Mr Potter signalled to the waiter to bring his guest a drink.</p>
+<p>‘A handsome boy like you all alone.’ She produced a cigarette holder.</p>
+<p>Mr Potter offered her his packet. She deftly hooked out a cigarette with her manicured talons, fitted it into the holder and leaned in towards Harry, waiting for a light.</p>
+<p>‘Waiting for the right girl.’</p>
+<p>‘Here?’ She laughed and he shrugged. ‘Well, honey, what if it’s me?’</p>
+<p>She fluttered her lashes and he gave her a rather crooked smile.</p>
+<p>‘What’s a girl like you doing here?’</p>
+<p>‘Like me?’ She arched an exquisitely shaped brow.</p>
+<p>‘Like you.’ He nodded. ‘Beautiful. Alive.’</p>
+<p>‘We’ve all got a story, honey. Let’s not spoil the evening.’</p>
+<p>‘All of you? Even those two, say?’ Mr Potter indicated Astoria and the other girl. He remembered the barman’s story and suspected they were sisters.</p>
+<p>‘Oh, certainly.’ His guest glanced over at the girls. ‘The Greengrass sisters have a story all right.’</p>
+<p>‘They look happy enough,’ Mr Potter said to bait her.</p>
+<p>It worked. His guest gave a mirthless little snort and began.</p>
+<p>Astoria and Daphne were sisters from an ancient family fallen on hard times. Just when their parents ran into money trouble little Daphne managed to fall for the wrong guy. He needed cash in a hurry and the best she could come up with was to borrow it from Malfoy’s people. When the time came to pay up, her beau was nowhere to be found. All that was left was little Daphne. And that was quite enough. To square the debt they handed her over to Ron Weasley and Madame B. Now baby Daphne had a ten-year contract with the Malfoys.</p>
+<p>And there this story, common enough these days, would have ended if Daphne’s sister Astoria hadn’t come to the rescue. She begged Madame B. to let her sister go, offered to take her place and heaven knows what else. Madame wouldn’t budge. She’d already told Weasley to throw the girl out when, for better or worse, Draco Malfoy spotted her.</p>
+<p>And whatever Malfoy saw in the girl, he offered her a job at his club. Said it’d shorten Daphne’s contract.</p>
+<p>And Astoria said yes. What else could she do?</p>
+<p>Then quite by accident somebody discovered the girl could sing beautifully and that was how she’d come to be a bona fide star of the Chamber of Secrets. The young boss had taken such a shine to the girl he’d even started paying her attentions. Only now he clearly had no intention of letting her sister go. He knew the little birds would fly the coop the minute he did and that’d be the last he’d see of either of them.</p>
+<p>* * *</p>
+<p>Having seen his guest on her way, Mr Potter went back to watching the Greengrass sisters. When Astoria made for the exit he darted after her.</p>
+<p>‘Astoria!’ he called just as she reached the doors.</p>
+<p>She turned. Across her face in quick succession flashed bewilderment, recognition, surprise.</p>
+<p>‘Harry? What do you want?’</p>
+<p>‘To help you.’</p>
+<p>She laughed.</p>
+<p>‘I doubt even you could manage that.’ She smiled sadly.</p>
+<p>‘Solving problems is my business.’ He took a card from his pocket and held it out to her.</p>
+<p>‘“Harry Potter, Private Detective”,’ Astoria read. ‘There’s nothing in my life to investigate, Harry.’ The faint smile lingered on her lips.</p>
+<p>‘I’ll help you with your sister.’</p>
+<p>Her face clouded instantly.</p>
+<p>‘No, you won’t. Nobody can help us.’</p>
+<p>‘Let me try!’</p>
+<p>‘No! They’ll kill you. It means nothing to them.’</p>
+<p>‘You don’t want me killed?’</p>
+<p>‘Of course I don’t!’</p>
+<p>‘Why?’</p>
+<p>‘How could anyone want somebody killed?..’</p>
+<p>‘Is that the only reason?’</p>
+<p>‘Perhaps not the only one…’</p>
+<p>There was a stir in the room. Somebody was coming their way.</p>
+<p>‘See you soon,’ Astoria said quickly and flitted away, slipping the card into her pocket.</p>
+<p>Mr Potter wandered over to the bar. His thoughts were in a muddle. The evening had thrown up a lot of questions.</p>
+<p>His head buzzed, his tongue could barely move and Mr Potter had long since lost count of his drinks. The barman rolled his eyes at his drunken mutterings with the ease of long practice. He’d hinted more than once that it was time Harry went home.</p>
+<p>‘I’ll mix you a little something, pal.’ The barman reached for a bottle. ‘My old man taught me. Champion boozer, he was. Calls it the Deathly Hallows. Get a dead man back on his feet, this will!’</p>
+<p>Harry gave a drunken nod.</p>
+<p>‘See how strange it is?..’ he mumbled, pursuing some private conversation. ‘I’m a calm man. Level-headed. I’m rash… ra-tion-al!’ He held up a finger. ‘And her? Oh! Delicate as a flower… What would she want with…’</p>
+<p>The barman set a shot glass down in front of him with a bang.</p>
+<p>‘Drink up, mister. You’ll feel better.’</p>
+<p>‘Thaaaanks.’ Harry tipped the contents of the glass down his throat. Swallowed and screwed his eyes shut. He had a feeling steam was about to come pouring out of his ears. The scalding liquid plummeted into his stomach, apparently incinerating everything in its path. Harry coughed, tears springing to the corners of his eyes.</p>
+<p>The barman laughed good-naturedly.</p>
+<p>‘Hang in there, pal. You’ll feel better in a second.’</p>
+<p>And as if his body had taken its orders from the barman, Harry suddenly felt cool, light, refreshed. He drew a deep breath. A gentle breeze blew through his head, sweeping away every last one of the evening’s hungover doubts. The evening’s? The way he felt, his whole life’s!</p>
+<p>And at that very moment two men came up to the bar and stationed themselves on either side of Mr Potter.</p>
+<p>‘Pal, we need a little chat,’ one of the bruisers grunted.</p>
+<p>‘Must’ve missed the part where we became pals,’ Harry muttered. He looked up and caught Malfoy watching them. Ah. ‘Boss said “Fetch”, did he? Learnt “Sit” yet?’</p>
+<p>‘Move it, funny man.’</p>
+<p>Something hard pressed into Harry’s ribs. The other bruiser had a holster bulging under his jacket.</p>
+<p>They went out the back way into a dark alley.</p>
+<p>‘What’s the problem, boys?’</p>
+<p>‘The boss’s girl,’ said one, punching Harry in the stomach. He doubled up, coughing.</p>
+<p>‘Don’t think about her. Don’t look at her. Forget her,’ the other chanted, working steadily away at Harry’s ribs.</p>
+<p>For all the relative clarity in his head, Mr Potter’s body was still very much the worse for drink. He tried to defend himself, but there were two of them and while one hit him the other held his elbows from behind.</p>
+<p>They gave him a thorough going-over till he hung like a sack in their arms, then dumped him in a dark corner of the alley.</p>
+<p>Eyes squeezed tightly shut, Harry lay on the ground trying to catch his breath. Every battered inch of him ached mercilessly, shot through with stabs of pain, but nothing seemed broken. So I ended up in a puddle in an alley tonight after all, he thought, trying to shift his head so his ear wouldn’t lie in the water.</p>
+<p>Five minutes or so later he felt strong enough to try getting up. He brushed off his coat as best he could, clutched his savagely stinging side and hobbled away with a pronounced limp.</p>
+<p>He felt sick and cold and it hurt. It’s this bloody, godforsaken, bone-chilling town, he thought, walking further into the dark, dissolving without a trace into the grey half-light of night.</p></div><h2 id="g4">Chapter 4</h2><div class="txt"><p>She blew a speck of dust off the Potter Investigations sign, shifted the files to get a better grip and, miraculously dropping nothing, managed to depress the handle with her elbow, hold the door open with her hip and squeeze through. Depositing the files on her desk, she brushed a stray lock out of her eyes. She adjusted the full bun low on her neck, straightened her skirt and inspected her blouse for loose threads, stray hairs or, heaven forbid, an undone button. Now everything was in order and she was quite sure of it. Another working day had begun.</p>
+<p>Her main task today was to go through the last few days’ papers and magazines and find everything pertaining to Mr Lovegood, his business, his public life and, of course, his demise. For extra credit she was to dig up information on Mrs Lovegood going rather further back.</p>
+<p>As the lady’s history appeared to extend beyond the confines of their city, a trip to the public library would be in order. The girl smiled. It promised to be a simply splendid day!</p>
+<p>As if in answer to that thought, the parquet on their landing gave a plaintive creak under somebody’s heavy tread. The girl glanced at the wall clock. Too early for Mr Potter. She knew he’d been tailing the suspect last night and quite reasonably assumed it might have been a long evening. She didn’t expect him before noon at the very earliest.</p>
+<p>She eased open the top drawer of her desk and checked for the little lady’s revolver. It was there. Crime hardly ran rampant here in broad daylight, but this particular argument often proved decisive in a dispute between a slip of a girl and some furious unfaithful husband or hapless lover her boss had exposed.</p>
+<p>Reflecting ruefully that her splendid day was rapidly shaping up to be one of the worst, the girl braced herself and waited.</p>
+<p>She hadn’t long to wait. A loud, ugly crash and the door, kicked clean in, flew sideways in a shower of shattering glass. The girl gave a startled cry. She’d steeled herself for an unpleasant scene, but this was too much.</p>
+<p>The sign bearing the name of their detective agency landed at her feet. Two men stood in the doorway. A broad-shouldered redheaded giant flexing his fingers one by one and an immaculately groomed, imposing blond with a sneer on his face.</p>
+<p>‘How dare you?!’ the girl cried, rather more hysterically than she’d intended.</p>
+<p>‘Where’s Potter?’ the blond asked, ignoring her question.</p>
+<p>‘He’s not here!’ she said defiantly.</p>
+<p>‘Excellent. We’ll leave a message then. Ronald.’ The blond nodded to the redhead, who swept a section of the card index off the nearest shelf onto the floor.</p>
+<p>The girl cried out again.</p>
+<p>‘No!’ She’d only just finished cataloguing their cases with a new system of tags! Days of work down the drain! ‘Stop it! This minute!’</p>
+<p>The redhead grinned and crossed reception to Mr Potter’s office door.</p>
+<p>‘Now, now, sweetheart, no need to get so worked up. We won’t touch you.’ The blond gave her a nasty smile.</p>
+<p>‘Get out of here at once!’ she yelled.</p>
+<p>The blond regarded her with curiosity.</p>
+<p>‘Aren’t you a brave little thing. But I’m afraid I must decline your request.’</p>
+<p>She could feel the adrenaline coursing through her blood, feel the heavy thud of her heart in her chest, feel a thousand needles prickling in her fingertips. And she felt anger, such pure… No! Fury! So dazzlingly bright! And helplessness.</p>
+<p>No, damn them, she wasn’t helpless! Not her!</p>
+<p>A crash came from Mr Potter’s office. The girl dived for the drawer and straightened up clutching her tiny revolver in both hands.</p>
+<p>‘Get out!’ she flung at the blond.</p>
+<p>He turned to her and contemplated the revolver in her hands with interest.</p>
+<p>‘Pretty little thing. But you’re not serious, are you, doll?’</p>
+<p>Her answer was the click of the hammer being cocked.</p>
+<p>She watched the blond through narrowed eyes, praying her hands wouldn’t shake. Her heartbeat thundered like an alarm bell in her ears as she tried desperately to work out what to do next and how far she was prepared to go.</p>
+<p>‘I’m counting to three!’ she warned, her voice ringing with tension.</p>
+<p>The blond smirked and put his hands on his hips so that his jacket fell open to reveal a holster and the butt of a gun. An enormous gun.</p>
+<p>‘And what are you going to do then, baby?’ the blond asked easily. He seemed perfectly at ease with the whole affair. In fact it appeared to be affording him considerable entertainment.</p>
+<p>‘Three!’ Her taut little voice rang out.</p>
+<p>Something bulky toppled over in the office.</p>
+<p>‘Do you know who I am?..’ the blond asked.</p>
+<p>‘Two!’ The girl kept counting, undeterred.</p>
+<p>‘I’m Draco Malfoy and if you shoot…’ He never got to finish. She said ‘One!’, shifted the barrel just above his head and pulled the trigger. A shot rang out.</p>
+<p>The blond went pale. Something new flickered in his eyes.</p>
+<p>He turned, following the path of the bullet, and examined the hole in the wall with care.</p>
+<p>‘Ronald!’ he called. ‘We’re leaving.’</p>
+<p>‘Boss? I heard a shot.’</p>
+<p>‘Imagining things. Our little Miss… What is your name, by the way?’ He turned to the girl.</p>
+<p>‘Miss Get Out of Here!’</p>
+<p>The blond chuckled appreciatively.</p>
+<p>‘As I was saying, our little miss has politely asked us to take our leave. And when a girl asks me like that, how can I refuse?’</p>
+<p>The redhead took in the scene, paying particular attention to the way the girl held the revolver in her slender fingers.</p>
+<p>‘What about the message?’</p>
+<p>‘I think the gist of it’s clear enough, and the young lady will oblige us. Won’t you, sweetheart?’</p>
+<p>‘If it gets you out of here any faster!’</p>
+<p>‘Absolutely. Tell Potter to keep away from the Slytherin, the Malfoys and Miss Greengrass.’</p>
+<p>She snorted. A woman. All this over a woman!</p>
+<p>The girl waved the revolver a couple of times and cocked it again to remind her uninvited guests that her patience had its limits.</p>
+<p>‘Pleasure meeting you, miss.’ The blond gave her a parting salute and a charming grin and both men left.</p>
+<p>* * *</p>
+<p>‘Hell of a girl, wouldn’t you say?’ Draco asked Ron once they were out on the street.</p>
+<p>‘Who? That skinny little runt?’</p>
+<p>Draco shrugged.</p>
+<p>‘She shot at me!’</p>
+<p>‘Funny sort of fetish you’ve got there, boss,’ Ron snorted.</p>
+<p>Draco grinned.</p>
+<p>‘I mean she stood up to me! Right to my face.’</p>
+<p>‘Maybe she’s just stupid.’ Ron shrugged.</p>
+<p>‘She doesn’t look stupid… Find out everything about her. Her name, who her parents are, where she’s from. Everything!’</p>
+<p>‘Boss, what about Astoria? She’s why we’re here.’</p>
+<p>‘We’re not married. We’re not even lovers. I just want everyone to know Astoria’s mine! And I don’t want anybody touching what’s mine. That goes for all my girls.’</p>
+<p>‘Got it, boss.’</p>
+<p>* * *</p>
+<p>Mr Potter set off for the office after dropping into the nearest speakeasy for a dose of single-malt painkiller. After last night his whole body hurt, and his head into the bargain.</p>
+<p>Halfway down the corridor to his office he knew something was wrong. There was no glass in the front door.</p>
+<p>Inside he found Hermione sitting on the floor amid the broken glass, sorting papers into files.</p>
+<p>He’d been incredibly lucky to find her. Clever and dogged, observant and energetic, Miss Hermione Granger was the perfect secretary and assistant. She was training to be a nurse, worked evenings at the hospital and volunteered at an orphanage on weekends. By some miracle she had the energy and the heart to go round.</p>
+<p>‘What happened?’</p>
+<p>She raised her head.</p>
+<p>‘Who’s Miss Greengrass?’</p>
+<p>‘What are you talking about?’</p>
+<p>‘You’ve been asked to stay away from her.’</p>
+<p>‘I see. Are you all right?’</p>
+<p>She gave a vague shrug.</p>
+<p>‘I shot at Draco Malfoy…’</p>
+<p>‘You… what?! Is he hurt?’</p>
+<p>She gave a little sob. A tear rolled down her cheek.</p>
+<p>‘I fired a gun at a human being!’</p>
+<p>Mr Potter took her by the shoulders and helped her up off the floor.</p>
+<p>‘Tell me exactly what happened, Hermione!’</p>
+<p>‘I wanted them to leave. There were two of them, Malfoy and some redhead. They started turning the place upside down! And I… I said I’d shoot if they didn’t leave. And they didn’t believe me and I…’</p>
+<p>‘You shot at them? But you missed?’</p>
+<p>She nodded, then shook her head, then nodded again.</p>
+<p>‘I shot the wall. And then they left. They said you were to stay away from the Slytherin, the Malfoys and Miss Greengrass.’</p>
+<p>Hermione’s lips trembled.</p>
+<p>Harry drew the girl to him and held her tight.</p>
+<p>‘I’m sorry. I’m sorry you had to go through that on my account.’</p>
+<p>She pulled away and looked him in the eye.</p>
+<p>‘Is this all over a woman, Mr Potter? Just a woman?’</p>
+<p>‘No. It’s more than “just a woman”… There are several lives at stake! Futures. This Malfoy’s a slippery little slug who all but sells innocent young girls into slavery.’</p>
+<p>‘And… what are you going to do?’</p>
+<p>‘I don’t know yet…’</p>
+<p>There was a delicate cough from the doorway. Harry spun round and froze. Astoria stood in the doorway. Her white skirt suit seemed to glow in the surrounding gloom.</p>
+<p>‘I didn’t mean to interrupt,’ she began. ‘I could come back later…’</p>
+<p>‘No, no!’ Harry sprang a good three feet away from Hermione, who was wiping her tears on the back of her hand and studying the visitor with interest. ‘It’s quite all right.’</p>
+<p>‘What happened here?’ Astoria asked, looking round.</p>
+<p>‘Your boss dropped in.’</p>
+<p>‘Malfoy?’ she gasped.</p>
+<p>Harry nodded.</p>
+<p>‘But… how did he know?’ She went noticeably pale.</p>
+<p>Harry shrugged.</p>
+<p>‘Must’ve seen us talking last night.’</p>
+<p>‘Then I’d better go. All I do is cause trouble!’ Harry thought he heard tears in her voice.</p>
+<p>‘Wait!’ He took a step towards her, ready to stop her if necessary. ‘What did you come here for?’</p>
+<p>‘You said you could help…’ She took a lace handkerchief from her pocket and dabbed at her eyes. ‘But now I see you can’t!’</p>
+<p>‘Hold on! Nothing’s changed. I still want to help you and your sister.’</p>
+<p>Hermione, who’d been standing nearby all this time, began to feel decidedly in the way. With a cough and a barely audible murmur about an early lunch, she snatched her handbag off the desk and slipped out of the office.</p>
+<p>Harry took another step towards Astoria and gathered her hand in both of his.</p>
+<p>‘Astoria, I’ll help you whatever it costs me.’</p>
+<p>‘But… why?..’ she breathed, almost inaudibly.</p>
+<p>He drew her closer by the hand till there was barely any space between them. He could feel the warmth of her body, smell the delicate fragrance of her exquisite perfume, see the stir of air lift the fine hairs that had escaped her coiffure, see her long eyelashes flutter and a hot blush rise in her pale face.</p>
+<p>‘Because I love you, Astoria…’ He closed the last few inches between them and claimed her cool lips in a demanding kiss.</p>
+<p>For an instant she went rigid, still as a statue, but a second later she was kissing him back, her arms round Harry’s neck, her slender fingers running through his hair.</p>
+<p>‘Oh, Harry! I don’t believe you,’ Astoria said, drawing back a fraction, breathing hard.</p>
+<p>‘I’ll prove it!..’</p></div><h2 id="g5">Chapter 5</h2><div class="txt"><p>Draco paced his dark-panelled office. He couldn’t get the girl they’d met at Potter’s out of his head.</p>
+<p>The moment he closed his eyes those eyes of hers were there to haunt him, blazing with fury and determination. He gazed at that image in his mind and longed to see her with her hair all tumbled, in the grip of passion… She was so alive! Something real in the wooden puppet show that surrounded him on every side. He was so tired of soft, languorous women with their slow, syrupy ways. And this sharp, fiery, unbending girl had taken up permanent residence in his fantasies. He wanted to know everything about her. What would it be like to have her in his life and to be in hers? What would it be like to have a life together?..</p>
+<p>‘Witch!’ Draco swore under his breath. He simply couldn’t fathom how in the course of one none-too-pleasant encounter the girl had managed to take complete possession of his thoughts.</p>
+<p>Ronald had found out everything he needed to know. Nursing school, the orphanage, the hospital. She was virtue on legs. Practically a saint. What could he possibly offer her?..</p>
+<p>‘Ronald!’ Draco opened the door, but the only person outside his office was one of his father’s bodyguards, sitting reading a newspaper. ‘Hey! Find Weasley and bring him here,’ Draco told the guard. The man nodded and left.</p>
+<p>Hell, what was he going to do?..</p>
+<p>He sat with his head buried in his folded arms on the desk.</p>
+<p>The sound of the door opening broke into the relentless round of thoughts and images circling through Draco’s head.</p>
+<p>‘Boss?’ Ron called.</p>
+<p>‘Ronald! I need you to do something for me.’ Draco lifted his head.</p>
+<p>‘Yes, boss.’</p>
+<p>‘Buy a bouquet of roses. The biggest you can find. White! Long stems. And send them to Miss Granger.’</p>
+<p>‘Potter’s girl?’ Ron said in surprise.</p>
+<p>‘His secretary,’ Draco said through his teeth.</p>
+<p>‘Sure she is.’ The big man snorted.</p>
+<p>‘Don’t you dare talk about her like that! Don’t you even dare think about her like that!’</p>
+<p>‘Sorry, boss. Whatever you say.’ Ron raised both hands in surrender. ‘I’ll see to it.’</p>
+<p>He’d already turned to go on his errand when Draco called him back.</p>
+<p>‘Wait! Tie a fur stole round the bouquet…’</p>
+<p>‘Got it, boss.’</p>
+<p>‘Hold on!’ Draco scratched the stubble on his chin. ‘And a necklace. A diamond necklace!’</p>
+<p>‘Boss, don’t you think that’s a bit much?..’</p>
+<p>‘Do it!’</p>
+<p>‘Okay, boss!’</p>
+<p>Ron pursed his lips and left the office.</p>
+<p>‘Bloody witch!’ Draco whispered with feeling.</p>
+<p>* * *</p>
+<p>Hermione was at the office going about her daily routine when a delivery boy came in. He squeezed through the doorway in a peculiar sideways fashion and a second later Hermione saw why. He was carrying an enormous armful of white roses.</p>
+<p>‘Sign here,’ the boy demanded rudely without so much as a hello. He set his burden down on the floor, wiped the sweat off his brow with the back of his hand and placed a delivery slip in front of Hermione.</p>
+<p>‘There must be some mistake,’ the girl began.</p>
+<p>The boy looked wary and turned the slip round to face him.</p>
+<p>‘Miss Hermione Granger?’ He looked up at her.</p>
+<p>‘Yes, but…’ she began.</p>
+<p>‘No mistake then. Sign here,’ he demanded again.</p>
+<p>Dumbfounded, she signed the form.</p>
+<p>The boy brightened visibly and made for the door.</p>
+<p>‘But what am I supposed to do with them? Who are they from?’</p>
+<p>‘Dunno, ma’am, but they’ve got some thorns on ’em… Little devils! Watch yourself.’ And with that he slipped smartly out of the door.</p>
+<p>Hermione walked a full circle round the bouquet. What was she to do with this monster? They didn’t make vases that size! A bathtub, perhaps…</p>
+<p>She hunted for a card without success.</p>
+<p>Who’d sent her flowers? Mr Potter, perhaps? Hardly his style, a gesture like this…</p>
+<p>Then she noticed something unusual wrapped round the stems. Crouching beside the bouquet she realised it was fur.</p>
+<p>What an extraordinary ribbon, she thought.</p>
+<p>She tried to unwind the ribbon and suddenly there she was sitting on the floor, gasping for air, a sumptuous fur stole in her lap and a diamond necklace in her hand flashing a myriad sparks of light.</p>
+<p>‘Good God!’ was all Hermione could manage.</p>
+<p>What was this? Who from? Why? Questions swarmed in her head.</p>
+<p>A little square of paper flashed white. A card! At last!</p>
+<p>With trembling fingers she opened the tiny envelope and turned the card towards her. One more second and she’d know the name! And perhaps understand why…</p>
+<p>‘D. M.’ Engraved in elaborate gold script.</p>
+<p>D. M.? Who on earth was D. M.?..</p>
+<p>Hermione frantically ran through everyone she knew, the people involved in their recent cases, the patients at the hospital. Nobody with those initials.</p>
+<p>Perhaps there’d been a mistake after all?..</p>
+<p>Then something clicked and a memory rose before her mind’s eye. A tall, lean blond and the words ‘I’m Draco Malfoy and if you shoot…’ Nooo. No! It couldn’t be! This was madness!</p>
+<p>The man was insane!</p>
+<p>But what was this? His idea of an apology? It looked more like a present for an expensive courtesan!</p>
+<p>Hermione felt anger stirring inside her. That same helpless fury she’d felt before. How. Dare. He?!</p>
+<p>She knew who Draco Malfoy was, and Harry had filled in a few details. A gangster. A slippery character without a principle to his name. But how dare he send a present like that to her?! Who did he think he was?! He had no right to insult her like this!</p>
+<p>Hermione sprang to her feet knowing exactly what to do. She’d go straight to that stuck-up snob and put him in his place. Yes!</p>
+<p>She picked up the stole and necklace gingerly, holding them away from her in disgust. One look at the bouquet put paid to any idea of lugging that along too. She’d simply throw it out! Later.</p>
+<p>And Hermione flew out of the office without even locking the door behind her.</p>
+<p>* * *</p>
+<p>Draco was at the club going through the last quarter’s accounts when one of his father’s men came in looking slightly nonplussed.</p>
+<p>‘Boss, there’s a girl out there…’</p>
+<p>‘What about her?’ Draco prompted when the guard fell silent, never looking up from his papers.</p>
+<p>‘She’s demanding we let her in to see you.’</p>
+<p>‘Well, let her in. What’s the problem?’</p>
+<p>‘She’s odd.’</p>
+<p>‘How so?’ Draco looked up.</p>
+<p>‘She’s mad as hell and she’s no looker…’</p>
+<p>Draco snorted. His heart gave a little leap.</p>
+<p>‘Bring her in!’</p>
+<p>He’d barely had time to assume a pose of languid ease when a thundercloud burst into his office, a walking storm warning. Her hair seemed to crackle with ozone, her eyes to flash lightning.</p>
+<p>Two swift strides brought her to Draco and she flung something soft straight into his face with all her might. A cold strip of metal grazed his neck and slithered to the floor.</p>
+<p>The guard made a move but Draco dismissed him with a grin and a nod.</p>
+<p>‘Prefer rubies?’</p>
+<p>‘How. Dare. You?!’ growled a dishevelled Hermione.</p>
+<p>Draco couldn’t get enough of the sight of her. She was a goddess out of ancient Greece, Medusa the Gorgon, the very forces of nature made flesh. How strange it was simply to look at someone and marvel, to feel that warmth in his chest. He thought he’d known this girl all his life, that she’d always been there beside him, and that was how it was meant to be and how it had been and how it would be.</p>
+<p>‘Didn’t like the flowers?’ He came back to earth. He’d smoothed out the stole and was examining it. ‘What’s wrong with this? Pretty little thing.’</p>
+<p>‘I’m not… I’m not one of your girls!’</p>
+<p>‘I’m aware of that,’ he said slowly, openly enjoying himself.</p>
+<p>‘Gifts like that are an insult to a respectable girl!’</p>
+<p>‘Sorry, sweetheart. Been a while since I had dealings with one of those.’</p>
+<p>‘What will people think of me?!’</p>
+<p>‘Does it matter?’</p>
+<p>‘Of course!’ She smoothed down her flyaway hair. His calm was beginning to rub off on her. ‘And what was it all supposed to mean anyway?’</p>
+<p>‘Sorry for the trouble. Dazzled and enchanted.’</p>
+<p>‘You needn’t have bothered. I don’t want apologies from the likes of you!’</p>
+<p>‘The likes of me?..’</p>
+<p>‘Yes! Unscrupulous, low, criminal… and… and loathsome men!’</p>
+<p>‘Loathsome?’ Draco was smiling outright.</p>
+<p>‘Yes! I don’t want a thing from you! I want nothing to do with you!’</p>
+<p>‘Well, I take your point. You’ve made yourself perfectly clear.’</p>
+<p>This conversation had gone rather differently in her head. Disconcerted, Hermione backed towards the door.</p>
+<p>‘Well then… Goodbye!’ Good manners were hard to root out of oneself after all.</p>
+<p>‘See you soon, Miss Granger,’ Draco said in a voice barely above a whisper.</p>
+<p>* * *</p>
+<p>Several hours later the same guard came in to see Draco.</p>
+<p>‘Mr Malfoy, Nott’s out front.’</p>
+<p>‘What?! Junior or Senior?’</p>
+<p>‘Theodore.’</p>
+<p>‘Right. Be right there.’</p>
+<p>Of the three gangs that had carved up the city, the Nott family ranked second only to the Malfoys. Once upon a time Malfoy Senior and Nott Senior had been partners. They’d started out together and the families were close. Draco and Theo grew up together and Malfoy considered Theodore a friend. But time went by, ambitions grew, and here they were on opposite sides of a war, the present truce hanging by a thread.</p>
+<p>And now here was Theo. What could he want? They hadn’t seen each other in years.</p>
+<p>‘Malfoy.’ Theo nodded as Draco came into the room. He’d made himself very comfortable at one of the tables and was leisurely sipping Scotch from a round-bellied glass.</p>
+<p>‘What are you doing here, Nott?’</p>
+<p>‘Thought I’d drop in on an old friend.’</p>
+<p>‘Expecting him any time soon?’</p>
+<p>‘Funny.’ Theo swirled the drink in his glass. ‘I came to warn you, Draco. Something’s in the works.’</p>
+<p>‘What are you talking about?’</p>
+<p>‘Father met with Parkinson. They’ve cut a deal. They’re going to try to run you out of town.’</p>
+<p>‘Why are you telling me this?’</p>
+<p>‘We were friends. That means something to me. Take Narcissa and that girl of yours, Astoria, is it? Get out of town. Put the Notts and the Parkinsons together and they’re too much for Lucius.’</p>
+<p>‘Astoria’s not my girl,’ Draco corrected him automatically, his mind racing over what he’d just heard.</p>
+<p>‘No? Whole town thinks otherwise.’</p>
+<p>‘Why should I believe you? You’re just trying to scare me for some reason.’</p>
+<p>‘You’ll remember what I said soon enough. There’ll be skirmishes. And Lucius will run out of muscle fast. When that happens, get out.’</p>
+<p>‘I won’t betray my father.’</p>
+<p>‘Then you’ll die with him.’</p>
+<p>‘Get lost, Nott.’</p>
+<p>‘Good seeing you, Malfoy.’</p></div><h2 id="g6">Chapter 6</h2><div class="txt"><p>It was Saturday and as usual Hermione had been at the orphanage since early morning. A modest establishment, desperately short of everything. Medicine, clothes, toys, even food. These days the children lived largely on potatoes. Hermione spent her entire salary on meat and vegetables for them and her holiday bonuses on toys, but it was a drop in the ocean. Her heart ached for those children.</p>
+<p>At weekends she helped Sister McGonagall sort out the invoices and bills, then taught the little ones a few lessons. In fine weather they simply went for walks in the park or on outings.</p>
+<p>Today, though, something had changed.</p>
+<p>‘Hermione!’ Sister McGonagall hurried towards her down the corridor. ‘Hermione, something’s happened!’</p>
+<p>‘Is it one of the children?’ Hermione asked in alarm.</p>
+<p>‘No, no, everything’s fine,’ the nun hastened to reassure her. ‘We have a new owner!’</p>
+<p>‘What?’</p>
+<p>‘Yes, yes, somebody’s bought the orphanage!’</p>
+<p>‘And what’s he like, this new owner? Will he give us some money?..’</p>
+<p>‘He wants to meet all the staff. And you!’</p>
+<p>‘Me? Why?’</p>
+<p>‘I don’t know. I told him about you and he was very interested.’</p>
+<p>‘Oh, all right. When?’</p>
+<p>‘Now! Come along, he’s waiting for us.’</p>
+<p>Hermione nodded uncertainly, straightened her skirt and smoothed her hair with both hands.</p>
+<p>They approached the director’s office. It had stood empty for ages. The orphanage kept changing hands as one board of trustees after another tried to palm off the loss-making establishment. The staff had long since given up hoping for help from any quarter and did what they could on their own.</p>
+<p>Sister McGonagall cleared her throat and knocked.</p>
+<p>‘Come in!’ came a voice from inside.</p>
+<p>On stepping into the room Hermione was first struck dumb. Then the initial shock passed and she cried,</p>
+<p>‘What?! You?!..’</p>
+<p>Before her stood Draco Malfoy in the flesh.</p>
+<p>‘Hermione!’ Sister McGonagall gasped.</p>
+<p>‘Quite all right, Sister. I’ll take it from here,’ Draco said smugly, holding the door for the nun and closing it behind her.</p>
+<p>‘Is this some kind of joke?’</p>
+<p>‘No, Miss Granger. I really have bought the orphanage. I mean to go through the books and then settle an allowance on it.’</p>
+<p>‘But why?..’</p>
+<p>‘Not long ago a certain person called me “low” and “loathsome”. I’d like to dispel that impression.’</p>
+<p>‘Whatever for?’</p>
+<p>‘Perhaps that certain person’s opinion matters to me…’</p>
+<p>‘What?! How dare you?!’</p>
+<p>‘Really, Granger, what a curious way to respond to a declaration of affection.’</p>
+<p>‘Affection?..’ she echoed, stunned.</p>
+<p>‘Yes. I love you, Hermione.’</p>
+<p>‘What?! That’s impossible! And I most certainly don’t love you!’</p>
+<p>‘Give me time.’</p>
+<p>‘I shall do no such thing! You mean all this,’ she swept a hand round the office, ‘all this philanthropy is for personal gain?!’</p>
+<p>‘What difference does it make what’s going through my head if your little charges are going to have food and warm clothes now?’</p>
+<p>‘Of course it makes a difference!’</p>
+<p>‘And what difference would that be, Miss Granger?’</p>
+<p>‘You don’t do good deeds out of self-interest!’</p>
+<p>‘Oh, an idealist, are you? And so naïve! It’s quite disarming.’ He took a step towards her.</p>
+<p>‘It’s got nothing to do with idealism! I won’t let you use the orphanage as a front for your dirty dealings!’</p>
+<p>He took another step towards her. She seemed quite unaware of it, backing instinctively towards the wall behind her. She was entirely absorbed in the argument.</p>
+<p>‘Can’t you find room in that great tender heart of yours for the possibility that even someone like me might have good, unselfish motives?’</p>
+<p>He was right up against her. Now she had to tip her head back to look him in the face.</p>
+<p>‘You’ve just admitted yourself you’re doing it for selfish reasons, in… in the hope of winning my favour!’ she rattled off in one breath and was instantly embarrassed.</p>
+<p>‘Is that what you thought?’ He took her hand in his and only then did she realise how close they were standing. And the wall at her back!</p>
+<p>With his other hand he took her chin and tilted her face up, looking deep into her eyes. ‘Hermione, I want to spend my life with you!’</p>
+<p>‘What?..’ was all she managed in the faintest whisper.</p>
+<p>‘I love you, do you understand?’ With that he bent abruptly towards her and pressed his lips to hers.</p>
+<p>To say she was shocked would be putting it mildly! She stared wide-eyed at the face before her, breath held, frozen, drawn in on herself. She simply couldn’t believe this was actually happening, that it was happening to her.</p>
+<p>She tried to resist, to turn away, to push him off.</p>
+<p>He broke away from her lips but didn’t release her, pinning her against the wall with the full weight of his body.</p>
+<p>‘Hermione, I’m going out of my mind! I’ll do anything! Just let me!..’</p>
+<p>His hands came up on either side of her face and he showered it with countless light, innocent kisses.</p>
+<p>‘Love you, do you understand?.. Need you!..’ he murmured between kisses.</p>
+<p>And she stood there half dead with shock, unable to work out what she ought to feel and think or even what she actually felt and thought. The very idea of kissing a virtual stranger in a locked office outraged her deeply, yet he was so sincere, so passionate and impulsive that somehow she forgave him at once.</p>
+<p>If he could possibly have helped it he wouldn’t have been here! What she sensed in him was the raw feeling of a boy, free of the jaded languor of a practised seducer. As though he’d suddenly laid his soul bare to her, taken his hot, defenceless heart in his hands and held it out to her, silently begging her not to turn him away, not to trample on this impulse, on his very soul.</p>
+<p>And suddenly she understood it all so acutely that she could no longer bring herself to push him away. He needed this! Truly needed it. As a sick man needs relief from pain.</p>
+<p>And physically too it turned out there was nothing frightening, repellent or unpleasant about it. On the contrary, there was something soothing about those strong arms and the touch of his lips made her knees go weak. She wanted those eyes to linger on her with just that light in them, awakening in her a strange desire to please him. A desire for him to like what he saw.</p>
+<p>‘Malfoy, wait,’ she faltered weakly.</p>
+<p>He drew back and studied her face intently, alert to the slightest change of expression. His hands rested on her shoulders, thumbs stroking them gently.</p>
+<p>‘Hermione, you feel it too. I can see you do!’</p>
+<p>‘These things don’t happen, Malfoy. It’s some sort of spell!..’</p>
+<p>‘Yes! The most beautiful spell in the world!’ And he kissed her on the lips again.</p>
+<p>She felt something stir in her heart, warm and velvety, as if something soft and infinitely careful were gently squeezing it, letting her feel, feel so much. And the man before her, so remote and disagreeable a moment ago, was suddenly real, warm, tangible. Somehow genuine. As though he’d only just appeared, materialising all at once in his entirety.</p>
+<p>And she responded. She kissed him back, heedless of the pale whisper of her sceptical mind, of every argument and prohibition, pouring into that kiss all the tenderness and softness she’d just discovered in her heart.</p>
+<p>Without taking his lips from hers Draco laughed for joy. In one movement he scooped her up and spun her round the room, still scattering light kisses over her face.</p>
+<p>‘You’re mad!’ Hermione squealed and laughed. ‘You’re an absolute lunatic, Malfoy!’</p>
+<p>‘That I am.’ His eyes sparkled with happiness and his lips found her mouth again.</p>
+<p>* * *</p>
+<p>Theodore’s warning proved anything but idle. By Monday gun battles were breaking out all over town. Lucius’s men had been warned and were armed to the teeth. They also put up a much better fight for knowing what to expect.</p>
+<p>Malfoy Senior took the alliance between the Notts and the Parkinsons as a grave personal insult, but immediately threw himself into a flurry of activity seeking allies in other cities. Of course, letting someone else into town would mean moving over a little. But if the Notts and the Parkinsons ended up weaker for it there’d be plenty of room for the new partners to spread out.</p>
+<p>Then on Tuesday came something nobody had foreseen. Right outside the club Narcissa’s car came under attack, riddled at point-blank range by several machine guns. She died instantly. By some miracle her chauffeur and bodyguard Scabior managed to leap clear and take cover behind other cars without so much as a scratch.</p>
+<p>Rumour had it that Lucius, who rushed to the scene, shot him himself. For a long time afterwards witnesses went on repeating the boss’s words to one another. ‘You were supposed to protect her with your life as well as sleep with her!’</p>
+<p>The sheer effrontery of the attack shook everyone, but naturally it hit Lucius and Draco hardest of all. Lucius managed to pull himself together quickly by burying himself in business and negotiations. For Draco his mother’s death was a turning point.</p>
+<p>What had seemed such a lark till now, all this illegal business, was suddenly terribly real, solid and tangible, and ordinary human grief something close and comprehensible. He had no idea how to go on living. His whole life had been turned upside down.</p>
+<p>Whenever he thought of Hermione, fear crept under his clothes on cool, sticky tentacles, chilling the nape of his neck with sweat. He was afraid for her, afraid she might get hurt because of him and this stupid war.</p>
+<p>Before the attack on Narcissa, Draco had kept his promise to Pansy and gone out to the Lovegood farm to see the horse. He liked the animal, but the atmosphere between stepmother and stepdaughter struck him as unhealthy. To put it mildly! It was hatred, pure and unadulterated. The two women fairly exuded it, poisoning everything around them.</p>
+<p>Then came the attack, war broke out and Draco had no time for Pansy Parkinson-Lovegood. Yet just a few days after Narcissa’s funeral the girl appeared at his office door to offer her condolences. It was an odd encounter that left Draco with the persistent impression that Pansy had come with a very definite purpose and condolences had precious little to do with it.</p>
+<p>All became clear when Lucius walked into the office. Before Draco’s very eyes Miss Parkinson underwent a metamorphosis. The sweet, sympathetic girl was suddenly a ravishing femme fatale. Draco blinked in disbelief, fighting the urge to pinch himself as he watched Lucius offer a light to an entirely different woman, somebody new. Everything about her had changed. The way she held herself, her gestures, the timbre of her voice. The way she looked at Malfoy Senior, the little catches of breath between words, the languorous glances from under thick lashes. It was some kind of magic! And in seconds it had wound itself around Lucius and enveloped him completely. Draco saw something kindle in his father’s eyes, a little spark of interest.</p>
+<p>And minutes later he hears, as if from under fathoms of water, Lucius inviting Miss Parkinson to his mansion on some pretext and the lady graciously accepting on the spot. When she left, Draco seemed to come back to life.</p>
+<p>‘Father, don’t do it!’</p>
+<p>‘Do what, Draco?’</p>
+<p>‘That woman!’</p>
+<p>‘You mean Miss Parkinson?’</p>
+<p>‘Yes, I mean her!’</p>
+<p>‘What’s wrong?’</p>
+<p>‘She’s a hypocrite and a liar!’</p>
+<p>‘Now, now, Draco. Don’t be a child!’</p>
+<p>‘Father! It’s staring you in the face!’</p>
+<p>‘You’re imagining things. Miss Parkinson is exceedingly charming…’</p>
+<p>‘But what about Mother?!’</p>
+<p>‘Oh, is that it? Draco, this has nothing whatever to do with your mother! Nothing of the sort so much as crossed my mind! Don’t be silly. Besides, we’ve more important matters to attend to just now…’</p></div><h2 id="g7">Chapter 7</h2><div class="txt"><p>For the whole week since Astoria’s visit to his office Mr Potter had been somewhere in the upper reaches of paradise. He was in love, and loved in return, and not a trace remained of his habitual gloom. Almost imperceptibly the whole filthy grey world had turned bright and sparkling, bringing with it new dreams and desires, new plans and hopes.</p>
+<p>Here was a woman who deserved to have the whole world laid at her feet. And Harry was ready to do it. More than ready. He longed to.</p>
+<p>They stole moments together after her performances, meeting just behind the club and going for walks like a pair of teenagers. They talked till dawn or kissed in the park till their lips went numb. They dreamed and made plans for their life together. Simple pictures anyone would recognise. A home, a warm hearth, a cosy room, a dog, children. It turned out that somewhere deep in the soul, where its true heart hides, they wanted the very same things. And now they could see each other in those dreams, and there was such warmth in it, such loveliness!</p>
+<p>Only Astoria’s work for the Malfoys and the need to buy Daphne’s freedom cast a shadow over this new, fragile happiness.</p>
+<p>‘How much does she owe? I could sell the agency!’ Harry offered eagerly. He, Astoria and Hermione were in the offices of Potter Investigations.</p>
+<p>Hermione was here today, though for the past few days she’d been mysteriously disappearing somewhere, her eyes enormous and, for some reason Mr Potter thought, frightened.</p>
+<p>‘With all due respect, Mr Potter, I’m afraid the agency wouldn’t fetch much. You’re the most important part of it,’ Hermione said with a sigh.</p>
+<p>‘It won’t be necessary anyway.’ Astoria smiled sadly. ‘The Malfoys make us all sign contracts. There’s no provision for buying your way out. It’s too late.’</p>
+<p>‘But if we offered enough!..’ Harry began heatedly.</p>
+<p>‘We haven’t got that kind of money anyway.’ Astoria spread her hands. ‘Believe me, Harry darling, I’ve been over all this so many times! There’s no way out…’</p>
+<p>‘What about going to court?’ Hermione brightened. ‘Hire a good lawyer and challenge the contract?..’</p>
+<p>Astoria gave a bitter little laugh.</p>
+<p>‘Dear Miss Granger, these aren’t the sort of contracts the courts recognise. It’s a contract with the mob.’</p>
+<p>‘Then we could just steal them!’</p>
+<p>‘Quite. And everyone would instantly forget they ever existed…’</p>
+<p>‘Wait!’ Hermione’s face suddenly lit up with hope. ‘What if we talked to Malfoy and persuaded him to let you go?’</p>
+<p>Astoria gave a slightly nervous giggle.</p>
+<p>‘Miss Granger, you must be joking! He’s the reason this happened in the first place!’</p>
+<p>‘I’ve heard,’ Hermione faltered, ‘that he’s not so bad, not so cruel…’ Suddenly she blushed to the very tips of her ears.</p>
+<p>‘You don’t know what he proposed to me!’ Astoria cried bitterly.</p>
+<p>‘Yes, but that was before,’ Hermione said firmly.</p>
+<p>‘What’s changed?’ Astoria asked.</p>
+<p>Embarrassed, Hermione fell silent, at a loss for an answer. Though she knew exactly what had changed. She, Hermione Granger, had come into Draco Malfoy’s life.</p>
+<p>It was a strange relationship in strange circumstances between two strange people who’d come together in a strange way, yet they were like two different elements in a pattern laid out by a bold hand. Like the bits of coloured glass in a child’s kaleidoscope, together they made a magical whole simply impossible without them both. Until now Hermione had never suspected such a thing could happen. She’d never read about it in stories or fairy tales, never heard of it from people in real life. Life had sprung an incredible surprise on her. She could feel another human being, understand and accept him.</p>
+<p>Strange as it was, she had a physical sense of Draco’s presence in the world, knowing unerringly where he was and what he was doing. She read his thoughts and feelings with ease. They were like branches of the same tree, each coming into bloom in their own way, she in flowers, he in leaves, each casting reflections of their own nature into the other’s world, enriching all the other felt.</p>
+<p>And she brought out the good in him, the sensitivity and kindness that had been there all along, buried under the rules and conventions of his life. She saw that goodness in him so clearly that he began to lose his embarrassment about those impulses and gave way to them more and more often, revelling in the admiration that lit her eyes.</p>
+<p>‘War’s broken out,’ Harry came to Hermione’s aid. ‘Everything’s up in the air now.’</p>
+<p>Astoria shrugged.</p>
+<p>‘We can talk to him, of course, but I can’t see it doing any good.’</p>
+<p>‘And I’ll talk to Madame B. She’s got the papers, after all. If we get hold of them and something happens to the Malfoys in the gang war, we can disappear.’</p>
+<p>Harry came up close to Astoria and gently brushed her cheek with his thumb.</p>
+<p>‘I want you to be careful. Don’t go back to the club. It’s dangerous now. Call in sick.’</p>
+<p>‘I can’t,’ Astoria said, catching his hand and pressing her lips to his wrist. ‘I can’t leave Daphne there alone…’</p>
+<p>Hermione turned away to spare the couple any embarrassment.</p>
+<p>Mr Potter had no idea what to do, no idea what good talking to Madame B. would do him, but looking at Astoria he knew with painful clarity that he simply had to do something… Or rather, everything! Everything possible and impossible, imaginable and unimaginable, everything in his power, anything at all, if only it would help her.</p>
+<p>* * *</p>
+<p>That very evening, however, life put everything in its place and handed out the parts quite differently.</p>
+<p>Harry had gone to the club incognito, intending to lie in wait for Madame B. Astoria had told him she came to the hotel every evening to do the accounts for the previous night’s clients. He’d find her in a little office next to the girls’ dressing room and lounge.</p>
+<p>With his coat collar turned up to his nose and a scarf wrapped round the entire lower half of his face, Mr Potter managed to slip into the club on the heels of a merry, slightly tipsy party.</p>
+<p>A bribe to one of the waiters got him backstage unseen and he tucked himself away in a little cubbyhole. A string of chorus girls went by laughing gaily and out in the room a voice dear to him rang out. Time for Astoria’s number.</p>
+<p>‘Weasley, fetch Peter,’ Mr Potter heard a woman command.</p>
+<p>‘I’m not your servant, Bella,’ Weasley growled. A peal of laughter answered him. An ugly sound.</p>
+<p>‘Remember your place, boy! You’re only here because of me!’</p>
+<p>‘That stopped mattering a long time ago,’ Weasley snapped.</p>
+<p>‘Really?’ The woman gave another nasty laugh. ‘Care to put it to the test? See which of us has more pull?..’</p>
+<p>Harry was all ears, hoping to turn this internal rift to his advantage later, when the conversation was rudely interrupted by gunfire somewhere close by. Screams from the main room. Heavy, hurried footsteps past Harry’s hiding place.</p>
+<p>It hit Mr Potter that Astoria was out there. Sick with fear for her, he burst out of hiding and ran.</p>
+<p>What followed was like a dream. A sick, feverish delirium in which everything around him seemed to move in slow motion and Harry himself felt the weight of fathoms of murky water pressing down on him, every breath a titanic effort.</p>
+<p>He came into the room from the stage side, the glare of the footlights full in his eyes, making it hard to see anything clearly. Yet he saw her at once. Astoria. She stood in a circle of light where several spotlights crossed, in her long white silk dress, like an angel cast down from heaven into the gloom and darkness of this world.</p>
+<p>It was hard to see, but Mr Potter made out people hiding under the tables. In front of the stage stood a man with something in his hands that caught a metallic gleam.</p>
+<p>‘Malfoy!’ he roared. ‘We’ll kill every man you’ve got if that’s what it takes to get you out of town!..’</p>
+<p>Out of the corner of his eye Harry caught movement to his left. Weasley, hidden in the wings, drew a pistol and took aim at the dark silhouette… Harry followed the line of fire and realised Astoria was standing squarely in it.</p>
+<p>In the next instant two things happened. First, Weasley fired. Fired and missed. Second, the dark silhouette spun round and almost without aiming returned fire. A burst of machine-gun fire.</p>
+<p>‘Noooo!..’ Harry screamed and ran to her. Towards her, to meet her. And she, Astoria, turning in one swift motion at the sound of his voice, was already sinking to the floor.</p>
+<p>She fell with agonising slowness, like a marionette with all its strings cut at once. And across her breast, on the snow-white, the dazzling white dress, its smooth silk gleaming in the blinding glare of the spotlights, something red was spreading. An ugly, shapeless, blood-red stain.</p>
+<p>Harry reached her, oblivious to everything around him. Her slender hand went to her chest and a rasp escaped her throat.</p>
+<p>‘Cold, Harry, so cold…’</p>
+<p>‘Hold on, Asty, hold on, darling!..’</p>
+<p>He caught her up and laid her back across his knees. A thin trickle of blood ran from her mouth.</p>
+<p>‘Astoria, don’t die!.. I’m begging you!’ He rocked back and forth, cradling her like a child.</p>
+<p>‘It’s all right, Harry, it’s all right…’</p>
+<p>He saw a great tear roll down her cheek and realised he was crying too.</p>
+<p>‘Astoria, no, please!..’</p>
+<p>Everything around him seemed to stand still in reverence before his grief, before the hollowing horror of this loss.</p>
+<p>Then the door on the far side opened and a group of armed men burst in and opened fire on the guests. Weasley and someone else out of sight were shooting back, but the odds were clearly against them.</p>
+<p>Soon Malfoy’s men appeared in the room too. A full-blown gun battle broke out.</p>
+<p>Draco Malfoy sprang out of the wings and glanced at the lifeless Astoria cradled in Potter’s arms as he rocked her.</p>
+<p>‘Damn it,’ he swore through his teeth and plunged into the thick of the gunfire. He soon spotted the top of Theodore’s head and tried to get closer.</p>
+<p>‘Nott, what the hell?!’ Draco yelled.</p>
+<p>‘I warned you, Malfoy!’ Nott yelled back, firing a burst and ducking behind cover.</p>
+<p>‘I’ll kill you, Nott!’ Draco snarled, firing at the light fixture above his former friend’s head.</p>
+<p>The glass shattered with the shot and rained down in splinters. Cries came from behind the barricade.</p>
+<p>Men kept pouring into the room from both sides. Draco even caught sight of Lucius himself and Nott Senior.</p>
+<p>He fired at somebody and ducked, took cover, flung himself face down on the floor, fired again and ducked, dodged a burst of machine-gun fire and fired again. He hit somebody, heard screams and groans. Gunsmoke hung in the air and the smell of burning and blood.</p>
+<p>At some point it all suddenly ceased to feel real to Draco. Everywhere he looked he thought he saw Hermione’s face. She was smiling sadly, shaking her head.</p>
+<p>What was he doing here?.. Who was there for him to protect? Narcissa was gone. Hermione, thank God, had no part in this world… Those girls… If anything he’d tormented them, treating them like things, like property. He had to set them free.</p>
+<p>This wasn’t his life, after all. All this was what his father had built. Where in it was he himself, Draco Malfoy?..</p>
+<p>But it could all be different! There was another way. He could see it clearly now. She’d shown him.</p>
+<p>A flash of red and Draco saw Ronald fall in the distance.</p>
+<p>Nott Senior and Lucius stood trading insults and firing at each other like a pair of duellists. Everyone around them seemed under a spell, at pains to leave them undisturbed, firing anywhere and everywhere except at those two.</p>
+<p>What was he doing here?</p>
+<p>He thought he heard her voice.</p>
+<p>Draco looked at the pistol in his hand.</p>
+<p>What was it all for?</p>
+<p>He dropped the pistol on the floor, wiped his hand on his trouser leg, turned and strode resolutely towards the exit.</p>
+<p>* * *</p>
+<p>A month had passed since that day. Nott Senior died in the shoot-out and Theo and Lucius were gravely wounded. A temporary truce followed in the gang war. Nobody knew whether the bosses would even pull through.</p>
+<p>Draco disappeared in the middle of the battle and nobody had seen him since. That very evening Miss Granger mysteriously vanished too. Only now a payment arrived at her orphanage regular as clockwork every week. Malfoy hadn’t washed his hands of the children’s future.</p>
+<p>Mr Potter received Daphne and Astoria Greengrass’s contracts in the post along with a little black notebook. It proved to be Pansy Parkinson’s, and in it she’d described the murder of Mr Lovegood in detail.</p>
+<p>It turned out he’d been poisoned with ricin. The symptoms hadn’t appeared until a day later, keeping his ‘loving’ wife above suspicion. And the substance itself was in the seeds of the castor oil plant, an ornamental shrub growing right there on the Lovegood estate.</p>
+<p>The former Mrs Lovegood was arrested and sentenced to a long term of imprisonment, to the unspeakable delight of her stepdaughter.</p>
+<p>Freed from the Malfoys’ yoke, Daphne went to work for Mr Potter, doing her best to fill Miss Granger’s shoes.</p>
+<p>As for Harry, since Astoria’s death he’d gone numb in heart and soul. All his happiness, his joy, life itself seemed to have drained out of his soul, leaving only the embers of disillusionment and desolation.</p>
+<p>This filthy, bone-chilling grey city, as if to mock him, had beckoned him on with the promise of an impossible happiness, then ground him underfoot into its own grey, indifferent emptiness.</p>
+<p>And only the bright eyes of the girl who so reminded him of quite another girl, the girl who clung to him as to something good, something solid and safe, the girl he’d come to love dearly as a sister, only those eyes beckoned him on, promising him a ghost of happiness, but happiness all the same. Solace, however distant. Peace, however long in coming. They promised an end to this long season of rain. Someday…</p>
+<p>THE END</p></div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Curse — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/159915.html">RU</a>
+<div class="gate" id="gate"><div><b>18+</b><p>This story is for adults. By continuing, you confirm that you are at least 18 years old.</p><button id="ok18">I’m 18 or older</button><button onclick="location.href='../proza.html'">Leave</button></div></div>
+<script>
+(function(){var g=document.getElementById('gate'),k='age18';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}
+if(!ok)g.classList.add('on');document.getElementById('ok18').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}g.classList.remove('on')}})();
+</script>
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>The Curse<i></i></h1><p>Harry Potter · Supernatural, hurt/comfort · Short story · 2021 &nbsp;<span class="age a18">18+</span></p><p>Written for round two of Monsieur 2, Kink Edition, in the Broomstick Flights category. Prompts 28 and 190 were the temptation to break someone’s vow of abstinence and erotic dreams. “After all of that, how is it possible we’re strangers again?” Sometimes chance makes you do something you couldn’t have imagined in your wildest dreams.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt">
+<p>A shower of scorching sparks burst over a head of white-blond hair.</p>
+<p>“Merlin! What the—?!” Draco Malfoy had barely begun to voice his indignation when an old woman came running into the office looking for all the world like a cartoon witch, complete with a wart on an enormous hooked nose, a pointed hat and a gnarled staff clutched in crooked fingers.</p>
+<p>Hissing something in an unfamiliar tongue, the old woman darted between the desks and took cover behind one of Draco’s colleagues. He stared at Malfoy, dumbfounded, at a loss what to do.</p>
+<p>A second later a group of people appeared in the doorway. The moment Malfoy spotted Harry Potter among them, all became clear. The Auror Office. Potter worked for the Auror Office. Presumably this caricature of a witch was some sort of escaped criminal.</p>
+<p>On the one hand Draco was alive to the potential danger. On the other he couldn’t shake the sense that the whole thing was utterly surreal, and so, with a loud sigh, he gave in to the urge to roll his eyes.</p>
+<p>“Potter? Something I’ve always wondered. How many Aurors does it take to catch one little old lady?” he enquired acidly.</p>
+<p>Harry peered at Draco and blinked in surprise as he recognised him.</p>
+<p>“Malfoy,” he ground out by way of greeting, then addressed the room at large. “Everybody please stay exactly where you are!”</p>
+<p>A young woman shouldered her way through the burly men bunched in the doorway and squeezed into the room. Slim and delicate, with a jaunty asymmetrical haircut, she looked like a visitor from another planet against that backdrop of rugged male faces. Draco glanced at her and noted in passing that the girl was really rather fetching. Imagine his surprise when she suddenly exclaimed in a familiar voice,</p>
+<p>“Malfoy, is that you?!”</p>
+<p>Draco took a closer look. Of course! How could he have been so mistaken?!</p>
+<p>“Granger. Who else!” He sighed and, striving to inject as much sarcasm into his voice as possible, enquired, “Are we waiting for Weasley? Before you can finally explain what in Merlin’s name is going on here and get the hell out of my office?”</p>
+<p>During this exchange the old woman, still cowering behind the bewildered trainee and quite forgotten by all concerned, took swift stock of the situation and nipped behind Draco. A bony hand seized his elbow and she brought her staff up menacingly against his throat.</p>
+<p>Draco had time to notice Potter coil as if to spring, Granger turn pale (and prettier still) and the old woman begin to chant a string of lilting, rhyming words, all in the same instant.</p>
+<p>“Oh, really, what is this farce?!” Draco snapped, spinning round and snatching his wand off the desk.</p>
+<p>Malfoy couldn’t see why everyone was getting so worked up and turning green at the sight of this scrawny old lunatic. He’d already begun to utter a spell when suddenly time seemed to stretch. Granger’s face flashed before him, bewildered and frightened, Potter’s exasperated, the old woman’s teeth bared in a vicious grin… Then suddenly everything sped up to an incredible degree. Everything except himself and the spell he never quite got out. A flash of some sort and here he is on the floor, gasping for air, clawing at his throat. All around him thick, impenetrable, choking smoke, the echo of the old woman’s unearthly cackle and the coloured flashes of spells… And he’s afraid, really afraid!</p>
+<p>A few seconds later breathing grew a little easier and Hermione materialised out of the mist, bending over Draco, her hair tickling his cheek. Her face was full of alarm and genuine concern. Cool fingers touched his neck, searching for the flutter of a pulse. At that very instant they both felt the sharp prick of an electric shock that sent goosebumps over their skin and charged every hair with static.</p>
+<p>A whirlwind sprang up around them, sucking in every last wisp of mist. Parchments and quills flew up from the desks, the skirts of the Aurors’ robes billowed skywards. Space itself twisted into a tornado, blurring the objects caught up in the wind as they hurtled towards the heart of the funnel. A second or two and the old woman’s intolerable laughter, unbroken until now, ceased. It cut out as abruptly as if someone had switched off the sound, leaving a ringing, cotton-wool silence in their ears. In the very same instant the wind died and everything drifted lazily to the floor. Dazed, people looked at one another in bewilderment. The old woman was nowhere to be seen.</p>
+<p>Draco still felt lost in a fog. He couldn’t focus on anything. Reality was coming apart at the seams, leaving a tingling in his fingertips and Granger’s enormous, anxious eyes floating before his mind’s eye. Someone hauled him to his feet by the arm. They dusted him off, felt him all over, asked him questions. Draco made a valiant effort to concentrate but the voice seemed to be reaching him through fathoms of water.</p>
+<p>“Malfoy? Malfoy! Draco!” Sound suddenly broke through to him. “Can you hear me? Are you all right?”</p>
+<p>With an effort Draco brought Potter into focus.</p>
+<p>“What the bloody hell?! Potter, Salazar take you, what was that?!”</p>
+<p>“He’s all right,” Harry muttered with some relief.</p>
+<p>“I’m waiting for an answer!”</p>
+<p>“Mr Malfoy, on behalf of the Auror Office I should like to express our gratitude for your assistance in the apprehension of…” Harry began to drone in a flat, official voice.</p>
+<p>“You caught her?” Draco interrupted, looking around.</p>
+<p>“No, she discorporated,” Granger cut in. “Well, I think…”</p>
+<p>“She did what?” Draco asked, stunned.</p>
+<p>Before Hermione could answer, Harry caught her by the shoulder and squeezed hard.</p>
+<p>“Ow! What was that for?” Hermione looked puzzled.</p>
+<p>“Mr Malfoy, the incident is over. Thank you for…”</p>
+<p>“You can choke on your thanks, Potter! What was it?”</p>
+<p>“I’m afraid I’m not at liberty to disclose…”</p>
+<p>“Oh, is that how it is? Very well! Expect a formal enquiry.”</p>
+<p>“As is your right, Mr Malfoy,” Auror Potter replied drily and, stopping just short of a salute, went over to join his colleagues.</p>
+<p>Malfoy turned an exasperated gaze on Granger, but she merely shrugged and trotted off after her precious Potter.</p>
+<p>* * *</p>
+<p>For the rest of the day Hermione felt perfectly foul. She was alternately hot and cold, with occasional waves of nausea and bouts of utter desolation. Her senses, too, had sharpened in a peculiar way. The feel of anything against her skin, be it her clothes or even the air, was somehow different. Every sensation was many times more vivid and intense, though Hermione could hardly have called it pleasant.</p>
+<p>At first she suspected a common cold and even left work early. To be precise, Mr Borges, Head of the Department of Mysteries, had to send his faintly green, visibly trembling employee home practically by force. First they made her drink a restorative potion and solemnly swear that if she felt any worse she’d spare them the heroics and go to the Healers rather than soldier on.</p>
+<p>At home Hermione finally abandoned her futile efforts to ignore her body, gave in, curled up in a cosy little ball and fell fast asleep.</p>
+<p>* * *</p>
+<p>Draco Malfoy’s evening was likewise marred by ill health. After tossing and turning half the night he gave up at about five in the morning, took a potion for nausea and went to the laboratory. His workshop at home was hardly a match for the facilities at the office, of course, but it would do nicely for testing a few ideas.</p>
+<p>Concentration proved rather beyond Draco, but working with his hands took his mind off both his wretched physical condition and his anxious thoughts, leaving his head delightfully empty.</p>
+<p>As it happened, the laboratory needed fresh stocks of several ingredients exceedingly sensitive to the conditions under which they were prepared. So Draco set about the business of peeling, shredding and extracting the essences of magical fruits by hand.</p>
+<p>Having thoroughly washed the ginger roots, mistletoe berries and figs (gathered strictly at the new moon) in Living Water, Draco left them to dry in the light of the fairy-wing globes. With a meticulous Scouring Charm and a vacuum inside the vial, Draco had his vessel ready to collect the hollows of the figs and turned to the fruits themselves. To separate out the sweet emptiness properly, each multiple fruit required a long, careful massage after washing. Done correctly, this caused the little fig to tremble very slightly and give off a tight spiral of thick, fragrant lilac smoke. By collecting this smoke and subsequently distilling it under a full moon, master potioneers obtained the Fig Void, an exceedingly precious ingredient indispensable to many a magochemical reaction.</p>
+<p>At the very moment Draco was diligently massaging a fig, Hermione, sleeping sweetly in her own bed on the other side of town, slipped into an erotic dream. She seemed to feel soft, warm, skilful hands all over her body at once. Stirring unconsciously in her sleep, she shifted position and rolled onto her back. At once the sensation of touch intensified. Hermione felt strong palms cup both her breasts, stroking and kneading them, brushing distinctly over her hardened nipples. At the same time she felt a caress travelling up her inner thigh towards the languorous weight already pulsing there. She felt the touches everywhere, on her back, belly, buttocks, neck, head, the soles of her feet. It was like floating inside a pulsating cocoon that enveloped her, each contraction bathing her in sweet indolence, teasing and slipping away, powerless to give her true satisfaction.</p>
+<p>Writhing beneath the covers, still half asleep, Hermione added her own hands to the delicious dream. One fluttered from breast to belly, stroking and pinching the hot, sensitive skin, pushing her pyjama top right up. The other slipped inside her pyjama bottoms, providing friction where she missed it most. Suddenly all those invisible hands in the dream tightened their hold on her and Hermione, waking with a low moan, breathed a name on the very threshold of consciousness.</p>
+<p>“Draco!..”</p>
+<p>* * *</p>
+<p>Malfoy, meanwhile, had finished fussing over his ingredients and gone down to the dining room for breakfast. Narcissa was already there, sipping tea and looking through the morning paper.</p>
+<p>Draco wished his mother good morning, kissed her cheek and took his seat, spreading a napkin over his lap.</p>
+<p>“You’re up early,” Narcissa remarked.</p>
+<p>“I’ve been feeling rather unwell since yesterday.”</p>
+<p>A shadow of concern crossed Mrs Malfoy’s face.</p>
+<p>“Shall I send for Mr Valery?”</p>
+<p>“Thank you, Mother. There’s no need for a Healer.” Draco took refuge behind his own copy of the paper, signalling that the conversation was at an end.</p>
+<p>After a cup of coffee Draco really did think he was quite all right again and it had been a passing indisposition. He felt positively sprightly now and a delightful emptiness reigned in his head.</p>
+<p>By the time he reached the bottom of his bowl of porridge, however, he’d become aware of something odd. Suddenly he was hot and there was a distinct pressure in the region of his groin.</p>
+<p>Draco glanced up at his mother in alarm, but she was paying him no attention. He’d have taken an Unbreakable Vow that he could feel slender, cool fingers on his cock. So real was the sense of another presence that he flung aside his newspaper and actually lifted the napkin off his lap. Naturally, all he discovered there was his own erection.</p>
+<p>Noticing a commotion, Narcissa gave her son an enquiring look. For some reason he blushed with the bashfulness of a veritable maiden, sprang to his feet, crumpling his napkin in his hands, and, mumbling an incoherent apology, shot out of the dining room like a bullet. Narcissa shrugged and returned to her breakfast, wondering what on earth her son could have read in that morning’s Prophet.</p>
+<p>Draco was racing blindly down the corridors of the manor towards his study, the pressure on his cock growing more distinct with every step. Resting his forehead against the wood panelling, Draco groaned, using every ounce of willpower he possessed to keep from thrusting his hips forward in an effort to intensify the sensation…</p>
+<p>* * *</p>
+<p>Hermione, in excellent spirits after a long sleep and a refreshing shower, was humming a frivolous little tune as she thoroughly rinsed her favourite loofah under the tap. She’d brought this long, springy skeleton of a gourd back from a summer trip to Bulgaria with her parents and was very fond of it. For the glorious lather, for the massage it gave her and for its impeccable environmental credentials.</p>
+<p>Today the loofah simply refused to rinse clean. Hermione had to work her hand vigorously back and forth, back and forth, squeezing and twisting the loofah again and again to get the soap out of its rough little cavities.</p>
+<p>Despite a letter from her boss advising her to stay at home (she’d accumulated a mountain of time off in lieu), Hermione set off for the Ministry in high spirits. No nausea, no headache, no other symptoms. The only odd thing was that she’d been feeling slightly on edge since first thing that morning. Ever since the erotic dream, of which all she could remember was coming, Hermione had been in a constant state of mild arousal. Her breasts were acutely sensitive all day, there was a pleasant ache between her legs and lewd images kept popping into her head. Deciding these must be the consequences of more than eighteen months of sexual abstinence, Hermione tried to ignore the demands of her body and concentrate on the business at hand.</p>
+<p>With every passing hour, however, her arousal grew. By midday she could barely sit still. She kept catching herself unconsciously rubbing against her chair, the edge of her desk. For all her valiant efforts at self-restraint, by evening Hermione was a pathetic sight. Dishevelled hair, uneven breathing, flushed cheeks and pupils so dilated the irises had vanished altogether.</p>
+<p>She was ashamed to take her problem to the Healers. At first she’d been convinced she had only herself to blame for this hyperexcitability, having neglected that side of life for so long. Just in case, and for something to take her mind off it, she skimmed through The Mammoth and Most Comprehensive Compendium of Magical Complaints of a Physiological Nature. It yielded nothing of use.</p>
+<p>By evening she gave in, finally accepting that something really was wrong with her. Besides the constant general arousal, at times she distinctly felt somebody’s hands, somebody’s lips or some other touch upon her. Terrified that she was straying into the realm of psychiatry, Hermione clutched at one last straw, the memory of yesterday’s adventure with the phantom witch. She sent an owl asking Harry to come to her office, secretly hoping that everyone in the room at the time had fallen victim to some unknown curse.</p>
+<p>Harry looked perfectly normal for the end of a working day, so Hermione lost her nerve about telling him the whole thing outright. There were subjects she found difficult to discuss even with friends.</p>
+<p>“You don’t look too good,” observed the ever-perceptive Auror Potter.</p>
+<p>“Thanks.” Hermione grimaced. “You’re very sensitive. I’ve been feeling… unwell for two days now. And I thought it might have something to do with the phantom’s spell… Something did happen back there. How are you feeling?”</p>
+<p>“Fine. The others seem fine too. Well, the ones on duty today, at any rate.”</p>
+<p>“What about the people who work in that office?”</p>
+<p>“No complaints so far. And judging by Malfoy’s formal demand for ‘an apology and compensation for damages’ (did his parchments get crumpled or something?), he’s in perfect health too. I’m off to see him after this, actually. Robards thinks I could do with brushing up on my diplomacy,” Harry finished sourly. Then, remembering himself, he added, “What’s wrong with you?”</p>
+<p>Hermione flushed a deeper red still. Of course she’d been expecting the question, but she had absolutely no idea how to answer it.</p>
+<p>“Um… Well, yesterday I felt generally unwell, but that’s passed… And today…” She faltered, searching for words. “There’s been a change in my sensory perception.”</p>
+<p>“How do you mean?” Harry was interested.</p>
+<p>“Well, all the sensations… tactile ones… they’re sort of more intense. And sometimes it’s as though I can feel someone touching me. Very distinctly.”</p>
+<p>“Sounds like some kind of post-traumatic phantom sensation.”</p>
+<p>“When did you get so clever?” Hermione enquired affectionately.</p>
+<p>Harry looked as embarrassed as ever at the oblique compliment.</p>
+<p>“You need to go to St Mungo’s,” he concluded at last.</p>
+<p>“Yes, I suppose so,” Hermione hedged.</p>
+<p>Harry caught her embarrassment but didn’t press her, assuming quite rightly that if she needed his help she’d be sure to tell him.</p>
+<p>“Can I come with you to see Malfoy?” Hermione asked suddenly. “Maybe he or someone on his staff has symptoms too…”</p>
+<p>“By all means! I’m all for it,” Harry said, delighted. “It’ll be easier with you there when I have to eat humble pie in front of that… that…”</p>
+<p>“I get the picture.” Hermione smiled.</p>
+<p>Her other motive, besides the one she’d given him, was very simple. While she’d been talking to Harry, all those wildly inappropriate, vaguely sexual sensations had dwindled in intensity, giving her a longed-for breather.</p>
+<p>* * *</p>
+<p>Draco’s working day differed little from Hermione’s private little hell. He’d had a hard-on all day. Retreating to the laboratory to get away from everyone, Draco had taken several sedative potions. Nothing helped. He was permanently aroused and had even had to masturbate several times, though it brought him no relief. At one point the idea of sending for one of his less than regular lady friends stirred feebly in his mind, but the sedatives had somewhat diminished his capacity to put the idea into practice. Leaving the office early, Draco gave serious thought to his mother’s suggestion of calling in the family Healer. Though over the past half-hour both the sensation of being touched and the arousal itself had abated somewhat. Draco even began to wonder if perhaps nothing unusual was happening to him at all. Just the effects of overwork and stress.</p>
+<p>A house-elf broke in on his sluggish reflections to announce that people from the Ministry had come to see the young master. Suppressing a violent disinclination to see anyone at all just now, Draco ordered the visitors shown in. He was very surprised to see Potter in the doorway. Then he remembered yesterday’s letter to the Auror Office and realised that Potter must have been appointed scapegoat. Quite what Granger was doing here, her dishevelled head appearing behind Potter’s, was less clear. Thanks to the sedatives, however, Draco found he could take the surprise in his stride.</p>
+<p>“Potter? Your timing’s as dreadful as ever,” he mumbled listlessly. “Consistency. The hallmark of a true professional.”</p>
+<p>“Malfoy, how are you feeling?” Hermione took him by surprise.</p>
+<p>“Granger, what’s this? Some new charity project of yours?”</p>
+<p>“No, Malfoy. Following yesterday’s incident, some of the people involved have experienced… ahem… shall we say, a certain effect…”</p>
+<p>“What sort of effect?” Draco was on his guard.</p>
+<p>“Nausea at first, weakness, general malaise…” Hermione fell silent, realising she would never in her life be able to say in the presence of Draco Malfoy precisely what symptoms developed later.</p>
+<p>From his crooked little smirk, however, Hermione gathered that he might well have first-hand knowledge of the next stage.</p>
+<p>Draco in turn could tell from the scarlet blush flooding Hermione’s cheeks precisely which “symptoms” she’d left out.</p>
+<p>“And who’s been affected?” he enquired.</p>
+<p>Granger was pink all over now.</p>
+<p>“We’re gathering information,” she replied evasively, looking away.</p>
+<p>“I see,” Malfoy grunted. “So what actually happened back there?”</p>
+<p>“That’s precisely why I’m here,” Harry intervened. “Mr Malfoy, allow me, on behalf of the Auror Office, to extend my sincerest apol—”</p>
+<p>“Again?! Potter, you’re taking the piss! You can stick your apologies—!” Draco realised the sedatives were wearing off. “I’m asking you in plain English. What happened?”</p>
+<p>“Mr Malfoy, I should hate to be misunderstood. As I was saying, the Auror Office, in the person of myself…”</p>
+<p>Draco groaned and ran a hand helplessly through his hair. He thought he detected the ghost of a smirk on Potter’s face.</p>
+<p>“Malfoy,” Hermione put in, seizing on the pause, “may I use your bathroom?”</p>
+<p>Draco waved wearily towards the appropriate door, privately regretting that he hadn’t the strength just now for a proper bout of verbal fencing with Potter.</p>
+<p>Harry resumed droning his vague, meaningless bureaucratese and Hermione made for the bathroom. She’d been seized by a sudden rush of heat and it was now a matter of life and death that she splash some water on her face and pull herself together a little. Already she regretted inviting herself along with Harry. Her body was up to its inexplicable tricks again. Turning on the cold tap and running a deliciously cool wet hand over her neck, Hermione admitted to herself that something was wrong. She was ill (or cursed) and she needed help.</p>
+<p>In the next room Draco, languishing under the onslaught of Potter’s mockingly official drone and unable to muster a fitting riposte, began idly shuffling the parchments on his desk. He prayed to Merlin that Great Britain’s national treasure would hurry up and shut up, collect his nosy little friend and clear off home. Picking up a quill and twirling it absently, Draco heard a faint moan from the bathroom. A sudden suspicion struck him. Ignoring Harry, who looked puzzled but was still sarcastically “apologising”, Draco snatched a cushion off the sofa, squeezed it hard and then stroked it gently. A clatter came from the bathroom. Something had fallen on the marble floor.</p>
+<p>Draco lunged for the bathroom and flung the door wide before Harry could so much as twitch to stop him. Pale and breathing heavily, Hermione stood leaning against the wall, one hand frozen on her thigh. Panic darted in her eyes, her chest heaving with each ragged breath.</p>
+<p>Without further ado Draco tossed her the cushion and ordered,</p>
+<p>“Stroke it.”</p>
+<p>Hermione instinctively caught the cushion by one corner and shifted it into a more comfortable grip with both hands. She had no intention of gratifying Malfoy’s bizarre whims. What she did intend to do was give him a piece of her mind for his outrageous, utterly shameless intrusion. Just as soon as she could gather her scattered thoughts and get her feelings back on an even keel…</p>
+<p>But even that clumsy movement of Hermione’s fingers over the cushion was enough for Draco. His own body responded instantly, as if she were touching him in his most sensitive erogenous zones.</p>
+<p>“Merlin…” he groaned, spinning round to face Potter.</p>
+<p>Harry, who’d unfrozen and started towards Malfoy to remove the unpredictable bastard from the doorway, recoiled at the look on Draco’s face. The master of the house, meanwhile, wasted no time. A snap of his fingers summoned a house-elf and in one breath he ordered it to Apparate Potter to the Ministry.</p>
+<p>Harry had barely whipped out his wand when a small hand settled on his leg and was already drawing him through space, away from the manor.</p>
+<p>Having sealed the fireplaces, Draco turned to his bewildered guest.</p>
+<p>“Well, Granger, shall we talk?”</p>
+<p>“Malfoy! How dare you?! Have you lost your mind?!” Hermione rounded on him, recovering from the initial shock.</p>
+<p>“I want you to explain what the bloody hell is happening to me!”</p>
+<p>“Why did you throw Harry out?”</p>
+<p>“Oh, do forgive me!” Draco flung up his hands in mock apology. “I happen to have no particular desire to discuss my hard-on with our legendary national pillock!”</p>
+<p>Hermione choked on thin air.</p>
+<p>“Wha-a-at? And you do want to discuss it with me?!”</p>
+<p>“Yes,” Draco said, more calmly now. “I have reason to believe you’re the cause of it.”</p>
+<p>“Malfoy! What on earth are you on about?! Did you hit your poor little head yesterday after all?” Hermione looked at Draco with genuine concern. “Whatever the case, I have no intention of discussing your erotic fantasies. And I’d like to leave.”</p>
+<p>She moved towards the door, drawing her wand, quite prepared to use it if necessary.</p>
+<p>Draco rolled his eyes and snatched another cushion from the sofa. Taking one corner between two fingers, he began to knead it as though caressing something small and tender.</p>
+<p>“Still don’t get it?” he enquired earnestly, looking her straight in the eye.</p>
+<p>Hermione’s frightened gaze was riveted to his hands. Oh, she got it. She got it all right. She could feel it! She felt those hands on her breasts, felt those fingers caressing her nipples, sending goosebumps over her skin and a hot, languid ache through her groin.</p>
+<p>“How about now?” Draco asked, his gaze scorching her as he shifted his grip on the cushion, stroking, kneading, pinching and tugging at the fabric.</p>
+<p>Hermione’s breath caught. He was groping her! A thought beat frantically about her head like a trapped bird. What was happening?! This was some hideous nightmare come true! It was impossible!</p>
+<p>“Malfoy, stop!” she begged.</p>
+<p>Draco gave a wry smile, tossed the cushion back onto the sofa and sat down right there on the floor, burying both hands in his hair.</p>
+<p>“How did you do that? And… why?”</p>
+<p>Draco smirked.</p>
+<p>“I didn’t do anything, Granger. I just spotted the connection.” After a brief silence he asked, “Who was that old woman?”</p>
+<p>For some reason Hermione believed him. Instantly, without a shred of proof. Drawing a deep breath, she began.</p>
+<p>“A book came into the Department of Mysteries. A little book, really… An ordinary Muggle children’s book about witches and a Wizard and all sorts of adventures. Somebody had put a terrible Dark curse on it. Before it came to us it killed several Muggle families…”</p>
+<p>“The book killed them?” Draco had been listening closely.</p>
+<p>“Whenever someone read it, a phantom would materialise. One of the characters in the book. People died in mysterious circumstances.”</p>
+<p>“That old woman was a character in a book?”</p>
+<p>Hermione nodded with a sigh.</p>
+<p>“We suspect the reader’s psychic energy field influences the creation of the phantoms. And if the reader happens to be a witch or wizard…” Hermione trailed off, lowering her eyes guiltily.</p>
+<p>“You read the book,” Draco concluded.</p>
+<p>“Yes. It was a controlled experiment! Or so we thought…”</p>
+<p>“And now what? What’s this bloody thing we’ve got? And where are the book and the old woman? Merlin, Granger, why does everything always go pear-shaped the minute you turn up in my life?!”</p>
+<p>“Well, really!” Hermione spluttered indignantly.</p>
+<p>In her vexation she began to scrunch up the cushion she was still holding. Malfoy, instantly assailed by a fresh surge of arousal, pleaded,</p>
+<p>“For Merlin’s sake! Could you please not touch anything?!”</p>
+<p>Hermione glared at Malfoy, privately conceding his right to be irritated. He was, after all, a civilian who’d fallen victim to an unknown curse through their fault.</p>
+<p>Setting the cushion on the floor, she sailed out of the bathroom with an air of lofty independence and approached the sumptuous leather sofa of truly colossal proportions. Lowering herself carefully onto the very edge, Hermione endeavoured to make as little contact with the surrounding universe as possible.</p>
+<p>“The book’s in the Department of Mysteries now. The phantom witch has discorporated, I think. Nobody knows for certain who cursed the book. Mr Borges has put forward the theory that it’s an ancient relic, quite possibly enchanted by the primordial gods themselves, and that the story changes depending on any number of factors. The historical period, the context, the reader’s personality.” Hermione was silent for a moment, then added quietly, “As for what we do now… I suppose we need to lift the curse. Let’s start by working out how it operates.” She blushed furiously and fell silent.</p>
+<p>“Don’t be such a prude, Granger!” Malfoy broke off, struck by a sudden thought. “Are you a virgin?”</p>
+<p>“None of your business, Malfoy!” Hermione flared up, but answered all the same. “No, I’m not a virgin.”</p>
+<p>“Excellent. That simplifies matters considerably.” Draco gave her a lewd grin. “I think I can feel it when you touch something. As if you were touching me.”</p>
+<p>“Yes, I’ve felt phantom touches too…”</p>
+<p>“We need to establish which actions produce the effect,” Draco suggested.</p>
+<p>“Agreed,” said Hermione, getting up from the sofa. “Shall I start?”</p>
+<p>Draco gestured his assent.</p>
+<p>Hermione walked over to the writing desk and gave it a tentative prod with one finger. Touching a desk was one thing. Knowing Draco Malfoy was going to feel it was quite another!</p>
+<p>Draco smirked and egged her on.</p>
+<p>“Courage, Granger. I won’t pounce on you until you ask me to.”</p>
+<p>Incensed, Hermione gave the edge of the desk a vicious pinch.</p>
+<p>“Odd. I can’t feel a thing…”</p>
+<p>“Perhaps you were a little hasty sending Harry away?”</p>
+<p>Draco went over to the wall and began running a finger along the fanciful curves of an elaborate light fitting. He watched Hermione closely. She shrugged.</p>
+<p>“Looks like your theory doesn’t hold up.”</p>
+<p>“It worked with the cushions!” Draco exclaimed.</p>
+<p>He snatched a cushion off the sofa and tossed it to Hermione, then went into the bathroom for the other. The instant he crossed the threshold he distinctly felt cool little fingers on his buttocks.</p>
+<p>“Granger! What did you just do?” he demanded, poking his head out of the bathroom.</p>
+<p>“Nothing. I was standing here holding a cushion. Malfoy, this is ridiculous!”</p>
+<p>“Hang on,” Draco muttered.</p>
+<p>“You think it’s specifically the cushions?” Hermione asked dubiously, turning hers over in her hands.</p>
+<p>Draco went back into the bathroom and picked the cushion up off the floor. His fingers had barely touched the fabric when a moan came from the study.</p>
+<p>“Malfoy, I can feel it!”</p>
+<p>Draco went back into the study.</p>
+<p>“Now I can’t! Maybe it’s nothing to do with you? Malfoy, can’t we just go to St Mungo’s?”</p>
+<p>“Or…” A thought was itching at the edge of his consciousness, preventing him from concentrating.</p>
+<p>Draco stepped backwards into the darkness of the bathroom, leaving the door wide open. Looking straight at Hermione, he stroked the cushion. Hermione shivered. She’d felt that! She gave the corner of her own cushion a little pinch, grinned as she saw Malfoy wince and gave the injured article of soft furnishing a consoling pat.</p>
+<p>* * *</p>
+<p>They established that the effect was absent when they were in the same room.</p>
+<p>“What utter nonsense. What about outdoors? And what exactly does the curse consider a separate room?..”</p>
+<p>A quarter of an hour later they had established the following. Outdoors they couldn’t feel each other, provided they stayed within ten yards of one another. A wardrobe, a box or a set of conjured walls didn’t qualify as a room in the eyes of the magic. But the moment either of them stepped onto a staircase or into a fireplace, the curious mechanism by which they shared one another’s sensations sprang into action.</p>
+<p>Next on their research agenda was an experiment involving contact with various objects and surfaces. A pair of adjoining guest bedrooms at the manor, with a connecting door, proved ideal for their purposes. They tried to recall all the things they ordinarily came into contact with in the course of a day and gathered everything they needed within easy reach.</p>
+<p>They sat on the floor facing one another across the threshold. Hermione bit her lower lip in concentration. She was so tired! And she didn’t like any of this one damned bit.</p>
+<p>“Begin,” Draco ordered hoarsely.</p>
+<p>Hermione was about to take vehement exception to his imperious tone but thought better of it. She still felt guilty.</p>
+<p>“I’m not your house-elf,” she retorted feebly and, with a sigh, Summoned the first item, a soft pyjama top. She had one much like it at home. “Close your eyes and describe what you feel.”</p>
+<p>Draco obeyed and Hermione began stroking and crumpling the fabric.</p>
+<p>“Warmth. My knees have gone warm.”</p>
+<p>Hermione draped the top over her shoulders.</p>
+<p>“Tickles… That’s it. It’s gone. Can’t feel anything.”</p>
+<p>Hermione Summoned an assortment of toiletries. Toothbrush, toothpaste, soap and a bath sponge. Draco supplied a running commentary. Now it tickled, now he felt a touch on his arm, his head, his back, his stomach. When Hermione picked up a bar of soap, Draco’s eyes snapped open.</p>
+<p>“I can feel your hand on my cock.”</p>
+<p>Hermione promptly dropped the soap and looked at Draco in alarm.</p>
+<p>“Sorry!”</p>
+<p>“Granger, on the whole I’ve no objection. Carry on. Don’t spoil our experiment.”</p>
+<p>Casting a suspicious sidelong glance at the smirking Draco, Hermione laid the little bar of soap in her palm and poked it with one finger. She tried to detach herself. This wasn’t Malfoy’s penis, Merlin forgive her! It was a perfectly ordinary bar of soap… Whatever he might be feeling!</p>
+<p>“I wonder whether this association with your genitals has something to do with the shape of the object? Or the material?” she mused, feeling the soap all over. Then she added slyly, “Or the size?”</p>
+<p>Malfoy, who was quite blatantly enjoying himself, gave a lazy smirk. For the sake of scientific rigour Hermione felt a number of elongated objects and several others similar to soap in density or smoothness. To her immense regret no direct correlation emerged. A positively phallic flask merely gave Draco a tickle (in his nose, of all places), while something as innocuous as an apple made him tense up, struggling with all his might to keep from thrusting forward. Pondering these strange vagaries of the curse, Hermione absent-mindedly began to eat the apple. At the sound of a muffled groan she looked up at Draco in alarm. His eyes were fixed hungrily on her mouth. Beads of sweat glistened at his temples.</p>
+<p>“Granger, I want you,” Draco said suddenly, his voice low and resonant.</p>
+<p>Putting aside the apple, Hermione murmured in embarrassment,</p>
+<p>“Sorry! Shall we take a break?”</p>
+<p>“Granger, I’m serious. Let’s have sex!”</p>
+<p>“Malfoy, stop it! I’m not sleeping with you!”</p>
+<p>“Why?” Draco was genuinely surprised.</p>
+<p>“Because!” Hermione snapped. “I don’t love you!”</p>
+<p>“That’s hardly a prerequisite…”</p>
+<p>“I don’t even like you!”</p>
+<p>“Not terribly flattering,” Draco muttered.</p>
+<p>“And I’m under no obligation to flatter you!” Hermione finally lost her temper. “Can we get this over with, please? I’ve still got a book to study and a bloody curse to lift off the pair of us!”</p>
+<p>“Well, then…” Draco drawled ominously, getting to his feet. “My turn!”</p>
+<p>He ran a hand along the wall, inaugurating the second phase of the experiment.</p>
+<p>Hermione dutifully closed her eyes and reported her sensations. Sometimes it tickled, sometimes she felt a heaviness, at other times a lightness. On several occasions she felt the touches in erogenous zones and asked Draco to make a mental note of the objects concerned and avoid handling them if at all possible. Precisely what she felt and where, she declined to specify.</p>
+<p>After a while, for some reason, all the sensations became concentrated exclusively in her most intimate areas. Puzzled, Hermione continued dutifully reporting what she felt for a little longer. Suddenly she distinctly felt lips and a tongue on her breast. Her eyes flew open. Malfoy was licking an apple, watching her intently.</p>
+<p>“Malfoy, please don’t…” she said softly, beginning to suspect something.</p>
+<p>Looking Hermione straight in the eye, Draco put down the apple and picked up a book. He slowly drew a finger along the edges of the leaves, turned a few pages, rubbed the spine.</p>
+<p>Hermione felt every bit of it on her own body at once. She was so hot and wet between her legs that she wanted to move to meet those skilful phantom fingers.</p>
+<p>“What are you doing?” she asked quietly, still unwilling to believe what was happening.</p>
+<p>“Seducing you,” Draco replied simply.</p>
+<p>“Malfoy, don’t you dare!”</p>
+<p>“Why? I want you. If your puritanical morals forbid you to do whatever it is, that’s your problem. After all, I’m not laying a finger on you.” He grinned. “Relax and enjoy it, Granger.”</p>
+<p>“Malfoy, I won’t forgive you for this!”</p>
+<p>“As is your right, Miss Granger,” Draco rasped in an imitation of Harry’s official tones.</p>
+<p>Hermione sprang to her feet and rushed into Draco’s room. There was one thing she’d overlooked. Draco was at home. A fact of which he took immediate advantage by Disapparating. Hermione looked helplessly around. She couldn’t Apparate home. There was a particularly clever restriction on the manor, and the fireplaces were sealed. Sending Harry a Patronus saying “Help, Malfoy’s seducing me!” hardly seemed a good idea. Hunting for Draco in an unfamiliar house didn’t seem a promising prospect either. And what good would it do her if the bastard had got this lunatic idea of seducing her into his head? Still, Hermione reasoned, nobody could stop her walking out of the manor on her own two feet. Otherwise this was kidnapping! And then there’d be hell to pay for the family of convicted Death Eater Lucius Malfoy! She’d see to that.</p>
+<p>The bedroom doors proved to be locked. Ordinary Unlocking Charms failed and Hermione wasn’t quite ready to start damaging other people’s property with a Bombarda. She went into the adjoining bedroom to try the door there. And hadn’t she seen a balcony somewhere?..</p>
+<p>The sensation of warm hands roaming over her body complicated the search and slowed every process of logical deduction. Furious as she was with Draco Malfoy, she wanted him with equal vehemence. His lips, his mouth, his hands. She wanted to squeeze his firm buttocks, run her fingertips over the contours of his torso…</p>
+<p>Hermione shook her head to bring herself to her senses. Halfway to the door (the dimensions of the rooms at the manor commanded a certain respect) she felt a wet touch between her legs. Hermione tried with all her remaining strength to ignore it. But when that firm, wet pressure was joined by the feel of lips, teeth and tongue on her breasts and nipples, she sank to the carpet with a moan. She wanted to cry, she wanted to scream and fight, she wanted to kill Draco Malfoy. She hated him and longed for him to take her right now. On the floor, out in the street, in the middle of a full session of the Wizengamot for all she cared! She gave in, acknowledging his power over her body and her thoughts. The instant she allowed herself to entertain the idea of intimacy with Malfoy, all the sexual tension that had been building throughout the day, magnified by the magic of the curse, spilled over and swept away the last vestiges of pride, logic and common sense. She wanted him as she had never wanted anyone in her life. Aching, yearning, needing.</p>
+<p>She seized the first object that came to hand and ran her tongue over it, this time imagining without a trace of shame that it was Draco Malfoy’s cock. Large, smooth and hot, with a glossy pink head. She wanted to run her tongue over it, lick it, take it into her mouth, play with the opening in the middle with her tongue, tease the delicate fold of skin underneath.</p>
+<p>In response her own sensations became far more intense. She was on all fours on the floor, legs spread wantonly apart, rocking her hips backwards in an increasingly steady rhythm. She was right on the brink when suddenly everything stopped and there was a crack behind her.</p>
+<p>“Malfoy, I hate you!” Hermione growled, her voice breaking as she sprang up and flung herself at him, seizing his lips in a kiss, biting them, plunging her hot tongue wildly into his mouth.</p>
+<p>He caught her, his hands under her buttocks, and she wrapped her legs round his waist.</p>
+<p>She rubbed against him like a cat, greedily, lustfully demanding intimacy, blindly undoing buttons, tearing off shirts, hers and his.</p>
+<p>She took his face between her palms and for an instant held perfectly still, looking him straight in the eye.</p>
+<p>“I hate you,” she repeated, kissing him very, very slowly, a deep, wet kiss.</p>
+<p>Draco mumbled something in reply and carried her to the bed. There he turned her back to him and, pressing on the small of her back, put her on all fours. He stroked her back and buttocks, drawing her firm bottom in its tight office skirt rhythmically against his groin. She moaned each time she felt his rock-hard erection through their clothes. He yanked up her skirt and gave her bottom a light but resounding smack. Hermione moaned louder, burying her face in the bedspread, thrusting her buttocks out quite shamelessly, displaying her arousal in all its glory.</p>
+<p>“Damn it, Malfoy, get on with it!” she moaned on an outbreath.</p>
+<p>She heard a chuckle. A strong hand tore her knickers and a hot, wet tongue slid inside her without warning. With a sob she pushed back. She needed more, deeper. His tongue caressed her, its firm tip tickling her clitoris, promising depths of languorous pleasure.</p>
+<p>Hermione lost all sense of time, all sense of self. All that remained was one great hot need, pulsing in every cell, carried through her body by her seething blood. A single thought, a prayer, beat against her fevered mind. Closer! Suddenly his tongue was gone. There was a rustle of fabric and her heart stopped in anticipation. Now!</p>
+<p>Draco entered her in one thrust, to the hilt, and two moans merged into one. The coarse fabric of his trouser fly prickled against her buttocks, Draco’s balls pleasantly cool against her crotch. Holding her by the waist he drew slowly back, then pulled her onto him. She began to move of her own accord, bunching the bedspread in her small fists. When she lost the rhythm and her moans ran together into an indistinct, plaintive whimper, he shifted his grip, one hand clutching her breast, the other holding her by the neck, and began to drive into her in long strokes, gathering speed. His chest and back gleamed with sweat, his breathing ragged. This sweet race was almost, almost over.</p>
+<p>Hermione too was sweaty, slippery, yet so yielding, so firm and tight. She was everywhere around him, moving to meet him, striving to come closer still, to become one hot whole.</p>
+<p>She came first. A loud, almost deafening cry and she arched sharply at the waist, falling back against his chest. Her toes curled in a sweet spasm and an unbearable, pulsating warmth spread inside her. It was so hard to bear that she wanted to curl up in a ball. He wrapped an arm round her shoulders and kept moving, driven half mad by the sight of her in that moment of bliss. He turned her head and caught her lips in a hungry, grateful kiss, driving into her again and again, feeling her muscles pulse and contract, beckoning him to follow her. And he follows, soaring into a moment of exquisite timelessness as he comes. He throws back his head, spilling himself into her, and afterwards he is utterly empty.</p>
+<p>* * *</p>
+<p>“Ah, Mr Malfoy!” the Unspeakable on duty greeted him. “I thought you’d come.”</p>
+<p>“Did you indeed?”</p>
+<p>“Yes. I’m to offer you a formal apology on behalf of the Department of Mysteries and inform you that the book responsible for the spell cast on you has been destroyed.”</p>
+<p>“Why?..”</p>
+<p>“I’m afraid the decision was out of our hands. The book burnt itself to ashes yesterday evening in front of a dozen members of staff. Miss Granger has reported that the destruction of the artefact nullified all effects of the spell.”</p>
+<p>“I’d like to speak to Miss Granger.”</p>
+<p>“I’m afraid that’s impossible. The Wizengamot granted a restraining order against you today. Strange that you haven’t been notified yet.”</p>
+<p>“What the hell is this nonsense? How is that even possible?!”</p>
+<p>“I couldn’t say.” The ingratiatingly friendly employee of the Department of Mysteries spread his hands. “Connections.” He gave a nasty little smile.</p>
+<p>And Draco stood there feeling something deep in his chest give a long, muffled howl.</p>
+</div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

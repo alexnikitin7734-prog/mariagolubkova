@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
+<title>It’s Simple — Maria</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+</style>
+<link href="/language.css" rel="stylesheet"/>
+<script defer="" src="/language.js"></script>
+</head>
+<body>
+<a aria-label="Русский" class="language" href="/proza/175682.html" hreflang="ru" lang="ru">RU</a>
+<div class="gate" id="gate"><div><b>18+</b><p>This collection includes stories for adults. By continuing, you confirm that you are at least 18 years old.</p><button id="ok18">I’m 18 or older</button><button onclick="location.href='../proza.html'">Leave</button></div></div>
+<script>
+(function(){var g=document.getElementById('gate'),k='age18';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}
+if(!ok)g.classList.add('on');document.getElementById('ok18').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}g.classList.remove('on')}})();
+</script>
+<div class="top"><a href="../proza.html"><svg viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg>Fiction</a></div>
+<header class="hero narrow"><h1>It’s Simple<i></i></h1><p>Gone with the Wind · PWP · Short story · 2022 · <span class="age a18">18+</span></p><p>The evening after Scarlett visits Rhett in jail.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt"><p>Rhett closed his eyes and played the scene over in his mind.</p><p>She’d been magnificent! Nothing, it seemed, could break this woman. Like water, she would accommodate herself to any surroundings, taking whatever shape was required of her… And yet she was firm! Firm to the point of hardness. He could never have accused her of being spineless or weak-willed. What he admired about that quality of hers was its elemental force. She might have been the very powers of nature made flesh, something ancient, primal, so very real.</p><p>And all those admirers forever buzzing about her hadn’t the faintest notion of what she really was. She scarcely knew herself, he was sure of it.</p><p>But he saw her, he knew her, he felt her. He saw her whole, knew every one of her petty passions in all its ugliness, and cared not a jot. It was the very essence of her he loved. Yes, yes, loved! Why mince words now? He demanded of himself the same candour he prized in others.</p><p>He’d fallen in love with her at once, wholeheartedly, the very first time they met. He’d desired her since. And today she’d quite bewitched him when he thought he’d glimpsed in her a tender feminine soul anxious for his fate. His, Rhett’s… As though for an instant he’d forgotten who stood before him. And the moment he realised how nearly he’d fallen for her half-innocent little game, he’d been furious with himself and with her.</p><p>With himself most of all, of course. After all, you can hardly be seriously angry with a hurricane for blowing down your house. It’s in the nature of the thing. It’s incapable of sympathy or deep feeling. It simply is. And it’s no less beautiful for that, nor any less destructive…</p><p>And now Rhett lay on his narrow cot, going over the scene again and again, growing more ashamed by the minute of his foolish heart for having dared, for an instant, to hope for something of which this woman was constitutionally incapable! And that had always been the secret of her charm.</p><p>And of course he was angry with her! So angry that on his next rehearsal of their little reckoning, imagination intervened.</p><p>Here she is telling him how worried she’s been about him, and a warmth spreads through his chest.</p><p>Here he is taking in her attire, drinking in the vivid colours, the splendour, the sheer abundance of it all. And let it be a sham, every bit of it, as he now knows it to be. In that moment he’s enjoying the sight of her.</p><p>And here she is offering herself to him… Here it is, his moment of glory, his triumph!</p><p>She’s a businesswoman. A bargain is the only way to have her. For him, at least. However fiercely Rhett may envy that pallid, high-minded nonentity, that Mr Wilkes, he knows he can expect no such devotion. He and Scarlett are too much alike! She sees straight through him, Rhett, just as he sees through her.</p><p>And now she’s named her price. Tara. And her family’s welfare. How very Irish of her! To set such store by a patch of ground. But that too is beautiful in her. The unbending will, the obstinacy, the fire in those green, quite feline eyes.</p><p>He didn’t do it then. But now, in the cold grey twilight of a lonely night in this makeshift prison cell, in his imagination, now he does it. He kisses her. He recalls a little scene he’s witnessed often enough. How she tips up her face to make it easier to kiss her, how she purses her lips just a little, how her eyelids droop and close as she waits for another’s lips to touch hers, her lashes fluttering like the wings of a butterfly.</p><p>Such a child at heart!</p><p>Kisses are the ultimate expression of love to her, he’s sure of it. That Mr Hamilton of hers, that fine upstanding gentleman, that callow youth, her poor husband, surely hadn’t known a damned thing about women. So she has no inkling how thrilling, how intoxicating intimacy with a man can be, how sweet his kisses, how strong his arms.</p><p>But in his fancy she’ll find out, she’ll taste it for herself, for he’s kissing those comical, achingly sweet pursed lips of hers. Under the pressure of his they resume their natural shape. Now he eases them apart, slips his tongue into her mouth and feels her tremble with the joy of sensations quite new to her, awakened by this simple caress. Oh, he could give her a great deal! So very much!</p><p>He could clasp her shoulders so tightly the delicate bones beneath that splendid dress would creak. He could bury his hand in her thick hair and make a glorious mess of her coiffure. He could cover her small, shapely bosom with his hand, slip beneath the frills and laces of her corset, cup her breast, catch a nipple between his fingers and squeeze it, drinking at once from her lips a sweet, prolonged, startled moan. Why, she has no idea what her body can do! But he knows! He’ll learn.</p><p>He’s so angry with her. For it’ll never happen, never come to pass. She’ll simply never let him, of that he’s certain, without the remotest idea of what she’s denying them both! Perhaps in some other life, some other time…</p><p>And it infuriates him! Till his jaw is white and his fists are clenched. Till in his imagination he turns her back to him and wraps his arms possessively about her, his hands roaming boldly over her, all over her, so smooth and soft and firm.</p><p>Now he urges her forward and she braces her palms against the back of a settee that’s appeared from heaven knows where, while he undoes the tapes of her skirt. Skirt and petticoats fall in a shapeless heap. And there are her legs in their stockings and drawers, the generous sweep of her hips, and admiration catches at his breath. She’s the very ideal of femininity and sensuality, he’s quite certain.</p><p>His hands stroke her hips. She moans and arches, pressing closer. He turns her to face him and finds her lips again. His palm closes over her buttocks, squeezing the soft flesh through the fine fabric of her underclothes.</p><p>He unlaces her corset and tosses it aside. His palms on her breasts, his tongue in her mouth… And she grows bolder, his stubborn little darling. Now her hands are on his back, her slim fingers in his hair. She returns his kisses, trembling against him, nestling close as if seeking shelter.</p><p>He slips an arm behind her knees and scoops her up effortlessly. She squeals and laughs, kicking her feet. He lowers her gently onto the couch. She lies back, legs a little apart, and he sits sideways between them.</p><p>Now he takes her right leg, gently strokes the slender ankle and rests it on his shoulder. Her laughter rings out, bright and clear, and he begins to take off her stocking, slowly rolling the fabric down towards her foot. Kissing the skin as soon as it emerges from beneath the fine weave.</p><p>Scarlett, shy and yielding, watches him from beneath thick lashes, lip caught lightly between her teeth, her eyes greedily following his every move. Gone are the prudery and affectations. All that’s left is a hungry, ravenous curiosity. In the Scarlett he wants to see there’s undisguised desire, sensuality and a thirst for caresses.</p><p>He pulls the stocking free and flings it over his shoulder. Now his lips retrace their journey from her ankle to the hem of her drawers. Once there he slowly slips off the second stocking, caressing her leg as he goes. He catches her foot, tickles it with his breath, then his tongue.</p><p>Scarlett laughs, snatches her foot away, rises to her knees on the couch and looks him gravely in the eye, searching for something there. And finding it, she smiles happily, plants her palms on his shoulders and pushes him back.</p><p>He falls back and she swings a leg nimbly over him, straddling his hips. She rocks a little, settling herself, bends down and kisses him very, very tenderly. Her loosened hair tickles his neck. She kisses him, then kisses his eyes, his cheekbones, his chin, rubs her cheek against his.</p><p>“Oh, Rhett!..” she breathes.</p><p>He seizes her lips in a kiss, wraps an arm around her and rolls her onto her back. Propped on one elbow, he looks into her eyes. They’re warm and smiling, aglow with a witch’s green light. He moves lower and puts his mouth to her breast through the fabric of her chemise. She moans and arches towards him, her nails digging into his shoulders.</p><p>His hand strokes her thigh and passes over the heat between her legs. She’s frightened, he can feel it. She draws her legs together and turns her face shyly away.</p><p>He finds her lips, kisses her insistently until she loses herself in the kiss, until she relaxes, trusting him, and then his hand returns between her legs, stroking with a little more pressure, a little more insistence. And she moans into his mouth, arching up to meet him, past all control or embarrassment, yielding herself entirely to him.</p><p>He caresses her through her drawers, moving his hand with growing intensity. With the other he kneads her breast, worrying the nipple between his fingers.</p><p>And when she’s close, overwhelmed by his caresses, by the discovery that intimacy can be like this, he’ll strip off her chemise and drawers to kiss every inch of the body he’s longed for. Then he’ll undress, letting her hungry, darkened eyes take him in.</p><p>He’ll bend her knee and lean over her, braced on one arm, and enter her in one long, sweet movement, savouring her moan, her astonishment at the sensations flooding her. Then he’ll move inside her, watching her face intently, the bitten lips and fluttering lashes, adjusting his angle and rhythm to her responses, searching for what gives her the greatest pleasure. He’ll go on moving for as long as it takes, until her parted lips, her tightly shut eyes, her head thrown back tell him it’s time. And then a few great sweeping thrusts will bring him to the edge, to fly off it with her, the two of them one…</p><p>And then to hold her, still dazed, to play with a lock of her hair, to stroke the velvet skin of her back and be absolutely, shamelessly happy.</p><p>Rhett drew a deep breath and turned onto his side. Someday… Well, for now… It couldn’t possibly be that simple for the two of them!</p></div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

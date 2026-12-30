@@ -1,0 +1,89 @@
+:root{--bg:#05050a;--ink:#ece6da;--muted:#8a8478;--dot:#e0402f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font:400 14px/1.5 'Manrope',system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block;cursor:crosshair}
+.title{position:fixed;left:32px;bottom:28px;pointer-events:none;z-index:2}
+.title h1{font:500 40px/1 'Cormorant Garamond',serif;letter-spacing:-.01em;opacity:.85}
+.title h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.title p{color:var(--muted);font-size:12.5px;margin-top:8px;letter-spacing:.02em}
+.back{position:fixed;top:24px;left:32px;z-index:2;color:var(--muted);text-decoration:none;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+.back:hover{color:var(--ink)}
+.back svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.zoom{position:fixed;left:0;top:0;z-index:5;pointer-events:none;transform-origin:0 0;will-change:transform,opacity;opacity:0}
+.zoom img{display:block;max-width:none;box-shadow:0 30px 120px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.06)}
+.zoom figcaption{position:absolute;left:0;right:0;top:100%;padding-top:12px;text-align:center;color:var(--muted);font-size:12.5px;white-space:normal;width:min(90vw,720px);left:50%;margin-left:max(-45vw,-360px);color:#c3bdb3}
+.zoom figcaption b{font:500 18px 'Cormorant Garamond',serif;color:var(--ink);margin-right:8px}
+.zoom.open{pointer-events:auto;cursor:zoom-out}
+.gate{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:radial-gradient(ellipse at center,rgba(5,5,10,.55),rgba(5,5,10,.96) 70%);transition:opacity 1.6s ease;text-align:center;padding:24px}
+.gate.out{opacity:0;pointer-events:none}
+.gate h1{font:500 clamp(56px,10vw,120px)/.9 'Cormorant Garamond',serif;letter-spacing:-.02em}
+.gate h1 i{width:.14em;height:.14em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.05em;animation:pulse 2.4s ease-in-out infinite}
+.gate p{color:var(--muted);font-size:14px;max-width:34ch}
+.gate .row{display:flex;gap:10px;margin-top:10px}
+.gate button{font:500 15px 'Manrope',sans-serif;color:var(--bg);background:var(--ink);border:0;border-radius:999px;padding:14px 30px;cursor:pointer;transition:transform .3s}
+.gate button:hover{transform:scale(1.04)}
+.gate button.ghost{background:none;color:var(--muted);border:1px solid rgba(255,255,255,.14)}
+@keyframes pulse{50%{transform:scale(1.5);opacity:.6}}
+.snd{position:fixed;right:28px;bottom:28px;z-index:6;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.12);background:rgba(10,10,16,.5);color:var(--muted);display:grid;place-items:center;cursor:pointer;transition:color .2s}
+.snd:hover{color:var(--ink)}
+.snd svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.snd .off{display:none}
+.snd.muted .on{display:none}
+.snd.muted .off{display:block}
+.voice{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);z-index:6;text-align:center;width:min(560px,80vw);opacity:0;transition:opacity .6s;pointer-events:none}
+.voice.show{opacity:1}
+.voice.play{pointer-events:auto}
+.voice b{display:block;font:500 24px/1.15 'Cormorant Garamond',serif;color:var(--ink)}
+.voice span{display:block;font:italic 500 17px/1.35 'Cormorant Garamond',serif;color:#b9b2a5;margin-top:6px}
+.voice small{display:block;font-size:12px;color:var(--muted);margin-top:8px}
+.voice a{color:var(--muted)}
+.pause{position:fixed;right:84px;bottom:28px;z-index:6;height:44px;padding:0 18px 0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(10,10,16,.5);color:var(--muted);display:inline-flex;align-items:center;gap:9px;font:500 13px 'Manrope',sans-serif;letter-spacing:.02em;cursor:pointer;transition:color .2s,border-color .6s}
+.pause:hover{color:var(--ink)}
+.pause i{width:8px;height:8px;border-radius:50%;background:var(--dot)}
+.pause.on{color:var(--ink);border-color:rgba(224,64,47,.4)}
+.breath{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:4;pointer-events:none;font:italic 500 clamp(28px,4vw,44px)/1 'Cormorant Garamond',serif;color:var(--ink);opacity:0;transition:opacity 1.2s ease;text-shadow:0 0 30px rgba(5,5,10,.9)}
+.breath.show{opacity:.75}
+canvas{transition:filter .7s ease}
+canvas.dim{filter:blur(2px) brightness(.5)}
+@media (max-width:760px){
+  .snd{right:16px;bottom:20px}
+  .pause{right:70px;bottom:20px}
+  .voice{bottom:96px}
+  .title{left:16px;bottom:20px}
+  .title h1{font-size:32px}
+  .back{left:16px;top:16px}
+}
+
+body:has(.zoom.open) :is(.title,.voice,.pause,.back,.snd,.language){visibility:hidden}
+.dismiss{position:fixed;top:max(10px,env(safe-area-inset-top));right:12px;z-index:7;color:var(--ink);background:none;border:none;font:300 28px/44px Manrope,sans-serif;width:44px;cursor:pointer;display:none}
+.zoom.open + .dismiss{display:block}
+@media (max-width:760px),(max-height:520px){
+  .gate button{padding:13px 20px;white-space:nowrap}
+  .title{bottom:max(16px,env(safe-area-inset-bottom));right:16px;left:16px}
+  .title h1{font-size:clamp(23px,7vw,32px)}
+  .title p{margin-top:16px;color:#bab4a9;letter-spacing:0;font-size:12px;line-height:18px}
+  .snd,.pause{bottom:calc(max(16px,env(safe-area-inset-bottom)) + 26px)}
+  .voice{bottom:calc(max(16px,env(safe-area-inset-bottom)) + 86px);width:92vw;text-shadow:0 1px 5px #000;background:radial-gradient(ellipse,#05050aee,transparent)}
+  .back{top:max(16px,env(safe-area-inset-top))}
+  .zoom figcaption b{display:block;margin:0}
+}
+@media(max-height:520px){
+  .title p{display:none}
+  .snd,.pause{bottom:10px}
+  .voice{bottom:64px}
+  .gate{gap:10px}
+}
+body:has(.gate:not(.out)) :is(.back,.title,.snd,.pause){visibility:hidden}
+body:has(.gate:not(.out)) canvas{opacity:.42}
+.gate:not(.out){background:radial-gradient(ellipse,#05050ac9,#05050af0 70%)}
+.gate p,.gate button.ghost{color:#b4ad9f}
+@media(max-width:760px) and (min-height:521px){
+  .title p{font-size:clamp(11px,3.2vw,12.5px)}
+  .title{bottom:max(26px,env(safe-area-inset-bottom))}
+  .snd,.pause{bottom:calc(max(26px,env(safe-area-inset-bottom)) + 26px)}
+}
+@media(max-height:520px){
+  .gate h1{font-size:48px}
+  .gate p{max-width:52ch}
+  .gate{padding:10px 60px}
+}

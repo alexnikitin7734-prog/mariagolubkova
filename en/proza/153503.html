@@ -1,0 +1,1066 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Protego Maxima Detective Agency — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/153503.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>Protego Maxima Detective Agency<i></i></h1><p>Harry Potter · Mystery · Novella · 2020&nbsp;<span class="age">12+</span></p><p>How Draco Malfoy and Hermione Granger came to set up the Protego Maxima Detective Agency.</p></header>
+<div class="part"><a href="../proza.html#season">Protego Maxima Detective Agency</a> · Part&nbsp;1&nbsp;of&nbsp;5</div><main class="read"><nav class="toc"><a href="#g1">Chapter 1</a><a href="#g2">Chapter 2</a><a href="#g3">Chapter 3</a><a href="#g4">Chapter 4</a><a href="#g5">Chapter 5</a><a href="#g6">Chapter 6</a><a href="#g7">Chapter 7</a><a href="#g8">Chapter 8</a><a href="#g9">Chapter 9</a><a href="#g10">Chapter 10</a><a href="#g11">Chapter 11</a></nav><h2 id="g1">Chapter 1</h2><div class="txt"><p>22.8.3 Monday</p>
+<p>‘Ah, the Swot! About time!’</p>
+<p>‘Malfoy?’ Hermione was taken aback. ‘Harry, hello! What’s Malfoy doing here?’ She wrinkled her nose a little.</p>
+<p>‘Hi, Hermione! I may have forgotten to mention…’ Harry faltered.</p>
+<p>Harry Potter had grown into quite a distinguished-looking young man. To the considerable natural advantages of his carriage and the breadth of his shoulders he’d now added solid muscle, a spring in his step and quick reflexes. Service in the Auror Office had decidedly agreed with him.</p>
+<p>‘Mention what?’</p>
+<p>‘Malfoy’s my partner.’</p>
+<p>She hadn’t seen him in years. She remembered Draco Malfoy as a sneering, vicious little coward. Over the years, in the light of everything that had happened, her memories had taken on a faintly diabolical cast. In Hermione’s imagination he ought by now to be a pale, brooding man with a superior look in his eye and lace at the cuffs of his silk shirt. There was nothing remotely mysterious or Gothic about the real Draco Malfoy. He was tall, broad-shouldered and neatly, stylishly dressed in quite the Muggle fashion. A platinum blond with casually tousled hair, piercing grey eyes and an extraordinarily mobile face.</p>
+<p>‘How long?’</p>
+<p>‘Less than a week.’</p>
+<p>A sigh.</p>
+<p>‘Interesting,’ Hermione drawled, subjecting her old school enemy to a critical inspection. ‘But how is that even possible? I mean, Malfoy, with your reputation…’</p>
+<p>‘Yes, yes, Granger, quite right. I’m a former Death Eater. But firstly, I was acquitted under Wizengamot ruling number blah blah blah and all charges were dropped. Secondly, I’m the best Potions graduate in the last five hundred years or so. And thirdly, I’m a Malfoy!’</p>
+<p>‘There’s something to be proud of!’</p>
+<p>Malfoy’s jaw clenched hard.</p>
+<p>‘Well, that’s about the size of it, though I think there’s politics involved,’ Harry said thoughtfully. ‘Remember that series in the Prophet about discrimination against the children of convicted Death Eaters?..’</p>
+<p>‘Vaguely.’ Hermione didn’t like any of this. ‘Why did they ask me to come?’</p>
+<p>Hermione Granger, a promising young researcher in the field of spells and rituals, or so the letter said, had been invited to the Auror Office to interview for a post as an outside consultant in magical science.</p>
+<p>‘As I understand it, somebody recommended you. And it wasn’t me!’ Harry waved his hands in protest as Hermione narrowed her eyes at him. ‘I expect Mr Struggler will explain everything. I’ll show you in.’</p>
+<p>‘What’s it all about, though?’ Hermione began, moving in the direction Harry was nudging her.</p>
+<p>She thought there was a little more force behind those nudges than strictly necessary.</p>
+<p>* * *</p>
+<p>‘Miss Granger, hello! Delighted to meet you!’</p>
+<p>Clint Struggler, Head of the Auror Office, fairly radiated goodwill as he reached out to give Hermione’s hand a firm, energetic shake. A big, heavyset man in middle age, he wore a dragon-hide cloak and a gaudy assortment of pendants, amulets and bracelets. It ought to have looked ridiculous. Somehow it didn’t. For all his bulk he moved with a certain softness and fluidity, though nobody could have suspected Struggler of being either slow or clumsy.</p>
+<p>‘Hello! I’m very pleased to meet you too, Mr Struggler.’ Hermione smiled politely.</p>
+<p>‘Miss Granger, here at the Auror Office we make a practice of bringing in specialist consultants when our permanent staff lack some particular knowledge or skill.’</p>
+<p>‘What sort of consultations would these be, Mr Struggler? I mean, how much time is generally involved and is there any risk of danger?’</p>
+<p>‘Oh, you can set your mind entirely at rest on that score, Miss Granger. Consultants don’t go out in the field. No danger whatsoever! As for the research itself, you can work on the documents and materials wherever you please. We put special charms on the papers… Are you familiar with such charms?’</p>
+<p>‘I’ve read about something of the kind.’</p>
+<p>‘There you are, then. So if you accept, you won’t have to be here at the Auror Office all the time. You’ll sign a standard contract and swear an oath of confidentiality. We’ll open a Floo connection to your team’s meeting room and issue you with a Portkey.’</p>
+<p>‘When I got your letter I was thinking of something rather more limited in scope. I hadn’t expected a standing appointment with the Auror Office. Which brings me to the obvious question. Why me?’</p>
+<p>‘Professor Stamp recommended you on the strength of the subject of your research. Your “insights are profound”, I quote, and your “eye fresh and unclouded”. And as for your loyalty, I doubt there’s a soul in wizarding Britain who’d question it!’</p>
+<p>Mr Struggler gave a pleasant, deep laugh. Hermione couldn’t help smiling back. In fact she was rather flattered to have been approached in her own right, on the merits of her work. The one thing she knew more about than anybody. Well, she was working towards that, at any rate. The sight of Harry waiting to meet her and then Malfoy had filled her with vague misgivings. They’d had all this in their lives before. Investigations, mysteries. Much the same cast of characters too, albeit on opposite sides. But looking at Mr Struggler’s gentle smile Hermione felt herself relax considerably. They’d sent for her because she was a professional and she could help.</p>
+<p>‘Mr Struggler, I accept!’</p>
+<p>‘Excellent! Miss Granger, we need your help just now on a case Mr Potter and Mr Malfoy are working on. They’ll bring you up to speed and hand over all the material at their disposal.’</p>
+<p>‘Mr Struggler, may I ask you a question?’</p>
+<p>‘Of course, Miss Granger.’</p>
+<p>‘How did Mr Malfoy come to be working here?’ Hermione could barely keep the irritation out of her voice.</p>
+<p>Mr Struggler looked closely at Hermione as if seeing her for the first time. She began to feel uncomfortable under that searching gaze.</p>
+<p>‘I take it you’re less than delighted by Mr Malfoy’s presence here?’</p>
+<p>‘Yes!’ Hermione said defiantly. ‘He belongs in prison.’</p>
+<p>Struggler sighed and nodded.</p>
+<p>‘Miss Granger, I quite agree.’ Hermione’s mouth fell slightly open in surprise. Struggler went on. ‘I think Draco Malfoy’s going to cause the Auror Office a great deal of trouble. But my hands are tied. After several scandals in the press the Minister’s had to make concessions to a public suddenly grown tolerant and all-forgiving. We’re now expected to look kindly on the children of Death Eaters, whom society is “indiscriminately ostracising”! I doubt the wisdom of it.’ Struggler stroked his chin thoughtfully. ‘I’m keeping a very close eye on Malfoy, Miss Granger. And you can rest assured, one serious complaint and he’s out. They can oblige me to give him a chance, but nobody can make me put up with him here!’</p>
+<p>* * *</p>
+<p>‘Why Malfoy of all people?!’</p>
+<p>The cry carried all the way to the visitors’ waiting room.</p>
+<p>Harry took a deep breath.</p>
+<p>‘Hermione, you see, he’s one of our magical science consultants too. I mean, he’s trained for combat, of course, but since the Academy he’s been working in Research. This case has a bearing on Lucius’s papers and nobody knows those better than Draco.’</p>
+<p>‘Haven’t you got any other consultants who could do it?’ Hermione persisted.</p>
+<p>‘What’s the matter, Granger, afraid you won’t be able to resist my charms?’ Malfoy suddenly appeared in the office doorway. ‘Don’t worry, swot, I don’t bite! Usually. And we don’t need your help all that badly. I suspect it’s more of a political move on Struggler’s part.’</p>
+<p>‘The political move, Malfoy, is having you here,’ Hermione snapped.</p>
+<p>‘Think you’re here because you’re a great expert and not because you’re the Golden Girl?’</p>
+<p>‘All right, settle down, both of you,’ Harry cut in. ‘You may hardly have to deal with each other. Hermione, Struggler told us to fill you in. I happen to be leading the investigation. And yes, I’m beginning to think it’s a funny way to put a team together myself.’</p>
+<p>* * *</p>
+<p>Harry explained that a fortnight earlier he’d had lunch with Neville Longbottom, who also worked at the Ministry, in the Magical Plant Registry. His friend had told him they’d had a large order for a rare ingredient whose sale was regulated by the Ministry, the stamens of alichocia blossoms. As Neville pointed out, the stamens had to be gathered at a particular moment at the new moon, when the tree flowered. The next harvest was still three weeks away and they already had five orders waiting. In the two years he’d worked there they’d had just one request for stamens before this. Neville had asked Harry jokingly what exciting things were afoot involving alichocia. Perhaps as an Auror Harry had the inside story? He’d asked to be kept posted. Intrigued by the coincidence of so many orders for something so seldom in demand, Potter had asked Neville to send him the customers’ names and a list of any other ingredients ordered on their behalf.</p>
+<p>When the list came Harry sent it up to Research at the Auror Office with a request for a list of recipes the ingredients might go into and suggestions as to where and how else they might be used. The list landed on the desk of the Potions Master on duty in Research that day, Draco Malfoy. And Draco Malfoy recognised it at a glance. Put all five orders together and you had something very like a recipe he’d once found among his father’s papers and even studied in depth at the Academy. A highly unusual combination of ingredients, many of them rare and expensive. Hardly the sort of thing anybody would buy on a whim.</p>
+<p>In the course of his work at the Academy Draco had satisfied himself that the resulting substances were harmless. Still, the idea that somebody was trying to brew something out of the Death Eaters’ arsenal disturbed him.</p>
+<p>So Draco went to Potter and told him about his research and his father’s papers. Together they decided to question the apothecaries who’d placed orders for alichocia with the Auror Office greenhouses. They’d have to ask other suppliers which of the remaining ingredients in Lucius’s recipe had been ordered, in what quantities and whether it was all for the same customer. They questioned staff at apothecaries’ shops in Diagon Alley and Knockturn Alley. From the descriptions the customers were all different. The quantities ordered were more than sufficient to make every substance in Malfoy’s recipe. Their working theory was that there was in fact a single buyer who for some reason wanted to conceal the full list of magical ingredients required. Another worrying point was the surplus left over when they put together all the orders that had caught the Aurors’ attention. It might mean Lucius’s notes were only part of something bigger.</p>
+<p>That was when Draco Malfoy and Harry Potter went to Clint Struggler. He took his men’s concerns seriously from the outset and instructed Harry to open a case and investigate. He assigned Draco Malfoy as his partner.</p>
+<p>Struggler himself had apparently consulted Stamp, who’d recommended his former student Hermione Granger.</p>
+<p>* * *</p>
+<p>‘I came across a curious recipe going through my father’s papers,’ Draco began. ‘There were notes attached in my father’s hand and Professor Snape’s. I tried following the recipe to brew a potion.’ Malfoy caught Hermione’s disapproving look. ‘What I got was a set of odd jelly-like substances with some rather interesting properties. So I took them on as my research project at the Academy. That was my contribution to magical science. Nobody I asked had ever worked with anything like them. Nobody at the Academy or Hogwarts. I even wrote to some of the world’s leading Potions Masters. Nobody knows a thing. Then all of a sudden I see Potter’s list and it’s almost identical to that recipe. I doubt it’s a coincidence. Somebody wants to make the “substances” and we’ve got a chance to find out why.’</p>
+<p>‘Did you ask your father about it at the time?’ Hermione asked.</p>
+<p>‘Yes. He said he didn’t remember any recipe, had no idea what I was talking about and was sure it was a load of rubbish anyway. I had a feeling he was in a hurry to change the subject. But once I’d made the substances and found nothing dangerous I didn’t press him.’</p>
+<p>‘Has it occurred to you, Malfoy, that this might be a trap for you?’</p>
+<p>‘What’s that supposed to mean?’</p>
+<p>‘Anything! You find the notes. You make them the subject of your studies, analyse them, brew the stuff and Merlin knows what else. And who should come across a near-identical list in the Auror Office but you? Perhaps somebody wants revenge? Or wants to pin something on you. Or draw you into something.’</p>
+<p>‘I doubt it, Granger. All these recipes look ancient and it’s serious magic. There are easier ways to get at me.’</p>
+<p>‘I still don’t see what you need me for. Harry, do you think Malfoy’s right? Am I here because of our past?’</p>
+<p>‘No, Hermione, I don’t think so.’ Harry patted his unhappy friend on the shoulder. A loud snort came from Malfoy’s desk. ‘Struggler knows something he hasn’t told us. He took Malfoy seriously straight away and he plainly can’t stand him. And he asked you here because what you know could be of real use to us on this case. Mr Struggler’s singularly unimpressed by reputations, Hermione. I’m living proof! Three years in the Auror Office and this is my first case.’ Harry smiled sheepishly.</p>
+<p>‘Harry, you’ll do brilliantly!’ Hermione encouraged him.</p>
+<p>‘Thanks, Hermione.’ Harry gave her a gentle smile.</p>
+<p>‘I think I’m going to be sick,’ Draco muttered under his breath.</p>
+<p>‘Right, then. Neville’s back from a work trip tomorrow. I’ll have a word with him first thing.’ Harry picked up a piece of parchment and a pencil from the desk and began sketching out a plan. Malfoy came closer to peer over Harry’s shoulder, casting dubious sidelong glances at the pencil.</p>
+<p>‘Malfoy, you checked the other London suppliers. Anything?’</p>
+<p>‘All quiet.’</p>
+<p>‘That’s good,’ Harry said slowly. ‘Have you got the recipe and your notes on the case here at the office? Give them to Hermione.’</p>
+<p>‘The recipe’s at the Manor. There’s a charm on it. It can’t leave the building. I’ve got copies here. And my notes.’</p>
+<p>‘Hermione, will copies do?’</p>
+<p>‘For now, I think so.’</p>
+<p>‘Good. Malfoy, open your fireplace to Hermione and me. Hermione, I’ll ask you to do the same.’</p>
+<p>‘Open my fireplace to Malfoy?’ Hermione was distinctly puzzled.</p>
+<p>‘Oh, don’t worry, Granger. I’m hardly likely to drop in for tea. I doubt my aesthetic sensibilities could survive the sight of Ginger in his smalls.’</p>
+<p>‘I don’t live with Ron. And I’ll hold you to that, Malfoy. You’d hardly be a welcome guest,’ she hissed.</p>
+<p>‘Good. Nobody’s paying anybody any visits. It’s just in case. Let’s meet here tomorrow at eleven. I’ll be back from Neville’s by then.’</p>
+<p>* * *</p>
+<p>‘But if it is a trap, what could they want from you?’ Hermione persisted as Malfoy handed her all the case papers he had at the office.</p>
+<p>Draco smiled to himself at the little strangled gasp she gave under their weight.</p>
+<p>‘If it’s a trap, what makes you think it’s about me? Isn’t it rather odder that what we’ve got here is a sort of parody of the Golden Trio? A little black humour.’</p>
+<p>‘Who saw your research at the Academy?’</p>
+<p>‘Well… everyone?’</p>
+<p>‘Malfoy, fame’s gone to your head!’</p>
+<p>‘No, I mean I published an analysis of the recipe and my results in the Universal Journal of Magic in 2003.’</p>
+<p>‘What? Are you mad? That’s a set of instructions! And you don’t know what’ll happen! Or do you?’ She eyed him suspiciously. He shook his head. ‘Oh, Merlin! And hang on, how?! I sent them a paper in ’04. They put me on the waiting list and the earliest they could promise me was next year! I’m still waiting.’</p>
+<p>‘Well, Granger, money has a way of speeding certain processes along…’</p>
+<p>‘You cheat! But why go to all that trouble?’</p>
+<p>‘Oh, Salazar, give me strength!’ Draco appealed theatrically to the heavens. ‘Granger, I was brought up to be the best at whatever I undertake. By any means available. That I consider acceptable, of course.’</p>
+<p>‘Oh yes, I remember!’</p>
+<p>Draco clamped his jaws shut with an audible grind of teeth. The muscles stood out sharply under his cheekbones.</p>
+<p>‘Calm down, Granger,’ he said thickly. ‘I needed information and that was one way of getting it. Not a particularly effective one as it turned out.’</p>
+<p>‘What do you mean? And come to think of it, I don’t remember your article and I take the Journal.’</p>
+<p>Malfoy relaxed a fraction and grinned.</p>
+<p>‘I was hoping for a response. I wrote under a pseudonym. There’s a puzzle for you, Granger. Solve it and I’ll buy you a Chocolate Frog.’ Draco suddenly gave her a merry wink. ‘And by the way, give me credit for a little sense. That whole issue was devoted to lost knowledge and the mysteries of magic. Getting them to do a special issue was what cost me a pretty penny.’ Malfoy smirked. ‘So my article was meant to get lost among a lot of others just like it. Catch the eye only of people who knew exactly what I was talking about!’</p>
+<p>He looked proudly at Hermione, awaiting his well-earned cries of admiration. Instead Hermione let out a loud, sharp breath.</p>
+<p>‘Oh Merlin, no!’</p>
+<p>Her eyes flew wide in horror and she threw up her hands. The right continued its flight to clamp convulsively over her mouth. The left hung suspended in mid-air as though it had forgotten what it was supposed to do. The blood drained from her face, leaving Hermione deathly pale. He could just make out a muffled, spasmodic ‘no-no-no-noooo’, with a tearful little quaver towards the end.</p>
+<p>Malfoy went rigid. He had no idea what could have provoked so violent and peculiar a reaction. Did she think he’d done something stupid and fear for his safety? Rubbish! Afraid somebody would follow the recipe? But it was harmless. And he, Draco, was no fool. He’d planned the publication carefully and disguised it well. Though I’d better double-check, he thought uneasily. What in the name of the boggart’s wrong with her? Ordinary female hysterics? If he was honest, Malfoy was a little afraid of these violent reactions in excessively emotional ladies. Things took a turn you couldn’t predict, usually with unpleasant consequences, and Draco made a point of simply avoiding such situations and emotionally unstable young women. But Granger? Some post-traumatic complication from the war? Flashbacks to the tortures of his dear aunt? And what the hell had he said, anyway?</p>
+<p>Malfoy frowned, going back over their conversation word for word. Almost without thinking he picked a cup up off the desk, filled it with water from his wand and held it out to Hermione.</p>
+<p>Quite as mechanically she took the cup and emptied it in three loud gulps. Colour began to return to her cheeks. Her eyes came into focus on Malfoy. Disbelief mingled in them with a touch of panic.</p>
+<p>Unable to recall anything particularly dreadful in what he’d said, Malfoy eyed Hermione warily. Who knew, the next stage of this fit of hysterics might be physical assault. He wasn’t seriously afraid of being beaten up by a girl, of course, though admittedly there had been an incident in the past. But he could really do without this. Granger exhibiting signs of mental and emotional instability on her first day at work. ‘Draco Malfoy, Acquitted Ex-Death Eater and Part-Time Son of Convicted Death Eater, Drives Golden Mudblood War Heroine to Hysterics, Takes Beating,’ Draco imagined tomorrow’s headlines. ‘Then Goes Back to Finish Lunch of Babies.’ He smiled bitterly. What if she’s doing it on purpose? Wants all the glory for herself? He was looking at Hermione with suspicion now. No, she’s one of the good guys. Subtle intrigue’s hardly their style. Struggler, then? He could have deliberately set them at each other’s throats, knowing they were old school enemies and Granger was, say, a couple of Knuts short of a Sickle. And this was the time of year it flared up. Or was that spring? A plot like that against him, Malfoy, might just work. But why? Discredit Draco? Get him thrown out of the Auror Office? Now there was a thought. More than once Malfoy had had the distinct impression Struggler didn’t like him. Though Merlin knew Draco had earned it all himself, the job at the Auror Office, his excellent marks at the Academy. He was a Malfoy, after all. And this job was his own choice. The boss had paired him with Potter, foisted the girl on them… Hermione’s voice broke in on his thoughts.</p>
+<p>‘Malfoy! Stop staring at me as if I were a mountain troll!’</p>
+<p>‘What was that, Granger?..’</p>
+<p>‘What was what?’</p>
+<p>‘That! You went white, started screaming and wringing your hands. Day off at St Mungo’s, is it? Let you all out for a walk?’</p>
+<p>‘I did no such thing! I just remembered something. Or realised something. Never mind, it’s none of your business! And I’m behaving perfectly normally. If the only women you’re used to are aristocratic cold fish who even do their thinking according to protocol, that’s your problem. Normal people are alive and sometimes they feel things!’</p>
+<p>She turned away sharply, filling half the room with hair as it rose in a wave to follow its mistress. Hermione began leafing through the parchments to put a swift end to this unpleasant conversation.</p>
+<p>Merlin, I really am behaving like a hysteric, Hermione thought in horror. But the outburst was easy enough to explain. When Draco told her about the article and the entire special issue of her favourite journal which, it now transpired, owed its very existence to some whim or intrigue of his, of Malfoy’s, Hermione had remembered that issue. Oh, she remembered that issue very well indeed. Merlin help her! It was after reading it that she’d chosen her line of research. In fact that was the very moment she’d finally decided what she wanted to do with her life. She’d been fired by the thoughts and ideas of all those wise wizards writing so reverently of the history and origins of magic. She’d felt a kinship of minds, as though she’d known all those people for years. And that supreme moment of recognition, of knowing who she was and where her path in life lay, all of it was thanks to Malfoy?! No. Nononono. No!</p>
+<p>As though somebody had taken something very precious, delicate and fragile and blown their nose on it?.. Wiped a dirty table with it?.. Done something absurd and stupid. Oh, Godric, grant me the fortitude to get through this.</p>
+<p>Malfoy pulled a face as though he’d bitten into a lemon.</p>
+<p>‘Granger, in future I’d be obliged if you’d spare me, wherever possible, these attacks of… feeling alive.’</p>
+<p>‘As if I want you gawping at me like that! Anyway, you know what, I think I can work from home.’</p>
+<p>‘Hmm. Potter expects you to go through my material and give us your opinion.’ Draco’s grimace deepened.</p>
+<p>‘I’ll look at it later,’ she said airily. ‘That’ll give you time to put together everything you think matters.’</p>
+<p>‘Granger, have you completely lost your mind?!’ Malfoy was staggered by her nerve. ‘I’m not your secretary!’</p>
+<p>‘Oh, right…’ Hermione drawled. ‘Perhaps I got the wrong end of the stick. I thought this was your job and your boss was expecting results from you, and I was just the Golden Girl, here for the publicity.’</p>
+<p>‘Potter is not my boss,’ Draco said through his teeth.</p>
+<p>He clenched his fists hard. It had been a long time since he’d had to deal with anyone quite so irritating. People generally made little effort to have dealings with him. When obliged to, they were cold and polite, sometimes even obsequious. Just in case. He was a Malfoy, after all. And here was this upstart going out of her way to infuriate him. Well, she was wasting her time. He’d known how to keep a straight face in his cradle or his name wasn’t Malfoy.</p>
+<p>‘By the way, Malfoy, why do you have to work at all? Especially at the Auror Office?’ Hermione asked with sudden interest.</p>
+<p>‘Granger, have you somehow got the mistaken impression we’re friends? That we can just have a little chat between jobs?’</p>
+<p>‘Never mind, Malfoy! I’ll expect your owl.’</p>
+<p>While Draco recovered the power of speech, temporarily robbed of it by Hermione’s sheer cheek, she shifted the stack of parchments to a more comfortable position, adjusted the strap of her bag on her shoulder and, with a parting glance of mockery at her new colleague, stepped into the fireplace. She tossed a handful of Floo powder at her feet and vanished in a flare of green.</p></div><h2 id="g2">Chapter 2</h2><div class="txt"><p>23.8.3 Tuesday</p>
+<p>‘Neville, hi! I wanted to talk to you about those orders for alichocia.’</p>
+<p>‘Hi, Harry! Turned up anything interesting?’</p>
+<p>Neville Longbottom, a tall, good-looking young man, held out a hand to Harry with a warm, open smile. They’d been in the same house at Hogwarts School of Witchcraft and Wizardry and on the same side in the war, too. They’d been through a lot together. Old friends, you might say, though lately they’d had little opportunity to see each other. Unlike Harry, Neville had gone back and finished his schooling at Hogwarts. He’d even taken a specialist degree in Herbology at the Academy of Potions. He now worked at the Ministry in the Magical Plant Classification and Registration Division of the Department of Magical Agriculture. Harry thought Neville must be very much in his element here. Herbology had always been his favourite subject at Hogwarts.</p>
+<p>‘Hard to say yet, but Struggler thought it worth looking into.’</p>
+<p>‘Brilliant! That means I’m part of an investigation.’ Neville beamed.</p>
+<p>Harry smiled back.</p>
+<p>‘Tell me a bit about this alichocia and the other ingredients, will you? Why does the Ministry regulate their sale?’</p>
+<p>‘We’ve got all sorts of plants in the Ministry greenhouses and all sorts of reasons for controlling their distribution. Some are highly poisonous or have powerful mind-altering effects. As a rule we sell those freely, but we check who’s buying them and keep a record. Then if anything happens, Merlin forbid, we pass the information on to you at the Auror Office. Some plants are on the brink of extinction and listed in the Golden Book. We’re trying to build their numbers back up, planting them in reserves. There are strict limits on what can be harvested from them. For quite a few ingredients alchemy labs and apothecaries spend years on the waiting list. Then there are plants like alichocia. We restrict their growth in the wild because of the way the various parts are gathered. The alichocia’s an extraordinary tree!’ Neville’s eyes took on a dreamy glaze. ‘The fruit goes through several transformations. The flowers give way to pods which ripen into clusters of fleshy, succulent fruit. Then the flesh dwindles, feeding the hard kernel inside, till what you’ve got is a nut. Every part of the alichocia has considerable magical potential which varies with the stage of growth. They go into all sorts of potions. But there’s a considerable snag with harvesting. The tree’s extremely sensitive to the conditions under which it’s picked. And it goes beyond the time of year or the phase of the moon. The age and sex of the picker matter. And even…’ Neville gave a rather silly giggle. ‘To gather the little beaks, for instance, that’s after the flowers but before the fruit, you need a virgin bathed in unicorn’s milk!’ Harry gave a start. Neville went on. ‘Naturally in the past certain witches and wizards tried any number of ways to enhance the magical properties of what they’d gathered. Some experiments were harmless. Others ended in tragedy. Unicorns and virgins were killed or tortured after the harvest. In the eighteenth century the Ministry tried giving educational talks, but people were still getting hurt. That was when they decided to restrict the spread of the tree and supervise harvesting. Occasionally one of the keepers takes it upon themselves to study alichocia, but safely, of course, without sacrificing anybody.’ Neville drew breath. Harry had listened closely throughout the lecture, nodding occasionally to encourage his friend to go on. ‘What they want in this particular order is the stamens of the alichocia flower. Unlike the other parts, as I said, they’re hardly ever requested. Apart from the new moon there are no special requirements for picking them. We worked with alichocia leaves at Hogwarts, actually. Remember? When we made Laughing Potion.’</p>
+<p>‘Oh yes, rings a bell,’ Harry mumbled without much conviction. Neither Potions nor Herbology had been a particular favourite of his at school. ‘There were other ingredients on the order besides alichocia.’</p>
+<p>‘Yes. If you put together all five orders that mention alichocia stamens, you’ve also got extract of fright from wailwort, moly stems and soporific beans. Those aren’t as interesting as alichocia. Just rare plants protected under the Golden Book. Apart from the alichocia, which we’re still waiting to harvest, and the wailwort, which we’ve frightened already but the extract’s still condensing, everything’s gone out to the shops that ordered it.’</p>
+<p>‘When will the extract be ready?’</p>
+<p>‘Tonight, I should think. Tomorrow at the latest.’</p>
+<p>‘Remember which shop ordered it?’</p>
+<p>‘Yes, Moribund’s in Knockturn Alley.’</p>
+<p>‘Thanks, Neville! Let me know when that wailwort of yours is ready, will you? And the alichocia.’</p>
+<p>‘Of course, Harry!’ Neville was delighted to be of service in an Auror investigation.</p>
+<p>* * *</p>
+<p>When Harry, Hermione and Draco met at eleven at the Auror Office, Harry gave them an account of his conversation with Neville.</p>
+<p>‘So we’ve got a fortnight before this alichocia flowers. I spoke to the proprietor, Mr Moribund. He’s arranged for the customer to collect the order on Thursday morning. I suggest we wait for him there and have a word. Draco, you’re coming with me.’</p>
+<p>Draco nodded.</p>
+<p>Harry tapped his pencil thoughtfully on the desk. Then he looked at Malfoy, who’d tipped his chair back and was gazing intently at the ceiling. His long legs, crossed at the ankles, reached almost halfway across the room. Harry’s eyes moved to Hermione. She sat on the little sofa with one leg tucked under her. With her left hand she was slowly, pensively winding a curl round one finger. With her right she was sorting the parchments in her lap.</p>
+<p>‘Malfoy, there’s a copy of the original recipe among the parchments you gave me yesterday. How faithful a copy is it?’</p>
+<p>‘An exact copy. I made it for myself so I could take the notes to the Academy.’</p>
+<p>‘I mean, did you copy it out word for word? You didn’t shorten anything or put it in your own words?’</p>
+<p>‘Not that I remember. It ought to be exact. Why?’</p>
+<p>‘There are terms in there like “dissolution of the spirit” and “vessels of the outflow of life”. I’ve seen something like that before. I was up half the night going through my notes and I found something. When I was gathering material for my Master’s thesis, “Forgotten Rituals and the Magical Principles Underlying Them”, I came across parchments that mentioned something very similar! Mind you, I haven’t found my copies of the actual documents yet. I need another look through my papers. I still haven’t unpacked all the boxes from the move. But if that term isn’t just my own loose interpretation, Malfoy, your substances might be part of a ritual.’</p>
+<p>Harry was so taken aback he stopped tapping his pencil on the desk.</p>
+<p>‘Hermione, and you sat on that while I went on about that stupid tree and the virgins? Well, now I’m almost convinced we’ve got a real case on our hands, Malfoy, instead of a figment of your imagination. Hermione, find those notes or the original sources. Malfoy, check your copies against the originals word for word.’</p>
+<p>‘All right, Harry,’ Hermione replied. ‘I don’t think there’s any point making the substances themselves. Your notes are quite exhaustive, Malfoy. I was pleasantly surprised.’ Hermione suddenly gave him a conspiratorial smile. ‘And I found your article, Dioscur Flamy!’</p>
+<p>Malfoy coloured slightly.</p>
+<p>‘You never did say why you needed to publish it in the first place. I mean, I gathered it wasn’t scientific curiosity that drove you.’</p>
+<p>‘Quite right. I was afraid it might be Dark magic and Mother and I would be in trouble again on Father’s account. I was very angry with him at the time.’</p>
+<p>‘Why didn’t you go to the Auror Office?’</p>
+<p>‘With what, Potter? A recipe for multicoloured jelly? I went over it all with my research supervisor, who incidentally heads up Potions for the Unspeakables. He couldn’t find anything dangerous in it. So I decided to try my own methods.’</p>
+<p>‘Did anybody respond to the article?’</p>
+<p>‘Yes, though hardly the people I expected. I thought one of the Death Eaters might come out of the woodwork, but nothing of the kind. The replies went to the editors. A couple of owls with congratulations and good wishes for my research. A couple of threats warning me not to meddle with the laws of the universe. That gave me a turn. I thought of Father’s cronies, but the editors explained they had a resident lunatic. They recognised his owl. He sends those messages to everybody they publish. One odd thing I do remember was a note that came straight to the Manor. The Journal swore blind they hadn’t given my identity away to a soul.’</p>
+<p>‘What did the note say?’</p>
+<p>‘Some nonsense. I was in the middle of exams and didn’t pay much attention. Thought it was the editors themselves having a laugh. Then I forgot all about it.’</p>
+<p>‘Draco, you need to have a serious talk with your father. Where he got those papers, what it’s all about and who else knew.’</p>
+<p>Draco shrugged his assent indifferently.</p>
+<p>‘I doubt we’ll get anything out of it. But I’ll speak to him.’</p>
+<p>‘The recipe was among Lucius’s papers and now somebody apparently wants to repeat the ritual at least seven years later. I think we ought to check whether anything similar’s happened before.’</p>
+<p>‘I checked for suspicious orders over the past five years. Nothing interesting.’</p>
+<p>‘Go back further,’ Harry told him. ‘By the way, Hermione, how are you fixed for time these days?’</p>
+<p>‘Well, I’ve still got three weeks of holidays along with the children, so I’ve got time.’</p>
+<p>This coming school year Hermione would be taking up the post of assistant to the Professor of Charms, a position still held by Professor Flitwick. She was also continuing to teach an elective of her own devising for the upper years, ‘An Introduction to Research in Magical Science’. The course had begun last year and gone down extremely well with the children. Headmistress McGonagall was even considering making it part of the core curriculum for the upper years, after considerable revision, of course. She’d also been kind enough to give Hermione an office so she could stay at school whenever she liked and work on her book in the library. And though Hermione rented a little flat in Hogsmeade, quite close to the school, having a corner of her own within the castle walls did wonders for her productivity.</p>
+<p>‘And how’s the book?’</p>
+<p>‘You might say I’m still working on it, indirectly.’ Hermione grinned.</p>
+<p>‘A book, Granger?’ Malfoy took an interest in the conversation.</p>
+<p>‘Yes, Malfoy. It’s when you put lots of bits of parchment with little letters on them together…’ Hermione began sweetly.</p>
+<p>‘Keep those jokes coming, Granger, and I’ll buy up the entire print run and burn nothing else in my fireplaces,’ Draco countered calmly.</p>
+<p>Hermione gasped in outrage.</p>
+<p>‘Somehow I feel years older in the company of you two,’ Harry grumbled wearily.</p>
+<p>‘At least I won’t have to buy a printing press to get my work published!’</p>
+<p>‘Which is why you’re still waiting for the Journal to print your article. Granger, do we have a problem?’</p>
+<p>‘No, Malfoy! Everything’s absolutely wonderful!’ She sprang up and began gathering her notes.</p>
+<p>‘Er… right. Draco, I’ll see you after lunch. Hermione, I’ll walk you out.’</p>
+<p>* * *</p>
+<p>As they approached the hall with the visitors’ fireplaces Harry caught Hermione by the elbow, stopping her and turning her to face him.</p>
+<p>‘Hermione, what’s got into you?’</p>
+<p>‘What’s got into you, more like?! How can you be so casual about it, as if he were… I don’t know! Dean or Seamus! Do you remember who he is? What he did!’</p>
+<p>Suddenly Hermione looked all at sixes and sevens. An angry glitter in her eyes, nostrils quivering, her whole body coiled like a spring.</p>
+<p>‘I remember perfectly well. But Hermione, what do you actually know about Draco?’</p>
+<p>‘Oh, I know enough! I know he took in that sense of superiority with his mother’s milk! And it’s based entirely on absurd racist beliefs!’</p>
+<p>‘Well, you’ve remarked on his brains yourself, the girls seem to like him and he’s got money. So the sense of superiority’s got some foundation.’ Harry tried to make a joke of it. ‘And the fact he’s working here in the Auror Office speaks volumes,’ he added seriously.</p>
+<p>‘And you think you know him so well? You’ve become friends in a week?!’</p>
+<p>‘First, we haven’t become friends. Second, it’s been longer than a week. He’s worked here a year. And for a year or two before that he was a trainee in Research while he was at the Auror Academy. Imagine what it must have been like for him there! Hermione, you’re the fairest person I know, but right now you’re letting your feelings cloud your judgement.’</p>
+<p>‘You’re the extraordinary one, Harry! You see good even where there isn’t a whiff of it!’</p>
+<p>‘All right. Hermione, this is my job. I’m supposed to help people. Protect them. If Malfoy’s a problem for you, you don’t have to do this.’</p>
+<p>‘Harry! That’s unfair!’</p>
+<p>‘Hermione, we need you. But we’ll manage without you.’</p>
+<p>Stunned, Hermione snapped her mouth shut and blinked at him.</p>
+<p>‘You’re firing me? Over Malfoy?’</p>
+<p>‘No. All I’m asking is that you act like a professional. And help us help other people.’</p>
+<p>Hermione felt a prick of conscience.</p>
+<p>‘All right, Harry. I’m sorry. That was childish of me. But I… I need to think. I don’t think this is going to be easy for me.’</p>
+<p>‘Of course. Come back when you’re ready. I know you can do it.’</p>
+<p>* * *</p>
+<p>Hermione stepped out of the fireplace in her little flat, took off her outdoor things mechanically and sank blankly into an armchair, still in a daze.</p>
+<p>Harry had told her off! Over Malfoy. She was horribly ashamed. Was she really as shallow as her best friend evidently thought her? But this was how she felt. Every word out of Malfoy’s mouth irritated her. His tone of voice. The times he was right. His stupid good looks that had all the girls in the Auror Office gazing after him as though they’d forgotten who he was. Let him be three times as handsome, how, how could that wipe out everything he’d done? Everything that whole family of his had done!</p>
+<p>Hermione genuinely couldn’t understand why Harry was taking his side. Now if Draco were crawling round the Auror Office in sackcloth, covered in sores, stretching out his hands and begging forgiveness… Hermione grimaced at the thought. Well, perhaps that was a bit much. Something of the sort might already have passed between them. Had Malfoy apologised, repented? Perhaps Harry didn’t even need that. He’d said he saw atonement in Malfoy’s actions. Suddenly Hermione smiled. She seemed to see Harry from the outside, ticking her off for picking on an old enemy, and she felt proud of her friend, proud that he was prepared to be hard on her in defence of what he believed. Harry had grown into a firm and fair… man. Well, perhaps not quite a man yet, but soon. She could easily see him as Head Auror, Minister, Chief Warlock. She smiled, relaxing noticeably. But if Harry was right, she was a dreadful person! And what was she to do? This was how she felt. Malfoy embodied all the pain and fear of her past. Hermione sighed. She could walk away. Harry would love her just the same. But he’d lose all respect for her as a professional. Perhaps she needed to take a step back somehow? She wasn’t Hermione Granger, Golden Girl. He wasn’t Draco Malfoy, former Death Eater. She was a professional with a Master’s in Charms and Spell Research and her help was needed on an investigation. He was some sort of specialist too. No fool, apparently. They weren’t people. They were specialists. Cold professionals.</p>
+<p>Some time after this little exercise in autosuggestion Hermione’s fireplace rustled and Malfoy’s head appeared in it, coughing.</p>
+<p>‘Granger, are you home? I’ve got news, and Potter went off to sort out some details with Mr Moribund when that Longbottom of yours sent an owl saying part of the order was ready. You’re coming with me.’</p>
+<p>Hermione jumped, then let her breath out slowly, gathering her thoughts and quelling the rising tide of irritation. She was a professional. Calm.</p>
+<p>‘Where?’</p>
+<p>‘I’ll come through.’</p>
+<p>Malfoy’s head vanished from the fireplace. Hermione cast a quick eye over the sitting room for any indiscreetly abandoned items of feminine apparel. She had no intention of handing Malfoy any extra ammunition. Though as a professional, Hermione reminded herself, she wouldn’t rise to the bait in any case.</p>
+<p>Green flames sprang up in the grate and out stepped Draco Malfoy. He looked ridiculous in this sitting room. Like a peacock in a henhouse, thought Hermione.</p>
+<p>‘Granger, are you all right? You look as if you’ve just had a bogey-flavoured bean.’</p>
+<p>‘How sensitive of you! What did you find out?’</p>
+<p>‘Potter suggested,’ Draco put particular emphasis on the last word, ‘that I go back more than five years in my search for purchases of the ingredients we’re interested in.’</p>
+<p>‘And you found something.’</p>
+<p>‘Yes. In 1968 an unregistered grove of alichocia trees was discovered in the garden of one Trent Houseline. There was some clever bit of spellwork on the trees that kept them out of sight.’</p>
+<p>‘How did they find them, then?’</p>
+<p>‘The charms fell away when Mr Houseline was found dead in his house. Natural causes, allegedly. Heart attack. He was pushing a hundred.’</p>
+<p>‘Right. And why do you think a case nearly forty years old is of interest to us now?’</p>
+<p>‘Ah. That’s precisely why we’re having this conversation here and not at the Auror Office.’</p>
+<p>‘I don’t follow.’</p>
+<p>‘I wanted a look at the case file so I put in a request to the archives. Turns out Mr Struggler checked it out the moment he was appointed Head Auror. Four years ago.’</p>
+<p>‘And he still hasn’t returned it?’</p>
+<p>‘Exactly. And something tells me he’s no intention of doing so.’</p>
+<p>‘Perhaps he forgot? Put it in another file? Have you asked him about it?’</p>
+<p>‘No. And I don’t intend to. What I do intend to do is pay a visit to the address where that grove stood. The Auror file’s gone but the plant lovers kept the address on record because they had to transplant the unfortunate trees to the Ministry greenhouses.’</p>
+<p>‘You want to go there? Who lives there now?’</p>
+<p>‘That’s what we’re going to find out. You’re coming with me.’</p>
+<p>‘Struggler said I don’t work in the field.’</p>
+<p>‘Well, Potter’s busy. And you’re a girl. Plenty of people would rather talk to a girl than a grim-faced Auror.’</p>
+<p>‘You’re the grim-faced Auror, are you?’</p>
+<p>‘Granger, am I to understand you’ve lost your nerve?’</p>
+<p>‘No. But I’m not keen on going behind the boss’s back on my second day at work!’</p>
+<p>‘As I recall, you lot were quite fond of breaking rules at school.’</p>
+<p>‘I’ve changed. I hope we’ve all changed. For the better.’</p>
+<p>‘So I’m wasting my time and you’re not coming?’</p>
+<p>Hermione sighed.</p>
+<p>‘I’m coming. I think Harry would feel better knowing I was keeping an eye on you, making sure you didn’t do anything stupid.’</p>
+<p>‘Oh! I didn’t realise there was a vacancy for a nanny to Draco Malfoy.’</p>
+<p>‘For a voice of reason. You get so carried away with your conspiracy theories you lose all objectivity. So I’ll try to take an impartial view of the situation as a whole.’</p>
+<p>‘Whatever you say, Granger. Put something comfortable on. You might have to do a bit of gardening.’</p>
+<p>‘What?!’</p>
+<p>‘See if there’s anything else on our list growing there. Now we know what to look for.’</p>
+<p>‘Why me?!’</p>
+<p>‘I know nothing about it. You’re the walking encyclopaedia round here.’</p>
+<p>‘Malfoy! You’re a Potions Master!’</p>
+<p>‘Well, you’re convinced I’ve always bought all my marks.’ Malfoy grinned happily. ‘Gardening’s not my line anyway!’</p>
+<p>‘You…!’ Hermione choked on her indignation, all her calming exercises forgotten in an instant.</p>
+<p>‘Fine, don’t change if you don’t want to,’ Malfoy said quickly, seized her hand and Apparated them both away.</p>
+<p>* * *</p>
+<p>It was a street of pretty little houses in different colours with tiny gardens on the outskirts of wizarding London.</p>
+<p>They found the right house straight away. It looked thoroughly lived in. Indulging Malfoy’s paranoia, they spoke to the neighbours before knocking on the door of the house itself.</p>
+<p>Of the three people they managed to speak to, only one very elderly witch remembered Trent Houseline, a very clever, very polite old gentleman. As a girl she’d run over to his house to borrow books and chat to ‘the boys’. Quite who ‘the boys’ were remained a mystery. At every question on the subject the elderly spinster merely giggled foolishly and blushed a positively girlish pink. Reflecting sadly that even in the magical world people were no strangers to senile dementia, Hermione changed the subject. The house was now occupied by Mr Houseline’s niece, Mrs Lorraine Wilkins. The ‘dear girl’ had inherited the house and garden. And Mr Houseline’s old house-elf into the bargain. The ‘dear girl’ was well past fifty, a widow, her son happily married and living in America. Somewhere in the catalogue of gardening spells the ‘dear girl’ used, interspersed with caustic observations on the ‘girl’s’ astonishing slowness in these matters, Draco cracked and began politely taking leave of the loquacious witch.</p>
+<p>The other two neighbours filled in the portrait of the ‘dear girl’. Lorraine Wilkins had been a Senior Healer at St Mungo’s for some twenty years. Mr Wilkins had died tragically in an accident on a business trip. A flood or a typhoon or something… During the last war the witch had been loyal to Dumbledore and the Order of the Phoenix. Neither neighbour knew anything about an enchanted garden. These days the ‘little garden was quite lovely’ and they’d all be delighted to get their hands on that extraordinary variety of sea-green hydrangea speckled with lime!</p>
+<p>A little later Draco and Hermione knocked at what had once been Mr Houseline’s door.</p>
+<p>‘Mrs Lorraine Wilkins? Good afternoon. I’m Mr Malfoy and this is Miss Granger.’</p>
+<p>And Mrs Wilkins learnt that these nice young people worked for the Ministry. Apparently the Ministry archives were being transferred to a new cataloguing system and a number of significant gaps had come to light in the records concerning the death of her dear Uncle Trent.</p>
+<p>‘Mrs Wilkins, our records state that Mr Trent died of “natural causes”.’</p>
+<p>‘Yes, yes, heart failure. He was still so young and full of life!’</p>
+<p>‘We have Mr Houseline’s age down as about a hundred,’ Hermione said uncertainly.</p>
+<p>‘Just what I’m saying. So young!’</p>
+<p>Hermione bit her tongue just in time. Even by the standards of wizarding Britain a hundred-year-old could hardly be called young. Perhaps not a decrepit old man as he might be in the Muggle world, but still. Dumbledore had been about a hundred and ten when they were at school and for all his power only a lunatic would have called him young. Hermione was beginning to regard Mrs Wilkins with mild apprehension.</p>
+<p>‘Ahem. Mrs Wilkins, could you tell us everything you remember about your uncle’s death?’</p>
+<p>‘Why, of course! Though I wasn’t here at the time. I was only a girl, still living with my parents. I came to Uncle Trent’s every summer. My parents thought he was a good influence on me.’ She laughed warmly, with a quiet touch of sadness. ‘And he was! So clever! He knew absolutely everything under the sun! And he loved children. He worked at the Ministry. They were devising some sort of tests or examinations there… and Uncle was always getting together focus groups of boys here. I think that’s what he called them. Every holiday, every school break, the place was full of children and teenagers staying over. Such fun!’</p>
+<p>‘Was it only boys who came here?’</p>
+<p>‘For the focus groups, yes. But there were plenty of girls too! All the neighbourhood children were always over here with us.’</p>
+<p>‘Hmm. Why weren’t there girls in the focus groups?’</p>
+<p>‘I couldn’t say for certain, Miss Granger, but I believe Uncle said a colleague of his worked with the girls.’</p>
+<p>‘When did your uncle die?’</p>
+<p>‘Middle of February, sixty-eight. Such a shock to everybody. Why, only a month before he’d spent the Christmas holidays with us and he’d been in splendid health! And then all those children and their parents at the funeral. Over a hundred people, I should think. Everybody loved him so!’ Mrs Wilkins sniffled.</p>
+<p>‘How did you come to inherit? Didn’t he have children of his own?’</p>
+<p>‘No, none… I believe there was some sad story of unrequited love in his youth. Uncle Trent remained a bachelor all his life. And all that love he had to spare he lavished on me and those boys.’</p>
+<p>‘Were there different boys in the focus groups each time? Or did any of them visit your uncle regularly?’</p>
+<p>‘Yes, there was a set of boys who came to Uncle’s every summer almost from their first year, just as I did. I’ve got some wizarding photographs from those days somewhere…’</p>
+<p>Mrs Wilkins rose hastily from her chair and was halfway out of the room when she caught herself.</p>
+<p>‘Oh, how rude of me! May I offer you some tea?’</p>
+<p>‘Yes, thank you, Mrs Wilkins.’</p>
+<p>Their hostess nodded and summoned a tiny old house-elf named Herberta, instructing her to serve the visitors tea.</p>
+<p>‘Mrs Wilkins, your elf looks a lady of considerable years. Might she have been in Mr Houseline’s service?’</p>
+<p>‘Oh, indeed she was! Why didn’t I think of that?’ The elderly lady threw up her hands.</p>
+<p>‘Would you be so very kind as to allow us to put a few questions to Herberta?’ Malfoy asked in honeyed tones.</p>
+<p>‘Of course! I’m so sorry I didn’t think of it myself. Herberta!’</p>
+<p>When the elf appeared with a tray laden with cups, teapots and all sorts of little dishes of biscuits, pink heart-shaped lumps of sugar and, for some reason, little balls of lemon, Mrs Wilkins asked her to answer all the nice young people’s questions. They were from the Ministry. Mrs Wilkins herself hurried off in search of the promised photographs.</p>
+<p>‘Herberta, tell us about your old master, Mr Trent.’</p>
+<p>‘Mr Trent was a good master. Herberta was proud to work for Master.’</p>
+<p>‘Did Mr Trent often have children to stay?’</p>
+<p>‘Oh yes, Master loved children! Sometimes counting young Mistress there was twenty of them! Herberta had to turn the chairs and armchairs into triple bunk beds every night!’</p>
+<p>‘That must have been fun. Herberta, did you do the garden too? Or were there other elves here?’</p>
+<p>‘No, sir. Only Herberta. Master Trent did the garden himself. Herberta wasn’t allowed to work there.’</p>
+<p>‘And who does the garden now?’</p>
+<p>‘Herberta, sir.’</p>
+<p>‘We hear you’ve grown a remarkable variety of hydrangea.’</p>
+<p>‘Yes, sir, thank you, sir. Herberta is proud of her work in Mistress Lorraine’s garden.’</p>
+<p>‘Has the garden changed much since Mr Houseline died?’</p>
+<p>‘Yes, sir. Herberta took out nearly everything except the ornamental plants and the flowers. Mistress Lorraine likes the smell of hydrangeas after rain.’</p>
+<p>‘Herberta, think back, please. Did Mr Houseline grow alichocia, wailwort, moly and soporific trees in his garden?’</p>
+<p>‘Yes, sir. Ministry people took the alichocias away. Herberta took out the moly and the soporific tree (we had one tree, sir). The wailwort still grows by the summerhouse. Mistress thinks it flowers so prettily at the full moon.’</p>
+<p>‘Herberta, where did Mr Houseline die?’</p>
+<p>‘Here, sir. In this house.’</p>
+<p>‘Were you here at the time?’</p>
+<p>‘No, sir. Master sent me to look after young Miss Lorraine when she turned ten. After that I only came here in summer and the school holidays when Master had lots of young guests.’</p>
+<p>‘Herberta, did Mr Houseline have any enemies?’</p>
+<p>‘No, sir! Everybody loved him, everybody! He was a very clever sir!’ the elf protested hotly.</p>
+<p>‘Thank you, Herberta. You may go.’</p>
+<p>The elf bowed and vanished with a soft pop.</p>
+<p>‘Well, what do you think, Malfoy?’</p>
+<p>‘I think, Granger, that can’t all be coincidence.’</p>
+<p>‘Perhaps that’s a typical selection of plants for these latitudes? I’ve never actually had a magical garden…’</p>
+<p>‘Couldn’t be more typical. Half in the Golden Book as endangered species, the other half hidden under a spell.’</p>
+<p>The rustle of Mrs Wilkins’s many skirts interrupted them.</p>
+<p>‘Oh, my dears! I found a few photographs. Here.’ She laid a little stack of prints on the table. ‘We took a group picture at the end of every summer. I’ve got sixty-five, sixty-six and sixty-eight here. That’s me.’ She poked a finger at a shy girl with a mass of freckles. ‘Aren’t I a darling?’ Mrs Wilkins winked conspiratorially at Hermione. ‘There’s Uncle.’ Her finger landed in the middle of the picture on a tall, broad-shouldered, heavyset man with grey hair, a three-piece suit of checked tweed and a luxuriant beard that for some reason was purple.</p>
+<p>‘Oh, of course! I’d quite forgotten!’ Mrs Wilkins threw up her hands. ‘David put a spell on his beard that year. It changed colour with the time of day. For a whole week we told the time by Uncle’s beard!’ Mrs Wilkins giggled like a little girl.</p>
+<p>‘Here’s David.’ She pointed to a slyly grinning lad of fourteen or so.</p>
+<p>‘And here he is the summer before, too. And here are Carl, Clint, Ulrich and Henry. They came a lot. Ah, those were the days… I never saw any of the boys after Uncle’s funeral. Clint and David wrote to me for a while. A couple of letters of sympathy from David. Clint kept writing for ages. Stopped when I married Thor, my late husband.’ Mrs Wilkins’s eyes went slightly out of focus as her mind travelled back into the past.</p>
+<p>Draco and Hermione exchanged stunned looks, their cooling tea forgotten. Smiling out at them from the old photograph was eighteen-year-old Clint Struggler.</p>
+<p>* * *</p>
+<p>‘Well, Granger, still think it’s all coincidence? Even I’m losing track of exactly what’s coincided with what!’</p>
+<p>They’d borrowed a photograph from Mrs Wilkins with all the boys in it together, promising to bring it back. Hermione gave the garden a quick inspection for anything nasty growing there or any Concealment Charms. As far as she could tell everything was quite innocent and exactly what it appeared to be. Hermione was a little surprised by the profusion of clay garden gnomes in every conceivable pose and costume (a Grim Reaper gnome, an astronomer gnome, a judge gnome, a Healer gnome, even a gnome in a little flamingo suit), but their hostess explained that it had been a hobby she shared with her husband. They’d brought back a gnome from every trip. Now her son sent them to her. This one, for instance (she indicated the flamingo gnome), was from America.</p>
+<p>Hermione said a warm goodbye to Mrs Wilkins and she and Malfoy left the property. From Mrs Wilkins’s charming cottage they Apparated to Hermione’s sitting room by unspoken agreement. Best to discuss the Head of the Auror Office somewhere outside the Auror Office.</p>
+<p>Five minutes later Hermione sank heavily onto her sofa and rubbed her temples. She looked at the clock on the wall. Was it too early for a little drink? For some reason she had a splitting pain at the back of her head.</p>
+<p>‘We ought to get Harry,’ Hermione said wearily.</p>
+<p>‘We ought to. Give me a minute to get my thoughts straight. What, Struggler murdered dear old Uncle Trent at eighteen and then worked his way up to Head Auror so he could bury the file thirty years later?’</p>
+<p>‘Hang on. The boy in the picture doesn’t look sinister.’</p>
+<p>‘Neither did Riddle.’</p>
+<p>‘Riddle looked very sinister indeed!’</p>
+<p>‘All right. Motive? The inheritance? Perhaps Struggler was in love with our Lorraine and wanted to help her out with a place to live? And where the hell do those blasted alichocias come in again?!’</p>
+<p>‘I think all those children genuinely loved Mr Houseline. Look at the picture. They’re having fun! Relaxed poses, open faces, real smiles. I almost envy them a little…’</p>
+<p>‘I don’t know, Granger…’ Draco pulled a face as he studied the photograph. ‘Hundred-year-old bachelor, always a crowd of boys round the place…’</p>
+<p>‘Ugh! Malfoy! Stop it!’</p>
+<p>‘Perhaps he made a pass at Struggler and Struggler killed him?’</p>
+<p>‘Oh Merlin, I hope not! What about the garden? The very same plants again!’</p>
+<p>‘Yes, that’s our best lead so far. Perhaps we could track down this David, Ulrich and what’s the third one called… They might know something.’</p>
+<p>‘Malfoy, this is paranoia! We’re trying to stop something sinister happening now! I find it hard to believe the Head Auror could turn out to be a villain.’</p>
+<p>‘Quite. Never happened before, yet here we are again!’</p>
+<p>‘Mmm. In any case Struggler’s a respected man with a spotless reputation! It’ll take rather more than a few summer holidays spent with a hundred-year-old wizard who, surprise surprise, died of old age.’</p>
+<p>‘And the missing file?’</p>
+<p>‘Perhaps Struggler knows something? Suspects there was more to that death than met the eye. That’s why he took your concerns and Harry’s so seriously about this recipe and the orders now. Perhaps Mr Houseline was murdered for his garden. When Struggler became an Auror he took the file out to look into it further and now he’s investigating it himself! Eh? Ha!’</p>
+<p>‘Actually, yes, that’s plausible…’ Malfoy looked thoughtful.</p>
+<p>‘There! Malfoy, that’s what I meant! You have to consider a whole range of possibilities. You can’t just pick one theory because for some reason you happen to like it best.’</p>
+<p>‘Why didn’t Struggler say anything to us? Oh, well. My head hurts. Granger, have you got anything to drink?’</p>
+<p>Hermione was at once astonished and delighted that she wasn’t the only one to have had that thought.</p>
+<p>‘Wine?’</p>
+<p>‘Please.’</p>
+<p>She got up from the sofa and went into the little kitchen opening off the sitting room. She took two thick crystal tumblers, an open bottle of Sauvignon Blanc and a carton of apple juice from the fridge and set everything on the coffee table. Into one glass she poured wine. In the other she topped the wine up with juice and a little water she conjured up. Then she pointed her wand at the glass and put some fizz into the mixture with a spell. She set the plain wine in front of Malfoy, kept the sparkling cocktail for herself and took a delighted sip.</p>
+<p>‘What?’ she asked, catching Malfoy’s astonished look. ‘Wine glasses break all the time! And this is the best, most expensive enchanted crystal I could find.’</p>
+<p>‘That’s not what I meant, Granger. Though that too. Why did you ruin the wine?’</p>
+<p>‘I didn’t ruin it. It’s my version of sangria.’ She giggled. ‘Anyway, my house, my rules. At the Manor you can serve me three drops of wine apiece in five different glasses.’</p>
+<p>‘The word “etiquette” means nothing to you, does it?’</p>
+<p>‘Yes, it does. Though there are certain niceties… the way food’s served, for instance, that I find excessive.’</p>
+<p>‘I bet you do! Do you Muggles even use table knives?’</p>
+<p>‘Well, your own grasp of etiquette’s a bit shaky when it comes to making conversation with a lady!’</p>
+<p>‘Pfft!’ Malfoy was about to mutter something about a shortage of ladies in the immediate vicinity but bit his tongue just in time.</p>
+<p>‘Right, what’s our next move? Did you check the original recipe?’</p>
+<p>‘Yes. It does say “vessels of the outflow of life” and “dissolution of the spirit”.’</p>
+<p>‘That reminded me of something… Malfoy?’</p>
+<p>‘Granger?’</p>
+<p>‘You do know how Voldemort came back to life?’</p>
+<p>‘You mean the Horcruxes? Yes, I know.’</p>
+<p>‘Excellent! I mean, otherwise I probably wouldn’t be allowed to discuss it with you. Well, it occurred to me that Horcruxes are “vessels” too, full of “dissolved spirit”. Could these be instructions for a ritual to make a Horcrux?’</p>
+<p>‘I doubt it. You have to make a Horcrux quickly and it took me days to prepare the substances. But if you’re right there’s a corpse waiting for us somewhere.’</p>
+<p>‘Merlin forbid!’ She quickly finished her ‘sangria’. ‘Tomorrow I’ll go to the Archives and find the original documents I made those notes from.’</p>
+<p>‘I’ll try to catch Potter and tell him what we found out. By the way, Granger, what ritual did the papers with the “vessels” describe?’</p>
+<p>‘Oh, of course! I found my notes. Hang on!’</p>
+<p>She jumped up from the sofa and went over to a big old ebony desk. Five cardboard boxes in different colours stood on and around it. Scrolls and parchments poked out of some. In others he could see coloured Muggle paper. Hermione rustled briskly through the parchments on the desk. Finally fishing a sheet out of the middle of the pile, she came back to the coffee table and sat down on the sofa.</p>
+<p>‘Here!’ She brandished the sheet proudly. ‘It’s all rather allegorical. And I can’t remember whether I copied it out or took notes in my own words. But! There’s a library and archive reference number here so I’ll find the original in no time.’</p>
+<p>Malfoy took the parchment from her and ran his eye over it.</p>
+<p>‘Right. “Compelled to drink”, “in patterns traced through space”, “the spirit rent asunder raised to grace”? Merlin, Granger, if that’s your idea of paraphrasing I’m impressed and terrified! It even rhymes.’</p>
+<p>‘Yes, it’s a little obscure and you’re probably right, it’s a word-for-word copy, but I still need to check. I’ll try to clear it up and find out how the records came to be in the Archives.’</p>
+<p>Draco set his empty glass on a little marble coaster on the table and got up from the sofa.</p>
+<p>‘That’s it then? See you tomorrow?’</p>
+<p>‘See you tomorrow.’</p>
+<p>Malfoy went over to the fireplace and took a handful of Floo powder from an exquisite little bronze bowl shaped like a twist of driftwood.</p>
+<p>‘Hey, Granger?’</p>
+<p>‘What?’</p>
+<p>‘Thanks for coming along today.’</p>
+<p>‘You’re welcome.’</p>
+<p>He stepped into the fireplace and bowed theatrically, chin to chest.</p>
+<p>‘Granger.’</p>
+<p>‘Malfoy.’</p>
+<p>Draco vanished in tongues of green flame.</p>
+<p>Hermione cleared the bottles and glasses off the table with her wand, smiling to herself about something.</p></div><h2 id="g3">Chapter 3</h2><div class="txt"><p>24.8.3 Wednesday</p>
+<p>They hadn’t fixed a time to meet yesterday, but Hermione knew the Ministry working day began at eight and made an effort to get there by then, remembering that Harry and Malfoy were off to the apothecary’s to lie in wait for the customer.</p>
+<p>Two days ago she’d spotted a nice little café near the main Ministry building, which housed Auror Headquarters on Level Two. Having bought three coffees to take away, Hermione helped herself to a mountain of little sachets of sugar, sweetener, cream, milk, lactose-free milk, maple syrup and the skrewt knew what else. To her shame she hadn’t the faintest idea how Harry took his coffee. Malfoy’s preferences were, of course, a matter of supreme indifference to her.</p>
+<p>She went off the whole coffee enterprise for good when, going through the spell detectors, she very nearly tipped the lot over the nice, smiling Ministry employee checking her pass.</p>
+<p>At the precise moment Hermione’s turn came, the Sneakoscope on the unfortunate young man’s desk sprang to life. A false alarm, as it turned out. A woman from the Department of Magical Agriculture was simply adjusting the sensitivity settings, but it gave the entire queue quite a fright.</p>
+<p>By some miracle Hermione spared the good-looking employee a scalding, but it did nothing to improve her mood. Quite the contrary. It put the finishing touch to it.</p>
+<p>Getting into the lift, taking great pains to shield the wretched cups from accidental collisions with her fellow passengers, Hermione prayed silently to Merlin and promised never to do anything stupid again. She’d got herself into this awkward situation by arriving at what, judging by her present feelings, was the wrong solution to a problem in interpersonal relations. Given Harry Potter (HP), superior officer, Draco Malfoy (DM), subordinate to HP, and Hermione Granger (HG), consultant. HP is a friend of HG, DM an enemy of HG. The relationship between HP and DM was something Hermione no longer understood since Harry had told her off for being unduly harsh and prejudiced against Malfoy. Day three on the job. HG wants coffee, having been up till dawn trying to make sense of her notes and find some mention of the ritual in the literature. Should HG bring HP coffee? Of course. He’s a friend of HG and it’s customary to share with friends and look after them. Thus if HG wants coffee she must offer HP coffee too. Is she then obliged to extend the same consideration to DM? She very much doesn’t want to, but to ignore DM would amount to open hostilities. Which HP would plainly take a dim view of, as he’d intimated in no uncertain terms yesterday. That consideration had in essence determined her decision and given rise to the words ‘Three grande Americanos to go, please.’</p>
+<p>And now what she held in her hands was no longer three cups of coffee but an entire political manifesto complete with a programme of social reform.</p>
+<p>* * *</p>
+<p>Despite all her adventures with the coffee Hermione was first to arrive at the Auror Office.</p>
+<p>They’d been allotted the west common room for the duration of the investigation. Just to be sure, Hermione looked in on Research, where Malfoy had his desk, and the office Harry shared with three other Aurors. No sign of her colleagues.</p>
+<p>The west meeting room was oval and decorated in cool colours. A large fireplace was closed to visitors, for the exclusive use of Auror Office staff. A round conference table stood in the middle. Along the walls were bookcases, a little sofa with a coffee table and three massive desks. Surprisingly, one desk held a thoroughly modern laptop, magically connected to the internet, with access to Muggle police and MI6 databases. By no means everyone in the department could operate the Muggle device, of course, and few had any desire to. Struggler, however, was a great believer in borrowing useful investigative techniques. He took a keen interest in Muggle technological advances and adored their detective stories and action films. Research, a department founded by Clint Struggler himself incidentally, was occasionally commissioned to create magical equivalents of various Muggle surveillance devices, alarms or weapons. Thus the Aurors’ arsenal had come to include eavesdropping glasses which, held against a wall, transcribed everything said on the other side onto parchment, mirror stones magically linked to mirrors through which one could survey the stones’ surroundings from a distance, and several items of clothing that let the wearer melt into a crowd unnoticed without resorting to potions or spells.</p>
+<p>Hermione had settled on the sofa and was looking through the case papers when Draco Malfoy came in shortly after eight. He carried a paper bag which he set on the table.</p>
+<p>‘Granger.’</p>
+<p>‘Malfoy.’</p>
+<p>Draco’s gaze came to rest on the two cups of coffee on the table, shifted to Hermione and took in the third cup in her hands. His right eyebrow slowly crept up, followed by one corner of his mouth. With this expression of ironic disbelief he stared at Hermione, who caught his eye and immediately went scarlet. That damned coffee was still tormenting her. She’d given no thought whatsoever to the moment of actually presenting Malfoy with his drink.</p>
+<p>While Hermione cast about for some neutral remark to ease the awkwardness, Draco went over to the table, emptied four sachets of sugar into one cup, stirred it with a muttered spell, picked it up and settled in the chair by the table opposite Hermione. He took a sip and gave a grunt of satisfaction.</p>
+<p>‘Thank you, Granger. I’ve got something for you too.’ He opened the paper bag, took out something small and, making sure Hermione was watching, tossed her the treat.</p>
+<p>Hermione caught the sweet and examined it. Recognising the Chocolate Frog Draco had promised her for working out his pen name, she opened the packet, took out the chocolate and began eating it, washing it down with coffee.</p>
+<p>Draco watched her for a while, grinning.</p>
+<p>‘Next time, Granger, I’ll try to lose something a little more nourishing to you.’</p>
+<p>Hermione choked, realising she must have fallen on the sweet with a little too much enthusiasm. While she was coughing Harry came in. His first glance at his colleagues was anxious, evidently suspecting another row, but Hermione, coughing and wiping away tears, waved a hand to say everything was fine.</p>
+<p>‘Do you need a hand, Hermione?’ her friend asked with concern.</p>
+<p>‘I’m fine,’ Hermione managed, struggling to get her breathing back under control. ‘Just went down the wrong way.’</p>
+<p>‘Thanks for the coffee!’ her friend said delightedly, heading for the table to collect his drink. He rummaged with interest through the assorted extras, picked a couple and tipped them into his cup. Hermione was glad she hadn’t lugged the whole selection in for nothing.</p>
+<p>‘Malfoy, you and I are due in Knockturn Alley at nine. I’ll be playing Mr Moribund’s assistant.’ Harry waved at a heap of rags on a desk by the wall. ‘You’ll wait in the alley under a Disillusionment Charm.’</p>
+<p>‘Why all the secrecy?’ Hermione asked, frowning.</p>
+<p>‘Knockturn Alley isn’t the friendliest place and Aurors aren’t popular there. No telling how long we’ll have to wait and I promised the proprietor I wouldn’t scare off all his customers.’</p>
+<p>* * *</p>
+<p>When Harry and Malfoy left for the apothecary’s, Hermione went down to the Archives on the bottom level of the Ministry. In her notes she’d found a list of the accession numbers of the documents she’d studied for her thesis. Now she had to find the original account of the ritual and discover how and when those papers came to be in the Archives.</p>
+<p>But when she came to look for the documents in the relevant section they weren’t there. After checking and rechecking her notes against the archive records, Hermione approached the young woman on duty with a nasty feeling in the pit of her stomach. The archivist confirmed that the papers bearing those accession numbers should be in the Archives. Hermione asked for the date and source of their acquisition and a list of visitors who’d consulted them. The girl promised to look up the provenance of the material, but unless visitors submitted a specific search request there was no way of knowing which sections they’d looked at. Hermione asked whether it was possible to take things out of the Archives. For an ordinary visitor, it turned out, it was impossible. All papers were protected by charms which could only be lifted on receipt of an official request. The archivist called a wizard from Security. Hermione explained that she was advising the Auror Office on an investigation and when she’d come looking for certain documents they were missing. She now had some concerns about what might have become of them. The wizard and two assistants went to the section in question to look through the papers again. One assistant tried a clever combination of Search and Summoning Charms to establish whether the records had simply been misfiled. When the search turned up nothing the archive staff grew visibly alarmed. One went off to check the requisitions and the register of outgoing documents. The wizard in charge activated the protective charms on the Archives and began looking for traces of unauthorised spells.</p>
+<p>After five minutes or so of concentrated wandwork his face registered first bewilderment, then anger.</p>
+<p>‘The documents have been destroyed!’ he said through his teeth.</p>
+<p>‘But how?!’ his assistant cried.</p>
+<p>‘I don’t know yet,’ the wizard spat. ‘Somebody tampered with the protective field several weeks ago. Very clever piece of work.’ He narrowed his eyes. ‘We didn’t notice a thing.’</p>
+<p>The young archivist brought Hermione an extract showing the date and source of the acquisition. The papers had been seized in 1999 from the estate of Corban Yaxley, a Death Eater killed in the final battle, and deposited in the Archives. Yaxley had held high office at the Ministry and occupied a prominent position in the Death Eater hierarchy. All his papers had therefore been removed from the family seat, examined thoroughly and placed in the Ministry Archives for safekeeping. Hermione asked if they kept a record of visitors and requested that the list for the past few months be forwarded to the Auror Office.</p>
+<p>When a distressed Hermione got back upstairs Harry and Malfoy were still out. Feeling she must do something but at a loss what to do, Hermione knocked on Struggler’s door. Luckily he was in. Struggler’s face darkened as he listened. He rummaged through the files on his desk and handed Hermione a parchment. A report, three weeks old, of a call to the Yaxley family home, now occupied by his great-nephew’s family. They’d gone away to take the waters and returned from their holiday to find signs of a break-in. The family reported nothing missing or damaged. The Aurors inspected the estate, spoke to the neighbours and concluded it was a case of petty mischief. Hermione and Struggler exchanged glances. Neither of them thought it looked much like petty mischief now.</p>
+<p>* * *</p>
+<p>Meanwhile Harry and Draco had arrived at Moribund’s Apothecary by nine. Gabriel Moribund opened his shop at ten and expected his customer around eleven.</p>
+<p>As planned, Draco waited outside under a Disillusionment Charm, taking care not to give himself away, while Harry played the apothecary’s apprentice in regulation robes and an enormous turban.</p>
+<p>The proprietor had no idea what the customer looked like. All their dealings so far had been by public owl, available for hire to anyone who walked into a post office. Standard practice for the shady dealings of Knockturn Alley. So long as there was a pouch of Sickles and Galleons tied to the owl’s leg the local merchants asked no awkward questions. What struck Draco as odd was the shopkeeper’s willingness to help the Auror Office. He couldn’t decide whether to put it down to his own reputation as a former Death Eater, the reputation of the Boy Who Now Had Everybody Grovelling at His Feet, or a desire to curry favour with the Aurors in the hope of some future consideration.</p>
+<p>It was getting on for one and Draco was growing increasingly cross with Potter, who didn’t have to pretend to be a wall. Every so often Harry came out for a breath of air and cast a sympathetic eye over the neighbouring alleyways. When nobody was about Draco kicked little stones with the toe of his shoe, trying to hit Potter.</p>
+<p>Suddenly an elderly witch caught Malfoy’s eye. Something about her gait as she came down the alley was quite at odds with that stooped little figure. Malfoy immediately suspected the ‘old lady’ was somebody else on Polyjuice Potion. His instincts didn’t fail him. The old lady darted nimbly through the door of the very shop he was watching. Malfoy flexed his muscles to get the blood moving and work some feeling back into his thoroughly numb limbs. Adjusting his grip on his wand, he edged as close to the door as possible and listened, every sense alert. His job was to prevent the customer making a sudden getaway. An Anti-Apparition Shield covered the shop. If things went wrong for Potter, Draco was to detain the sprightly alichocia enthusiast. After several minutes of tense waiting the stained-glass windows of the shop suddenly blazed red with the reflected flashes of several spells. Swearing under his breath, Draco yanked the door open and ran inside. Some exotic bird in a cage by the door chose that moment to break into an elaborate trill announcing another customer. Draco sealed the front door with a spell and looked round. He saw legs sticking out from behind the counter. Rounding it, Draco swore again. There lay Mr Moribund and Potter. He checked their pulses and breathed a sigh of relief. Both alive. Some kind of Stunning Spell, apparently. He tried lifting the curse with Surgito and Finite Incantatem. Nothing. Draco frowned, trying to remember what else might work and which curses produced red flashes. Then a sound came from the back rooms and Draco rushed in, wand raised. Following a narrow, twisting corridor past a succession of little storerooms and utility cupboards, he burst into what appeared to be the proprietor’s office. The old lady was vanishing up the chimney in a flare of green fire. Swearing yet again, Draco kicked the wall in frustration. The pain cleared his head. With his wand he checked the destination of the last traveller through the fireplace. The address of the nearest owl post office. He abandoned any idea of pursuing the fugitive. He put a Floo call through to the Auror Office, gave the duty officer a brief account of the situation and told him to send someone to the post office to question witnesses and the duty Healers to the shop. He went back out front and made another attempt to rouse Potter by the more readily available means of slapping his cheeks and splashing water in his face. This proved equally fruitless. Soon voices came from the direction of the back rooms and two Healers and three Aurors hurried into the shop. The Healers immediately began examining Potter and Mr Moribund while the Aurors questioned Draco about what had happened. After a while moans and groans began to issue from the two prone figures. Another five minutes and Harry was sitting up with his back to the wall.</p>
+<p>‘What happened, Potter?’</p>
+<p>‘I’m not sure myself.’ Harry massaged his temples with his fingertips. ‘An elderly customer came in and asked Mr Moribund about an order she’d placed. I took a closer look and had a feeling this was somebody on Polyjuice posing as an old lady. So I asked her an innocent enough question. She looked at me and whipped her wand straight out. Then I must’ve blacked out. Quick off the mark, Granny.’ Potter grinned. ‘I think she simply recognised me and knew where I worked,’ Harry finished with a sigh.</p>
+<p>‘Why wasn’t the fireplace closed?’</p>
+<p>‘It was. I checked today.’</p>
+<p>‘Sounds to me as if your granny’s a dab hand at some rare and powerful spells,’ one of the Aurors put in.</p>
+<p>‘That Stunning Spell was most unusual,’ a Healer nodded in agreement.</p>
+<p>As Draco expected, nobody was caught at the post office. Worse, the supposed old lady’s escape had coincided with the lunch break and the place had been packed. In the general bustle the staff hadn’t noticed anyone out of the ordinary and the customers had quickly dispersed about their business.</p>
+<p>* * *</p>
+<p>Back at the Auror Office, having shared their discouraging news with Hermione, Harry and Draco learnt of the destruction of the papers in the Archives and the break-in at the Yaxley estate.</p>
+<p>‘If we could just get the sequence of events straight,’ Malfoy reasoned aloud while Hermione clucked over Harry, examining the bruise he’d sustained in his fall. ‘Somebody knows Yaxley has a description of a ritual. He breaks into the house, finds nothing, realises the papers have been seized and put in the Archives. So he visits the Archives, finds the ritual, presumably makes a copy and destroys the original. Then he starts preparations and orders the ingredients for the substances. When he recognises Potter as an Auror he attacks him and makes his escape. A powerful wizard, and cautious. Came to collect a perfectly ordinary order on Polyjuice.’</p>
+<p>‘And yet he gives himself away so stupidly with these orders,’ Hermione said doubtfully, joining in.</p>
+<p>‘He tried to hide them by spreading them over several shops. And if it hadn’t been for the peculiarities of alichocia and that Longbottom of yours, chances are nobody would’ve noticed a thing.’</p>
+<p>‘Lucius and Snape, now Yaxley. It all comes back to the Death Eaters,’ Harry said. ‘Malfoy, you need to talk to your father urgently.’</p>
+<p>‘Visiting day tomorrow,’ Draco reported smartly.</p>
+<p>‘While I was waiting for you I realised something else about this ritual,’ Hermione began in a small voice.</p>
+<p>‘What?’ Harry prompted.</p>
+<p>‘It’s all very allegorical and sort of poetically metaphorical. But I’m almost certain it’s a sacrifice. And at the end somebody has to die.’</p></div><h2 id="g4">Chapter 4</h2><div class="txt"><p>25.8.3 Thursday</p>
+<p>When Draco went to visit his father, Lucius began by pretending to have absolutely no idea what recipe he was talking about. At that Draco lost his temper and said some very nasty things about how Lucius had made life hell for him and Mother and how even now, with Lucius in prison and the Dark Lord dead, it was still up to him, Draco, to shovel their shit. Somebody was following that recipe, breaking into houses and attacking Aurors. Finally, thoroughly riled, Draco asked whether he should give this somebody Lucius’s regards when they broke into the Manor with him and Mother in it. At that Lucius gave in. After the Dark Lord’s return, he explained, the Death Eaters would occasionally receive visits from witches and wizards in varying degrees of lunacy. They came offering knowledge and magical artefacts. Sometimes it was the ravings of a fevered imagination, but not always. Once a woman, probably on Polyjuice, came to Lucius offering the secret of unprecedented power in exchange for the Dark Lord’s allegiance and assistance. The witch refused to speak plainly but gave Lucius part of a ritual as proof of her claims, saying she could show him the ritual itself later. What she’d given him was a set of recipes. He handed them to Snape to examine before taking the matter to the Dark Lord. The prospect of winning favour appealed to Lucius, but he had no wish to incur his Lord’s displeasure, so he’d hedged his bets. Then came the business at the Department of Mysteries and Lucius had troubles of his own. He was sent to Azkaban and lost the Dark Lord’s confidence. He learnt from Snape that by following the recipes he’d succeeded in making certain substances. Snape called them ingenious traps attuned to the subtlest shades of the soul. Lucius didn’t pursue the matter. He had quite enough on his plate with war looming. He did hear, though, that the witch had called on Yaxley too and apparently been granted an audience with the Dark Lord after all, from which she’d emerged alive and well. Rumour had it that the Dark Lord had commissioned some powerful wizard sympathetic to the Death Eaters to investigate the magic the witch was offering. For some reason after speaking to her he had no fear of the secret being stolen. Either his extraordinary self-confidence had reached its zenith at that point or he knew some missing piece of the puzzle without which the information was useless to the uninitiated. Shortly before the final battle Lucius had raised the subject with Snape, who told him Yaxley had shown him his notes and they differed from the ones Snape had seen at Lucius’s. He’d tried to fathom the purpose of the ritual then and said it was best to leave such things well alone.</p>
+<p>‘Who knew about the ritual?’ Draco asked.</p>
+<p>‘Plenty of people. Yaxley made no secret of it.’</p>
+<p>‘Apart from Snape, who knew the woman had been to see you too?’</p>
+<p>‘I didn’t broadcast the fact, but I never swore Severus to secrecy.’</p>
+<p>‘Who do you think she was?’</p>
+<p>‘No idea. I attached little importance to it at the time and didn’t take her seriously.’</p>
+<p>‘How would you have got in touch with her if you’d decided to take her to the Dark Lord?’</p>
+<p>‘She kept in touch with me. Once I went to prison and my standing among the Death Eaters suffered, she stopped trying. As we now know, she went to Yaxley.’</p>
+<p>‘Why are you sure it was a woman if she was on Polyjuice?’</p>
+<p>‘Oh, my son, there’s no mistaking a real woman. I fancy I’d recognise her even if I met her in her true guise.’</p>
+<p>‘Do you think she’s young?’</p>
+<p>‘Hardly. About the same age as your mother and me, I’d say.’</p>
+<p>‘Who’s powerful enough to attempt the ritual now? He got past the wards on the Archives, broke into the Floo Network and hit an apothecary and an Auror with something bloody powerful.’</p>
+<p>‘My son, many ancient pure-blood families sided with the Death Eaters. Many supported us in secret. And old families have their share of secrets and powerful mysteries.’</p>
+<p>‘Nicely vague,’ Draco said angrily.</p>
+<p>‘Yes, my son. It is.’</p>
+<p>Draco rose to leave the visiting room.</p>
+<p>Lucius caught him by the hand and looked him in the eye.</p>
+<p>‘Draco, keep Narcissa safe.’</p>
+<p>Draco searched his father’s face for several seconds, then nodded and left the room.</p>
+<p>* * *</p>
+<p>Draco reached the Auror Office about eleven. Harry and Hermione immediately turned questioning eyes on him.</p>
+<p>He recounted his conversation with his father.</p>
+<p>‘Interesting,’ Hermione mused. ‘If Snape thought Lucius’s notes differed from Yaxley’s, our…’ She faltered. ‘What are we calling him?’</p>
+<p>‘The alichocia enthusiast,’ Malfoy muttered.</p>
+<p>‘Mr X!’ Harry suggested.</p>
+<p>‘Mr X it is. Well,’ Hermione resumed her train of thought, ‘if he needs those papers, Malfoy, he might come to the Manor!’</p>
+<p>Silence fell. After a few seconds Hermione went on.</p>
+<p>‘Mr X might be the man Voldemort asked to look into the ritual. He might know the woman came to Lucius. He might be picking up bits of gossip now. And finally he might have seen your article in the Journal.’</p>
+<p>‘The Manor’s well protected. Mr X has started preparing for the ritual without Lucius’s papers.’</p>
+<p>‘Perhaps he’s overconfident. Or expects to get hold of the recipe shortly. Perhaps he’s looking for that woman.’</p>
+<p>‘Simply running through every possibility isn’t terribly productive, Granger,’ Malfoy said snidely.</p>
+<p>‘It does give you a fresh angle, though,’ she retorted.</p>
+<p>‘I’ve got an idea,’ Harry broke in. He’d been following their bickering with interest. ‘We could try to draw Mr X out.’</p>
+<p>Having secured his colleagues’ attention, Harry continued in a solemn hush.</p>
+<p>‘As it turned out, we weren’t ready for that ambush at the apothecary’s.’ He sighed. ‘We could try drawing him onto our own ground. Malfoy, you need to throw a party at the Manor.’ He looked triumphantly at Draco.</p>
+<p>A glimmer of understanding came into Draco’s eyes.</p>
+<p>‘The new school year’s about to start. When Father was on the Hogwarts Board of Governors Mother used to give a charity reception at the end of August.’</p>
+<p>‘A lovely tradition,’ Harry took him up.</p>
+<p>‘Please remember Mr X attacked Harry! He’s dangerous. Malfoy, leave Narcissa out of it.’</p>
+<p>‘Mother hasn’t stayed with her friends in France for ages. Autumn there is magnificent. As head of the family I’m perfectly entitled to host the reception myself. I’ll give an interview to the press and send an invitation to anybody who expresses an interest.’</p></div><h2 id="g5">Chapter 5</h2><div class="txt"><p>Draco failed to pack Narcissa off to France. She embraced the idea of a reception with enthusiasm and flatly refused to miss it. Draco’s tentative efforts to explain that it might be dangerous met with the fierce retort that since she’d let Lucius drag them into this nightmare in the first place it was her clear duty to help sort out the consequences. After an hour or so of argument Draco gave in, reasoning that under her own roof with him and a dozen Aurors to protect her nothing bad could happen to his mother. He wouldn’t let it. So Narcissa threw herself into preparations, pausing now and then to scold her son for giving her so little time. Grateful for her help, Draco bore her grumbling meekly and ran the errands she so generously allotted him. At first Narcissa had ventured to ask her son a trifling favour. To her surprise she discovered a dutiful, courteous young man. Soon she’d shed all her scruples and piled a mountain of duties on Draco, secretly watching how he coped, filled with genuine pride in her son. She never tired of thanking Merlin that for all the things that had happened to him in childhood her son appeared to have escaped bitterness. He could have spent his life cursing his circumstances and everyone around him. Instead he’d grown strong, learnt the right lessons and worked out what really mattered.</p>
+<p>To get word of the reception out, Narcissa gave the Prophet an interview explaining that charity was her true calling. After years of wandering in darkness she’d finally found her way into the light and yearned to devote herself to the public good. The article appeared on Friday. The reception was set for the last day of August, the following Wednesday.</p>
+<p>The Headmistress of Hogwarts approved of the idea. Hermione spared her the finer details. The Board of Governors also agreed to attend in full. Only a few people expressed surprise at the short notice.</p>
+<p>Draco and Narcissa received several owls from interested parties and promptly sent out invitations. Draco kept a list of the names and made enquiries about them in the intervals between errands for his mother.</p>
+<p>* * *</p>
+<p>On Sunday morning Draco was out for his customary run in the grounds of the Manor when a house-elf materialised in his path.</p>
+<p>‘Sir, young Master, Mistress is looking for you, sir!’</p>
+<p>When Draco ran breathless into the little beige sitting room with the picture window overlooking the garden where his mother usually breakfasted, she silently handed him the Sunday Prophet.</p>
+<p>Slightly calmer once he’d established that Narcissa herself was all right, an intrigued Draco took the paper and skimmed the article. A fascinating tale filled an entire double-page spread, purportedly told by the runaway illegitimate offspring of a Malfoy house-elf. According to this source, when Lucius enjoyed the confidence of the Dark Lord he’d been sent on his orders on an expedition to North America to a lost city of the Maya. From it he’d stolen ancient magical artefacts of unprecedented power. At least one of these Lucius had withheld from Voldemort and kept for himself. It could turn common stones into precious ones, diamonds, emeralds, rubies and sapphires. This artefact was the true source of the Malfoy fortune and the very reason Lucius had fallen out of favour with Voldemort. And at this moment it lay concealed from the family in a secret hiding place behind the library fireplace.</p>
+<p>Finishing the article, Draco gave his mother a puzzled look. She shook her head. Draco grinned.</p>
+<p>‘Well, now we know Mr X has taken the bait.’</p>
+<p>All day owls inundated them with urgent requests for invitations on one pretext or another. Draco’s list grew considerably.</p>
+<p>He contacted Harry and Hermione by Floo. Just to be on the safe side they asked whether the story was true. Hermione said there was an enormous boulder lying about in the Hogwarts courtyard that would harmonise far better with its surroundings if it were emerald green. After a half-hearted retort Draco told them he’d written a furious letter to the editor-in-chief of the Sunday Prophet demanding a retraction. The editor replied that he had no idea how it had happened, the duty editor had already been sacked and a retraction would appear in tomorrow’s Daily Prophet and next week’s Sunday edition.</p>
+<p>Harry decided they’d better speak to the unfortunate duty editor on Monday.</p>
+<p>* * *</p>
+<p>On Monday, however, another shock awaited Draco and Narcissa. The latest Witchopolitan carried a lengthy article about Narcissa’s secret goblin lover and Draco’s clandestine marriage to both Greengrass sisters. The pattern repeated itself. The Malfoys were buried in letters, the editor-in-chief swore by Merlin he’d known nothing about it.</p>
+<p>By the time it was over the guest list had grown from thirty to more than a hundred and fifty.</p>
+<p>After speaking to both duty editors Harry and Draco detected traces of the Imperius Curse in the poor men’s patterns of behaviour. They were admitted to St Mungo’s to have the implanted instructions removed and the Auror Office opened an investigation to establish who might have cursed them and when. Struggler’s face grew darker with every report from Potter. He even increased the number of Aurors assigned to the ambush at the Manor.</p></div><h2 id="g6">Chapter 6</h2><div class="txt"><p>29.8.3 Monday</p>
+<p>On Monday Hermione suddenly realised she’d completely forgotten about an outfit for the reception. She’d been so buried in her books and notes trying to unravel the mystery of the ritual that it had slipped her mind entirely. Even now it only came back to her by chance when she overheard a couple of girls gossiping about the party.</p>
+<p>Hermione was by no means immune to the pleasures of shopping. There was, however, a problem. She favoured casual clothes and knew very little about evening wear. Once she’d come to terms with the fact that she was a young woman now, past her teens and a magical researcher to boot, and ought to cut a slightly more distinguished figure, Hermione had traded her hoodies and sweatshirts for tailored jackets while remaining faithful to jeans. On festive and formal occasions you swapped the trainers for stilettos and the T-shirt for a dressy top and there you were! She was consequently the proud owner of a considerable collection of jackets, jeans and T-shirts. For official functions in the wizarding world Hermione had bought several beautiful, expensive sets of robes. But she knew none of that would do for a reception at Malfoy Manor. She needed a lovely dress.</p>
+<p>There was also the faintly troubling thought of Draco. Somewhere on the fringes of her consciousness an anxious little voice whispered that an appearance positively dowdy by local ‘high society’ standards might give him an opening for his barbed remarks and withering looks. The very idea that she might be giving a thought to his approval made Hermione angry, both with Malfoy and with herself for having such rubbish in her head. Yet feminine pride and vanity insisted that looking so magnificent he’d choke on his sneers need involve no sacrifice of principle whatsoever. She could look beautiful quite independently of any desire to please anyone or prove anything, simply because she was a self-sufficient and, importantly, intelligent young woman with assets of her own which she was entitled to show off occasionally. To everybody. And assorted Malfoys had absolutely nothing to do with it. Thus, having weighed the matter carefully from every angle, she decided to dazzle at the reception for her own sake and because she could.</p>
+<p>The only snag was that she had very little idea how to go about it. So she enlisted the help of Alicia Spinnet. She and Alicia had been in different years at the same school and become friends when they ended up in the same group at the Academy. Though Alicia had specialised in magical artefacts, she now worked as a picture editor at the publishing house behind the women’s fashion weekly Spell. Reviewing her circle of friends, Hermione had come to the sad conclusion that they moved on a different social plane from the people who frequented fashionable soirées and were therefore unlikely to possess the skills required to dazzle at a society reception. Ginny, for all her wild success with the opposite sex, preferred sportswear. And Luna, whom Hermione had grown close to in her final year when a number of students returned to Hogwarts after the war, had a decidedly eccentric dress sense. It suited her remarkably well, incidentally, but to look at home in those outfits you had to be Luna Lovegood.</p>
+<p>Alicia too favoured casual clothes for everyday wear, but with her connections to the fashion world (Spell was forever printing gossip and photographs from parties) she ought, Hermione reasoned, to know her way round a society function if only out of professional necessity.</p>
+<p>She’d picked the right girl. Alicia greeted the prospect of just such a shopping expedition with enthusiasm. For one thing they hadn’t seen each other in a thousand years and it was a perfect excuse to get together. For another the entire staff of Spell was in a frenzy preparing features on the reception. Literally everyone on the editorial team was digging up information about the guests and fishing for details of their clothes, jewellery and hairstyles to treat their readers to the juiciest titbits in the very next issue. Alicia was counting on Hermione to get her exclusive photographs and inside information. Hermione was a little surprised at her friend’s professional zeal but readily agreed to help any way she could.</p>
+<p>They arranged to meet at five at the Bloom-Bloom café, go through the Leaky Cauldron into Muggle London and stroll up to Oxford Street to browse the many little boutiques there. If they had no luck they could always try Regent Street and Piccadilly.</p>
+<p>* * *</p>
+<p>Hermione arrived a little early and ordered coffee and sandwiches while she waited. Five minutes late, Alicia flew into the café, spotted Hermione and tore across the room like a hurricane. On the way she pulled a stack of magazines from a stylish leather briefcase and, ceremoniously depositing this mountain of waste paper on the table, sat down opposite Hermione with a triumphant smile.</p>
+<p>‘I’ve thought of absolutely everything!’ Alicia blurted out in lieu of hello. ‘You’ll be irresistible! You’ll bewitch some aristocrat and then you can introduce me to his friends!’</p>
+<p>‘Er…’ Hermione was taken aback by the onslaught and her friend’s unexpected plans. ‘Are you quite all right? And what do you want with aristocratic friends?’</p>
+<p>‘I don’t know… Favourite topic at the office. Lately I keep thinking it must be some sort of collective unconscious. I’ve never been a frivolous little airhead and here I am taking more and more interest in the looks and financial standing of the people around me. And the girls at work don’t seem like empty-headed dolls any more. Just sweet, trusting dreamers who believe in miracles. You know what I mean. Not a magical miracle. A Miracle. The chance of a lifetime.’</p>
+<p>‘Well, perhaps you’re growing up? And this is a phase or something.’</p>
+<p>‘Feels more as if I’m going backwards.’ Spinnet grinned cheerfully. ‘And the scariest thing is the only thing that scares me is that it doesn’t scare me!’</p>
+<p>Alicia Spinnet was a tall brunette with pale, almost translucent grey-blue eyes. Lately she wore her hair in an asymmetrical bob that suited her extraordinarily well. Hermione studied her friend and noted that there was indeed a change about her. The care she’d taken over her accessories. The clothes were still very much Alicia’s usual style, but now they were cut from expensive fabrics in a subtle combination of colours and textures.</p>
+<p>‘You know, Liss, you have changed a little, but you don’t look as if you’re searching for yourself or having a crisis. You look like you always did, only better. More perfectly you, I suppose.’</p>
+<p>‘Oh, Hermy, thank you.’ Alicia pinked. ‘I’ve brought a few magazines devoted to the big receptions of the past few years. I’ve put little markers on the looks I think would suit you. The dress code for this one’s black tie. So we’ve got quite a range, everything from floor-length gowns to cocktail dresses. You still haven’t told me why you have to be there, by the way. I don’t remember this being your sort of thing.’</p>
+<p>‘You’re right. It’s work.’</p>
+<p>‘Work? Are you representing Hogwarts?’</p>
+<p>‘No, no, I’m consulting for the Auror Office now and Harry and I have to be at the reception with…’</p>
+<p>‘Oh! Dear Harry! How’s he doing? How’s Ginny? Oh, sorry, I interrupted.’</p>
+<p>‘That’s all right. They’re wonderful. Anyway, Harry, Malfoy and I are hoping to find something out at the reception…’</p>
+<p>‘Malfoy? Which Malfoy?’ Alicia interrupted.</p>
+<p>‘Draco. Draco Lucius Malfoy,’ Hermione said sourly. She didn’t like the gleam in her friend’s eyes one bit.</p>
+<p>‘Oh!’</p>
+<p>‘He works with Harry at the Auror Office,’ Hermione mumbled.</p>
+<p>‘That’s wonderful! He’s the most eligible bachelor in London! Well, one of them…’</p>
+<p>‘I could introduce you,’ Hermione muttered without enthusiasm, absorbed in the carvings on the tabletop.</p>
+<p>‘Is there something between you two?’ Alicia ventured.</p>
+<p>‘What! Are you mad?! Never!’ Hermione cried, springing out of her chair. ‘I’m just sick of everybody being obsessed with bloody Draco Malfoy! Even Harry! It’s like some parallel universe! Harry and Malfoy! If I’d told him at school he’d have had me locked up in St Mungo’s! And now he’s “looking at the bigger picture” and “giving people a chance”, if you please! Well, I can’t.’ Hermione sat down and went on in a small voice. ‘I look at him and I see my dead friends. And it’s as though everyone’s agreed… Even you! “He’s so handsome, and so rich and clever and blah blah blah!”’ Hermione mimicked with feeling. ‘Ugh, it makes me sick!’</p>
+<p>‘Oh, Hermy, do you hate him that much? How on earth do you work together?’</p>
+<p>‘It’s myself I hate when I suddenly forget what we all went through because of him and people like him and see an ordinary bloke. Sometimes even a charming one.’</p>
+<p>‘Oh dear, oh dear. You haven’t fallen for him, have you?..’</p>
+<p>‘Of course not!’</p>
+<p>‘Has he changed since school?’</p>
+<p>‘Yes. And that’s what throws me.’</p>
+<p>‘Perhaps he’s grown up? Rethought things and all that? He was only a child after all and it was how he was brought up.’</p>
+<p>‘I understand all that in my head! It doesn’t stop me getting this dull ache in my chest every time I look at him. And a little voice whispers, “It’s all his fault. Dumbledore died because of him.”’</p>
+<p>‘Dumbledore was under a fatal curse.’</p>
+<p>‘I know! I’m telling you about my feelings. That’s how I feel.’</p>
+<p>‘Oh, darling, I’m so sorry. Perhaps you should yell at him? Slap his face, put some sort of curse on him…’</p>
+<p>‘I lost my temper with him the other day and Harry suggested I give up working with the Auror Office if it was a problem for me,’ Hermione finished sadly.</p>
+<p>‘Well, judging by the fact you’re going to the party, it isn’t a problem,’ her friend tried to lighten the mood.</p>
+<p>‘Quite. Oh well, I’ll manage. Are you hungry or shall we hit the shops?’</p>
+<p>Alicia wasn’t hungry. They paid and left the café. Spinnet’s plan was to try a couple of boutiques in Diagon Alley first, then head into non-magical London.</p>
+<p>In the second boutique a pair of classic pearly stilettos caught Hermione’s eye. The little shoes shimmered from white to nude. Hermione ran through her wardrobe in her head, picturing the shoes with each outfit, and was delighted to realise they were versatile enough to go with any number of things. They wouldn’t sit uselessly gathering dust in the cupboard.</p>
+<p>Alicia surveyed Hermione’s legs in her chosen shoes with approval.</p>
+<p>‘You in those shoes are a work of art! We’re having them. Granted, buying a dress to match the shoes takes a rare breed of masochist, but I have faith in us. To the till!’</p>
+<p>At the till, while the salesgirl was wrapping the purchase, Alicia suddenly began talking loudly about how Hermione was going to dazzle in her beautiful gown at the Malfoy Manor reception and what magnificent photographs there’d be in Spell. Startled by this announcement, Hermione stared at her friend in bewilderment. Alicia gave her a sly wink, turned to the salesgirl and began telling her how very lucky the designer of Hermione’s dress was. What publicity, what an honour for his gown, to have Hermione Granger herself (you’ve heard of her? She helped Harry Potter defeat You-Know-Who!) dazzling high society in it at the reception. Alicia turned dreamy eyes to the ceiling. The salesgirl’s mouth fell open in astonishment. Would Hermione Granger be wearing these shoes to the reception? Alicia said she would, but the magazine rarely ran full-length wizarding photographs and the shoes were usually out of the picture. So sadly hardly anybody would see these wonderful shoes and there’d be no credit for the designer in the caption. Alicia sighed. Such a shame, especially as she worked at Spell herself and could have asked the photographer and the editor to include the information. Alicia fell silent and gave the salesgirl a meaningful look.</p>
+<p>Finally taking the hint, the salesgirl began coaxing Hermione to pose at the reception with her shoes on display and Alicia to mention the boutique in the caption, offering the girls a substantial discount.</p>
+<p>Ten minutes later a delighted Alicia and a bewildered Hermione, who’d paid a mere thirty per cent of the considerable asking price, emerged from the shop.</p>
+<p>‘Well?’ Alicia asked smugly, then added with a giggle, ‘Mind you, I’ve set you quite a challenge. Our photographer really does hardly ever take full-length shots. You’ll have to find some way of sticking your feet in the picture. Otherwise it’ll be a bit awkward with that nice girl,’ the little schemer finished with a broad grin.</p>
+<p>‘Are you serious? Do you do that often?’</p>
+<p>‘No, I don’t usually have a celebrity or a war heroine handy. Always wanted to try it though!’</p>
+<p>* * *</p>
+<p>They headed into London and after two hours of endless fittings in shop after shop finally found a dress they both liked. A sleeveless, floor-length gown of white silk. Simple in the extreme, it fitted beautifully over the bust, leaving slim shoulders and delicate shoulder blades bare. The skirt, slit high up the right leg and edged along the slit with sheer chiffon, flowed beautifully as she walked, revealing Hermione’s long, slender legs.</p>
+<p>‘What we need now is a couple of kilos of diamonds and sapphires,’ Alicia mused.</p>
+<p>Hermione was delighted with her purchases and grateful to her friend for the advice and the money she’d saved. They arranged for Alicia to help Hermione get ready for the reception and, declaring that henceforth Hermione was to address her exclusively as ‘dear Auntie Fairy Godmother’, Alicia Disapparated with a laugh once they were back in Diagon Alley.</p></div><h2 id="g7">Chapter 7</h2><div class="txt"><p>31.8.3 Wednesday</p>
+<p>On the day of the reception they all met at the Auror Office. Harry and a group of strapping lads were studying a plan of the estate. Hermione was up to her ears in paperwork as usual. On top of the investigation she was due to start teaching again shortly. McGonagall had landed her with a number of organisational tasks in the run-up to the students’ arrival and the welcoming feast. In an effort to get everything done, and done well at that, Hermione lugged a sheaf of parchments everywhere, using every spare second to make plans and improve on the plans she’d already made. Malfoy was tearing round town running errands for Narcissa and settling last-minute details with the contractors.</p>
+<p>Hermione was to go to the Manor ahead of the others with Malfoy to study the original recipe. Harry and the Aurors planned to follow once they’d changed into formal evening wear.</p>
+<p>‘Ladies first,’ Malfoy drawled gallantly, gesturing Hermione towards the fireplace.</p>
+<p>She snorted, tossed her head and stepped into the fireplace, turning a questioning look on Draco. He stepped in beside her with a grin.</p>
+<p>‘What’s the matter, Granger, does common courtesy leave you at a loss? I shudder to think what sort of company you keep.’</p>
+<p>‘It’s your behaviour that leaves me at a loss, Malfoy. I’m always waiting for you to do something nasty!’</p>
+<p>‘Try relaxing a little, Granger. No need to take such exception to perfectly harmless things.’</p>
+<p>‘How can I relax knowing you hate me? And for something I can’t do anything about.’</p>
+<p>‘I don’t hate you, Granger. And I don’t hate Muggle-borns, if that’s what you mean. The only thing that bothers me about being around you is remembering what a little shit I was and feeling ashamed of it.’</p>
+<p>‘At last we’re in complete agreement. You were a little shit!’</p>
+<p>‘I was. And you know, I’m actually grateful to you for disliking me quite so intensely.’ Draco sighed. Seeing the bewilderment on Hermione’s face, he went on. ‘All this tolerance and forgiveness from everyone round me takes the edge off what happened somehow. Off my guilt too. And looking back across the years, hearing all those excuses, he was a child, it was his upbringing, his family was in danger, I start making excuses for myself. And then I lose that clear sense of right and wrong. Everything becomes relative and the moral ground starts slipping away under my feet. But when I see how much it still hurts you, how you blame me for everything, I’m grateful to you. Wanting to be better than that stupidly cocky, vicious, frightened boy keeps me moving forward instead of going round and round in the same pathetic circle of self-justification. But I don’t want it eating you up inside. Or making trouble for you with Potter.’</p>
+<p>Hermione listened to Draco, mouth slightly open in astonishment, afraid even to blink for fear of breaking the spell. Now it was she who felt unbearably ashamed and sad, with a treacherous prickling in her eyes that threatened to spill over into tears at any moment. Suddenly Hermione found herself in somebody else’s life. She’s a good-looking, self-assured boy with a wonderful mother and father. He looks up to them, knows and accepts what he’s been taught from birth. And suddenly his whole world is shaken to the foundations. What he thought was strength turns out to be complicated and wrong. He sees his father go from a confident, commanding man to a frightened, hunted, pitiful creature. Sees the idol of his childhood and adolescence lose his grip on his own life. Sees the future of his entire family grow uncertain. He can’t do what they demand of him because he doesn’t want to do it. He realises he’s a pawn neither side will miss. And now instead of making plans for the future he’s afraid a look, a gesture, something he does or fails to do will bring harm to him or the people he loves. And there’s no way out of this nightmare in sight and he doesn’t even understand how he got into it because it wasn’t his choice.</p>
+<p>Hermione blinked away the unwelcome tears and looked at Draco with new eyes. Her heart ached with the force of her pity for him. She felt none for the boy who’d done and thought and said all those terrible things. He’d genuinely felt that way then. To him it had been right. It was the man standing beside her now she felt sorry for. He’d have to spend his whole life looking back like this. Feeling ashamed and forever having to outgrow his past. Proving something to himself and everyone else. Instead of being himself, finding his purpose and making the most of what he was, forever running from his past. The very fact he felt ashamed meant Draco Malfoy wasn’t an unprincipled bastard. He’d have to live with everything he’d once done and thought and said.</p>
+<p>Thank Merlin Malfoy wasn’t looking at her. He was scooping up Floo powder and calling out the address of the Manor.</p>
+<p>* * *</p>
+<p>As the green flames died down Hermione found herself looking into a spacious, pale hall decked out for the reception with fresh flowers in autumn colours, burgundy, orange, cream and purple. Tucked in everywhere were delightful little fluffy ears of grasses in fanciful shapes. Hermione was genuinely awed by the beauty and sheer scale of the decorations.</p>
+<p>Draco stepped out of the fireplace and offered her his hand, enjoying the effect the Manor was having. Without thinking Hermione took Draco’s hand and leaned on it as she stepped out of the grate. Only when she stood in the hall did she realise what she’d done. She glanced at Malfoy in confusion and hastily snatched her hand away.</p>
+<p>‘See, Granger? Nothing dreadful happened. World’s still here.’</p>
+<p>Embarrassed, Hermione hastened to change the subject.</p>
+<p>‘Where can I examine the original recipe?’</p>
+<p>‘In the library. I’ll show you.’ Malfoy turned and strode purposefully towards one of three archways.</p>
+<p>Hermione followed, looking about her in admiration as they went. She’d been here once before during the war, in extremely unpleasant circumstances. She had no desire to revisit the memory and with a grimace tried to concentrate on the present. The house was magnificent. Through the arch they entered a long gallery running the length of the façade. Enormous picture windows overlooked the immaculate grounds in front of the house. Hermione realised they were on the first floor. Wood in various shades predominated on the walls and ceilings, with any number of tiny carved details giving the rooms an air of intricacy and warmth. Some of the rooms and corridors Hermione glimpsed had walls hung in silk patterned with delicate flowers and scrollwork. From the gallery they came to a staircase and went up to the second floor. Back along another gallery in the opposite direction and Malfoy stopped before a pair of massive doors.</p>
+<p>‘Well, Granger, ready?’ He gave her a sly look.</p>
+<p>Hermione had had her fill of awkward situations for one day. She said nothing, merely giving a noncommittal nod.</p>
+<p>When Malfoy opened the door her breath caught. For the first time in her life Hermione truly understood the meaning of envy. This was the library of her dreams. A dome of stained glass crowned the centre of the vast, high-ceilinged room. A thick carpet in earthy greens covered the floor, patterned with an intricate design of leaves and fruit. Dark wooden bookcases lined all four walls, divided by extraordinary spiralling columns of wood. The shelves continued up to a second storey, a gallery running all the way round the library. The only breaks in the ranks of books were the doors to the outer gallery, the study and the lavatory, and an enormous fireplace. Mirrors adorned the upper part of the chimney breast. On either side of the fireplace at gallery level were niches holding two life-size wooden figures that seemed to grow out of the wall itself. Half the body of a winged man looking away from the second figure, half the body of a winged woman gazing in the opposite direction. A carved crown surmounted the fireplace, spanning the heads of both figures. The grate was wrought of little iron snakes, some of which struck Hermione as odd. There was a recurring motif of a cup with the heads of three small snakes poking out of it. A narrow spiral staircase by one wall led up to the library gallery. All round the room the ground-floor bookcases rose to form the balustrade above. Hermione wanted to run straight up and look down on the room from above.</p>
+<p>The furniture in the centre of the room fell into three groups. A massive dark wooden desk with a high-backed chair upholstered in leather. Three deep leather armchairs turned towards one another round a small oval table, a Tiffany floor lamp in a lattice pattern flecked with amber and a footstool for each chair. And a little leather sofa with a long table and chairs on the far side facing it. Dotted about were a freestanding globe bar, a large real globe, a library ladder and little tables bearing flowers and assorted curios.</p>
+<p>Entranced by the sight, Hermione walked along one wall reading the titles on the spines.</p>
+<p>‘You’re never setting foot in my little flat again, Malfoy,’ Hermione murmured, surveying the library.</p>
+<p>At the sound of laughter she turned to look at Draco. She thought it was the first time she’d heard him laugh. He had a lovely laugh, genuine and infectious.</p>
+<p>Malfoy went over to the desk.</p>
+<p>‘Here are the papers.’ He checked his watch. ‘Just over two hours till the reception. I’ll see if Mother’s got everything ready and meet the Aurors and Potter. If you need somewhere to get ready, the next door on the right off the gallery leads to a guest room you’re welcome to use.’</p>
+<p>‘Thanks, but there’s no need. My dress is at home. I think it’ll be easier to get ready there.’</p>
+<p>‘As you like. In that case I’ll open this fireplace to you.’</p>
+<p>Draco went to the fireplace, drew his wand and whispered a spell.</p>
+<p>‘Tinky!’ Draco called loudly. ‘Granger, this is Tinky,’ he introduced the little house-elf. ‘If Miss Granger needs anything you’re to help her, Tinky. Understand?’</p>
+<p>‘Yes, young Master,’ the elf squeaked, curtsying.</p>
+<p>Hermione winced. The virtual slavery in which wizards kept house-elves was abhorrent to her, but the issue was less straightforward than it seemed. Many elves needed service of this kind and genuinely suffered when they lost their masters. So Hermione had made it a rule to establish the facts before drawing conclusions. Tinky wore a neat little dress cut rather like a pillowcase. She didn’t look downtrodden, just a little shy.</p>
+<p>‘Pleased to meet you, Tinky! I’ll be sure to call you if I get into any difficulties,’ Hermione said kindly.</p>
+<p>Staggered to be addressed in such terms, Tinky stole a glance at her master. Malfoy grimaced and scratched his forehead.</p>
+<p>‘You can go, Tinky.’ When the elf had vanished with a pop he went on, ‘Granger, I beg you, do try not to free all our elves by accident before the reception. We’ll end up waiting on the guests ourselves.’</p>
+<p>‘I wasn’t going to do anything of the kind.’ Hermione frowned. ‘But I see no reason to be rude.’</p>
+<p>‘How sweet.’ Malfoy rolled his eyes and went about his business.</p>
+<p>* * *</p>
+<p>Hermione spent twenty minutes or so carefully examining the parchment bearing the recipe. Finding nothing new, she allowed herself a closer look round the library. Autumn sunlight streamed through the dome overhead, filtering through the stained glass and the coloured panes of the table and floor lamps to fall in bright patches on the floor, the furniture and the books. Looking closely you could see tiny motes of dust circling in the shafts of light, glinting gold.</p>
+<p>Hermione glanced round and, making sure she was still alone, slipped off her shoes and curled up in one of the armchairs, feet and all. She sat there for a few minutes stroking the arm of the chair with her fingertips, then sighed deeply, put her shoes back on and took the Floo to her unassuming little rented flat.</p>
+<p>* * *</p>
+<p>Draco found Narcissa in high spirits. Everything was going splendidly. The ‘boys’, as she called the Aurors, had arrived and been sent to the kitchen to study the plan of the estate over cocoa and sandwiches. Malfoy realised his colleagues wouldn’t let him forget this occasion for a long time to come and headed reluctantly for the kitchen. Before he left, Narcissa said she wanted a little rest and some time to make herself presentable.</p>
+<p>In the kitchen Draco found a dozen fit young men in dinner jackets and sober suits. Some were clearly ill at ease, tugging at their sleeves and forever smoothing their pomaded hair. Others were thoroughly enjoying themselves, tucking into sandwiches, chatting animatedly and looking round the kitchen and out at the garden through the windows. Potter in a dinner jacket was bent over the plan of the estate, muttering to himself and pencilling notes in a pad with one hand while the other held a half-eaten sandwich out of which a slice of tomato was making a determined bid for freedom.</p>
+<p>Draco greeted everyone he hadn’t seen that day at the Auror Office, accepted a couple of compliments along the lines of ‘Nice pad, mate!’ and made a few jokes at the expense of those particularly uncomfortable in evening dress before making his way over to Harry.</p>
+<p>‘Potter.’ Draco nodded. ‘At last you look human.’</p>
+<p>‘Quite! I’ve had to use a cleaning spell three times already. Things keep spilling or dropping on me. I’m beginning to think somebody’s cursed me. Never happens with ordinary clothes… Is Hermione here?’ Harry changed the subject.</p>
+<p>‘Yes, she was in the library, but she was going home to change.’</p>
+<p>‘Good. I’ve been over the plan again and walked round the house. Five doors out of the ballroom. The two leading to the garden galleries are sealed. The doors into the ladies’ and gentlemen’s drawing rooms needn’t concern us unduly as there’s no other way out of either. The east arch in the fireplace hall leading to the front gallery is closed too. That leaves us just the fireplace to watch as a possible escape route. Have you put Anti-Apparition Charms over the estate?’</p>
+<p>‘Yes. Potter, you’ve forgotten the service exits off the musicians’ galleries in the ballroom.’</p>
+<p>‘From what I could make out from the plan and looking round the ballroom, there’s no way for a guest to get up there.’</p>
+<p>‘True, but our mysterious thief could come in with the staff or the orchestra.’</p>
+<p>‘Yes, that’s why Totty’s on duty in the kitchen. As soon as the caterers arrive, and we’ve already vetted them, Anthony will check them off the list again and seal the kitchen fireplace. Same arrangement for the orchestra, with Little on duty there. Three at the library, two inside, one out. Cook’s bringing his fiancée, so the two of them can hang about the gallery by the library quite naturally, a couple of lovebirds looking for a little privacy. Two watching the fireplace and two at the west entrance to the gallery we’re leaving open as a trap. Three of the lads and us mingling with the guests in the ballroom. Struggler’s coming too, by the way, so we can count on him as well.’</p>
+<p>‘I do hope this all goes smoothly, Potter. No scandals.’</p>
+<p>‘So do I. Think of it as an ordinary security detail. Now come and show me the library.’</p>
+<p>Potter handed William Bishop the plan of the house and his notes on the observation posts, telling him to show the lads which areas they were responsible for.</p>
+<p>The plan was simple. Close off all but one route from the party into the rest of the house and keep an eye on every guest who took it. They hoped to catch their thief on the way to the library or, failing that, in the library itself.</p>
+<p>All Lucius Malfoy’s papers were enchanted so they couldn’t be carried intact beyond the confines of the library and his adjoining study. Draco decided to take out a little extra insurance against the unexpected and made a copy of the recipe with a few ingredients changed. He knew from his research at the Academy that with these variations the substance looked very much like the original. He told Potter as much on the way to the library.</p>
+<p>Finding Hermione gone when they reached the library, Draco sealed the fireplace and hid the original recipe. He put a couple of complex spells on it to thwart attempts to Summon it or trace its whereabouts. Then he got out the fake and left it on the desk in a carefully contrived impression of work in progress.</p>
+<p>* * *</p>
+<p>By the time the reception began Draco had changed into an exquisitely cut grey suit with a black silk shirt and matching tie. He joined Narcissa in the fireplace hall to greet the guests.</p>
+<p>‘Draco, that grey suits you beautifully! It makes your eyes shine.’ Narcissa smiled gently and Draco kissed his mother’s hand.</p>
+<p>She wore a flowing gold gown of intricate cut and jewels set with stones of amber yellow and deep claret. In that dress Narcissa was the very embodiment of Autumn. She’d grown noticeably softer since the war and her husband’s arrest. She’d always loved her son dearly. Now she was unstinting in showing it. She sought to be part of his life in every way she could, as if trying to atone for her husband’s mistakes and her own cowardice in following his mad ideas blindly.</p>
+<p>The first guests began to arrive, soft live music struck up and waiters glided through the room with trays of drinks and delicate little savouries.</p>
+<p>Struggler was among the first. He gave Draco a curt nod and gazed in admiration at Narcissa as she told him how ‘very fortunate Draco was to work under such a subtle, perceptive man, a man who’d risen above prejudice and given her boy a chance to show what he could do’. It seemed to Malfoy that in kissing his mother’s hand Clint Struggler let his lips linger considerably longer than necessary. Draco barely restrained himself from dragging his superior bodily away from Narcissa. Thank Merlin the man was already bowing himself off towards a group of Aurors on duty in the ballroom.</p>
+<p>Potter appeared with his girlfriend on his arm, Ginevra Molly Weasley. Narcissa greeted them both warmly. Malfoy gave Potter a slight nod and kissed Ginny’s hand.</p>
+<p>Draco concentrated on the guests outside their immediate circle of friends and colleagues. For some reason he was convinced the person they were looking for must be a man, and he scrutinised the faces of the arriving male guests for signs of agitation or nerves.</p>
+<p>Narcissa came quite alive at the arrival of her friend the singer Celestina Warbeck. A tall, dark-skinned woman in a jaunty, sparkling red dress trimmed with flowers and ornamental leaves in autumn colours. Celestina was going to sing tonight. The evening’s surprise.</p>
+<p>‘Oh, Drakie darling, what a handsome boy you’ve grown into!’ she trilled, planting a kiss on the nose of a stunned Malfoy and ruffling his hair. Before it came to pinching his cheeks Draco beat a hasty retreat, mumbling something polite and unintelligible and moving on to the latest arrivals to the accompaniment of conspiratorial laughter from his mother and her friend.</p>
+<p>Some of the lads from the Auror Office had brought girls to make their presence look more natural. At last Blaise Zabini stepped out of the fire, flashing a dazzling white smile.</p>
+<p>‘Nott, Parkinson and the Greengrasses will be along a bit later,’ Blaise announced by way of greeting. ‘Oh, what are Mr and Mrs Potter doing here?’</p>
+<p>‘Mother thought the reception would be an excellent opportunity to cultivate my colleagues and superiors,’ Draco said, barely stretching the truth.</p>
+<p>‘And we end up with a reunion of the class of ’98.’ Blaise gave a humourless little laugh. ‘Any more Gryffindors expected?’</p>
+<p>‘Granger’s coming with McGonagall.’</p>
+<p>‘Oh, Salazar preserve us. Can we at least hope to be spared the ginger halfwit?’</p>
+<p>‘I’m hoping so too.’ Draco grinned.</p>
+<p>‘By the way, Draco, how come nobody told me you’d taken up bigamy?’ his friend chuckled.</p>
+<p>‘Don’t start.’ Draco rolled his eyes.</p>
+<p>Zabini set off in search of the bar just as Granger and the Headmistress of Hogwarts stepped out of the fire. For a second Draco held his breath. He’d never thought of Hermione as a woman. At school his prejudices had got in the way and in the past few days since they’d renewed their acquaintance his thoughts must have been elsewhere for him to have missed so obvious a fact as that Hermione Granger was an extremely attractive young woman with a stunning figure.</p>
+<p>Blinking several times to dispel the vision, Draco kissed his guests’ hands in turn. Holding Hermione’s little hand in his he suddenly noticed how warm and soft and fragile it was. Swearing inwardly, Draco paid the Headmistress of Hogwarts a conventional compliment. He watched the women until their backs disappeared into the depths of the ballroom. Zabini came up, handed Draco a glass of amber liquid and whistled.</p>
+<p>‘Granger’s changed a bit!’ Blaise breathed dreamily. ‘Is she with Ginger these days?’</p>
+<p>‘As far as I know they’ve split up.’ Draco tried to remember whether anything in Hermione’s flat had suggested a man in her life.</p>
+<p>‘All the better for me!’ Blaise grinned.</p>
+<p>‘Pfft!’ Draco snorted. ‘She’s out of your league.’</p>
+<p>‘Want to bet?’ Zabini perked up still further.</p>
+<p>‘No, thank you very much. I’ve read several novels that started like that and they all ended badly.’</p>
+<p>‘Only if you or I decide to marry her, as the genre dictates, and I’ve no intention of marrying anyone!’ Blaise smirked.</p>
+<p>A noisy party consisting of Theodore Nott, Pansy Parkinson and the Greengrass sisters, Daphne and Astoria, broke up this conversation. They’d all been at school together and been through a great deal together during the war. Most of their families had ended up on the losing side and now their children had to fight hard to carve out a place for themselves in the world. But the friends understood one another and valued the friendship that let them hold their heads high as they proved to society how loyal and trustworthy they were. Laughing merrily, Daphne and Astoria made a great show of kissing Draco on both cheeks at once, posing for the press. Then the girls, perfectly in their element at society functions, trilled compliments at Narcissa and flitted off towards a group of young Aurors headed by Struggler. Inwardly amused, Malfoy spared a thought for his colleagues. The Auror Office was now guaranteed several broken hearts and some choice gossip.</p>
+<p>Once all the guests had arrived the formal part of the reception began. Narcissa extended a warm welcome and thanks to the company and announced an address by the Headmistress of Hogwarts, a musical surprise (at this several people glanced at Celestina), dancing and fireworks in honour of the new school year.</p>
+<p>Malfoy moved from group to group, casting questioning glances at the Aurors watching the entrances and exits. They shook their heads. All quiet.</p>
+<p>The trouble began after McGonagall’s speech. She wished everyone a happy start to the new school year and thanked the Board of Governors for increasing this year’s budget, allowing the school to offer a more challenging curriculum and bring some new faces onto the teaching staff. At this the Headmistress sought Granger out with her eyes and smiled warmly at her. Malfoy rolled his eyes. Swot! The Headmistress closed with a moving tribute to the precious, fragile, unrepeatable experience of childhood and the responsibility they bore as adults towards their common future, the rising generation. Trouble began as the applause for McGonagall died down and the music struck up for the dancing. As though by prior agreement a good half of the guests started trying by fair means or foul to take a stroll about the Manor or get into the library. Those wretched articles had evidently done their work and everyone was hungry for details. Draco suspected a great many people had come to the reception out of sheer curiosity to find out whether there was any truth in what they’d read. The guests came back to the ballroom readily enough once it was politely explained that the private rooms were closed to visitors and if they had pressing business they should request an audience with the family at a later date. But the orderly arrangement of Auror posts had fallen apart. Everyone was dashing to and fro, questioning errant guests about their interest in the library and immediately rushing off to catch the next curious soul. The information went to Patrick Macy who, scarlet with strain, could barely keep up with it all in his notebook. Struggler watched the whole shambles with his jaw set hard.</p>
+<p>Draco stood leaning against a column, clenching and unclenching his fists in frustration, trying to calm down. When the musicians struck up a waltz and announced ladies’ choice, Hermione unexpectedly asked him to dance. Out of the corner of his eye Malfoy caught the furious looks the unmarried ladies shot her and several sharp glances from men directed at him. He smiled and led Hermione to the middle of the floor.</p>
+<p>‘Malfoy, what’s going on?’ she hissed the moment they whirled into the dance.</p>
+<p>‘What’s going on is that our opponent’s clever and, to my mind, has quite a sense of humour.’</p>
+<p>‘How can you be so calm about it? Malfoy, he’ll steal the formula or copy it!’</p>
+<p>‘Potter and I switched the papers. What worries me is losing our thief in the flood of sightseers.’</p>
+<p>‘You admire him, don’t you?’</p>
+<p>‘Admit it, Granger. Those articles were an original move. And funny.’</p>
+<p>‘Pfft!’ she snorted. ‘So he knew the reception was a trap?’</p>
+<p>‘Unlikely, unless he works in the Auror Office. The reception might simply be a convenient opportunity to look for the papers.’</p>
+<p>‘Shame it didn’t work,’ Hermione sighed. ‘Malfoy, you’re an awfully good dancer, as it turns out,’ she said unexpectedly.</p>
+<p>‘You wound me, Granger.’ Draco chuckled. ‘While other children played toy Quidditch I was made to waltz. And since we’re taking a moment to exchange compliments, Granger, you look beautiful tonight.’</p>
+<p>‘Oh.’ Hermione flushed a little. ‘Thank you, Malfoy,’ she replied automatically.</p>
+<p>‘Granger, I mean it. This isn’t protocol. If it weren’t for our rather complicated history you’d have to put up with me paying very persistent court to you from now on.’</p>
+<p>‘Lucky me,’ Hermione muttered nervously.</p>
+<p>Just then Zabini approached and with a bow asked Hermione for the next dance. Malfoy looked round and saw Struggler beckoning him over, a dishevelled Potter at his side.</p>
+<p>‘What in Merlin’s name have you done here?’ the boss spat venomously. ‘Potter, I put you in charge of planning this operation. I pulled half my staff off regular duty. And what do I see? My agents running round like goggle-eyed first-years at Hogwarts, terrifying the guests!’</p>
+<p>‘Yes, sir. Things have got slightly out of hand.’</p>
+<p>‘Slightly, Potter?!’</p>
+<p>‘With all due respect, sir, we all underestimated the likely repercussions of Sunday’s press coverage,’ Draco put in.</p>
+<p>‘You’d do better to keep your mouth shut, Malfoy. I’ve got some serious questions for you as it is!’ Struggler thundered.</p>
+<p>‘What do you mean by that, sir?’ Draco bristled. He decidedly disliked the tone the boss had seen fit to take with him.</p>
+<p>‘I mean you’re a pack of amateurs with dubious pasts and even more dubious motives!’</p>
+<p>‘Will that be all, sir?’ Draco enquired coldly.</p>
+<p>Red with fury, Struggler got a grip on himself, said this was neither the time nor the place for a post-mortem and told Potter to get the shambles under control.</p>
+<p>Barely restraining himself from doing something stupid, Malfoy headed for the bar, face twisted with anger, intent on soothing his nerves after the dressing-down with something very high in alcohol. On the way somebody slipped an arm through his and steered him firmly towards the balcony. It was Celestina Warbeck, peering anxiously into his face, her eyes full of sympathy. Realising that anything Celestina had heard would find its way back to his mother, Draco did his best to look carefree.</p>
+<p>She smiled and brushed her fingertips over his cheekbone.</p>
+<p>‘Draco, my dear boy, don’t take it to heart. That Struggler’s an ill-mannered old drill sergeant! I had dealings with him once. A nightmare! My great-grandmother’s tiara went missing and the rudeness I had to put up with from that man! Not an ounce of tact or sympathy or concern.’</p>
+<p>‘Well, dear Celestina, I dare say I’m a little short on tact myself!’</p>
+<p>‘Draco, lad, whatever made you go into the Auror Office?’</p>
+<p>‘Celestina, you know where the family stood after the war, what our reputation was…’</p>
+<p>‘Yes, yes, of course!’ she interrupted impatiently. ‘But Draco, you could spend your life trying to win society’s approval and get precisely nowhere.’</p>
+<p>‘Well, we have my father’s example to show us what happens when you ignore public opinion altogether.’ Draco smiled bitterly.</p>
+<p>‘Oh, you young people and your absolutes! Draco, you can play by your own rules. You’re a good boy. You won’t lose your way.’</p>
+<p>‘What do you mean?’</p>
+<p>‘If you like detective work, open your own agency! I’m certain a great many people in our circle,’ she gave him a merry wink, ‘would far sooner confide in someone they’d engaged privately than those louts at the Auror Office.’</p>
+<p>‘With my surname? Hardly!’</p>
+<p>‘Yes, but I saw you dancing with Hermione Granger and talking to Harry Potter. Get those two behind you and see how quickly people change their minds about you.’</p>
+<p>Narcissa came over to tell Celestina it was time for her performance. After the musical surprise the guests were invited out onto the balcony to admire the fireworks. In keeping with the evening’s themes of autumn and the new school year, great multicoloured sprays of sparks soared into the sky in the shapes of leaves, vegetables, flowers, books and owls. For the grand finale an enormous figure appeared, unmistakably the Headmistress of Hogwarts. Everyone laughed appreciatively and applauded loudly. Minerva herself merely smiled in embarrassment, though she was clearly pleased by the attention.</p>
+<p>* * *</p>
+<p>Little by little the guests took warm leave of their hosts and dispersed. At last only the Aurors remained and Struggler tore into them, sparing nobody’s blushes. Narcissa retired to her rooms. The house-elves and caterers cleared up, restoring the Manor to its everyday appearance. Hermione went back to Hogwarts with McGonagall. Draco escaped the impromptu briefing on the pretext of supervising the staff. He headed for the library, scanning a copy of the list of guests caught in its vicinity as he went. As he walked in and glanced at the desk where he’d left the forged parchment, Draco’s heart lurched. Something on the desk had changed! He went closer and hunted for the parchment. It wasn’t there. Malfoy’s hands went cold. He rushed to check the real recipe. Still in its place. Catching his breath, Draco tried to concentrate. The Aurors on duty in the library had reported that nobody had come in. If that was true and they hadn’t been bewitched, only someone from the Auror Office could have taken the recipe.</p>
+<p>Malfoy hurried to the ballroom. The subdued Aurors were still there, studying the parquet guiltily.</p>
+<p>‘The recipe’s gone,’ Malfoy announced loudly as he came in.</p>
+<p>‘That’s impossible!’ two of the lads cried in unison, leaping to their feet.</p>
+<p>‘Well, well,’ Struggler drawled venomously. ‘Better and better. Anthony, get back to the office and bring the duty Healer!’</p>
+<p>While they waited for the Healer, Struggler raged on. They were a herd of bloody Hippogriffs, Merlin take them, and they called themselves Aurors, the flower of the nation! Easier to steal papers from under their noses than take a Chocolate Frog off an elf. Luckily Joshua Nash, the Auror Office Healer on duty that night, arrived quite promptly. Struggler instructed him to examine everyone for traces of magical interference of any kind, starting with the Aurors posted closest to the library.</p>
+<p>And Struggler was right. On the very second Auror, Robert Dalton, the Healer found signs that someone had tampered with his mind. Possibly the Imperius Curse or a Confundus Charm. One thing was perfectly clear. It had been done recently and repeatedly. In all likelihood the culprit had been right there at the reception.</p>
+<p>* * *</p>
+<p>Draco sat on the floor of the hall, back against the wall, legs stretched out in front of the fire, munching gloomily on lobster canapés and cheeses of varying degrees of pungency from a platter balanced on his knees. On the floor beside him stood a heavy tumbler of vintage Firewhisky gleaming amber in the firelight.</p>
+<p>Suddenly Hermione’s head appeared in the fire and called tentatively,</p>
+<p>‘Malfoy! Are you there?’</p>
+<p>‘Granger?’ he said in surprise. ‘Something wrong?’</p>
+<p>‘No, no, nothing like that.’ Hermione hesitated. ‘Could I go home by way of the Manor?’ she finished timidly.</p>
+<p>‘Yes, of course,’ Draco replied, surprised.</p>
+<p>Seconds later Hermione stepped out of the fire into the room.</p>
+<p>‘Oh, I see the party’s still going,’ she joked awkwardly. ‘How did it all go?’</p>
+<p>‘Struggler was a little wound up.’ Malfoy gave a wry smile. ‘Oh, you won’t have heard. Somebody stole the fake recipe.’</p>
+<p>‘How did that happen?’ Hermione gasped.</p>
+<p>‘Someone put a spell on an Auror.’</p>
+<p>‘What now? Was it all for nothing?’</p>
+<p>‘Oh, hardly. Struggler was angry enough that he’ll probably take Potter and me off the case and we’ll spend the rest of our lives shuffling paper in some rural branch of the Auror Office.’</p>
+<p>‘Oh, come on, don’t exaggerate. Nobody got hurt.’</p>
+<p>‘He’s got something personal against me.’</p>
+<p>Hermione, who hadn’t had a chance to eat at the reception, fixed her eyes on the plate in the young man’s lap.</p>
+<p>‘May I?’ she asked, indicating the food with her eyes.</p>
+<p>Malfoy smiled, set the plate on the floor and waved her over.</p>
+<p>Hermione slipped off her shoes and, holding them by the heels in one hand and gathering up her skirt with the other, went over to Malfoy and sat down facing the fire with her knees drawn up. She helped herself and began to eat with great relish.</p>
+<p>‘This is delicious!’ Hermione couldn’t resist exclaiming through a mouthful of food. ‘Why didn’t I try these at the party?’ she lamented once she’d swallowed, taking great care over the choice of her next canapé.</p>
+<p>Malfoy watched her idly. It had been an exhausting day. But what had shaken his composure most was Celestina’s suggestion that he set up on his own. The idea had never occurred to him before, yet the moment she put it into words it struck a chord deep inside him. Thoughts drifted lazily through his head. Draco tried not to focus on any one of them, simply watching himself from a distance. He watched Hermione munching happily on canapés and the play of firelight over her dress, her hair, her face. Through the slit in her skirt he could see a slim leg, bare feet. Draco was surprised to catch himself thinking how well everything fitted together in this moment, the two of them sitting on the floor. How right it felt. As if it had always been this way, was now and always would be.</p>
+<p>‘What are you doing here, Granger?’ Malfoy asked, sipping his drink.</p>
+<p>‘Oh yes. Thank you, Malfoy. McGonagall was so tired she went straight to her rooms and I didn’t want to disturb her. The school fireplace is only open to the Manor at the moment. Harry didn’t answer and I didn’t want to bother anyone else this late. I hoped you might still be up. I usually cycle home from school but it wouldn’t have been very convenient tonight.’ She surveyed her dress and gazed sadly at her shoes.</p>
+<p>‘A bicycle, Granger?’ Malfoy raised an ironic eyebrow.</p>
+<p>‘What of it?’ Hermione asked defiantly. ‘Walking to Hogsmeade once a week is fun. Every day in all weathers is a dubious pleasure.’</p>
+<p>‘I was just picturing Professor Snape on a bicycle.’</p>
+<p>They were quiet for a while.</p>
+<p>‘So, Professor Granger? Is that the ambition?’</p>
+<p>‘I don’t know.’ Hermione ran a thoughtful fingertip round the plate gathering crumbs, then put the finger in her mouth and licked it clean. Draco swallowed involuntarily. ‘Before the war I was going to be Minister for Magic. You know, the elves, changing the world, all that.’ She laughed.</p>
+<p>‘Good Lord, Granger! How did you miss out on Slytherin?’</p>
+<p>‘Too clever!’ Hermione shot back.</p>
+<p>‘That was a compliment, actually.’</p>
+<p>‘Not in my universe.’</p>
+<p>‘Pfft!’ Malfoy snorted. ‘What’s your ambition now?’</p>
+<p>‘What’s yours?’</p>
+<p>‘Not to be like my father. Not to make my family’s life hell. Not to get mixed up in lost causes. I don’t know what I want but I know exactly what I don’t want.’</p>
+<p>‘I think that’s quite a lot already.’ With that Hermione got to her feet and held out a hand to Malfoy. He gave it a light shake.</p>
+<p>‘Malfoy.’</p>
+<p>‘Granger.’</p>
+<p>And Hermione went home.</p></div><h2 id="g8">Chapter 8</h2><div class="txt"><p>Two days later, on Friday evening, Draco and Blaise Zabini met at a fashionable new bar in Diagon Alley, The Mystery Man. There’d been no real progress on the investigation. Struggler was still furious about the reception and jumped on Draco and Harry at every opportunity. Harry was hunting for leads, reconstructing in minute detail the lives of the two bewitched editors in the days leading up to publication. Hermione had apparently thrown herself into teaching. She dropped in at the Auror Office only occasionally to cheer Potter on and catch up on the latest news, or lack of it. Essentially everyone was waiting for the alichocia to be ready for harvest, expected tomorrow night. Struggler had taken over planning the operation to catch Mr X, apparently having taken the events of the reception very personally indeed. Draco was going through the lists of everyone who’d been at the Manor to see if any names cropped up in connection with Death Eater activities or in other crime reports. He’d even set Narcissa the task of drawing up a list of her own and putting against each guest’s name every scrap of gossip or rumour that had ever reached her ears.</p>
+<p>Blaise was as trim, fresh and charming as ever. In their student days the two of them would often go on the prowl together through the bars and clubs of London, breaking girls’ hearts and finding adventures. At some point Draco had had his fill of playing the ladies’ man and lost his taste for the part. Blaise went from strength to strength, still thrilled by the chase.</p>
+<p>‘What was all the fuss at the reception?’ Zabini asked.</p>
+<p>‘See the piece in the Prophet about the artefact Father hid behind the fireplace at the Manor?’</p>
+<p>Blaise nodded.</p>
+<p>‘Apparently all the guests wanted to check.’ Draco grinned.</p>
+<p>‘I saw that Struggler of yours laying into you and Potter. What the hell were you two doing together anyway?’</p>
+<p>‘Aren’t we all observant!’ Draco grumbled. ‘He’s a thoroughly unpleasant piece of work. Makes no secret of disliking me. And Potter and I are sort of partners.’</p>
+<p>‘Bloody hell!’ Blaise was taken aback, then sympathetic. ‘That’s rough about the boss.’</p>
+<p>‘A friend of Mother’s put an amusing idea to me. Open a detective agency. Work for myself.’</p>
+<p>Blaise whistled.</p>
+<p>‘Now that’s brilliant! You could take on confidential cases.’</p>
+<p>‘To boost my reputation she suggested I hire Potter or Granger.’</p>
+<p>Blaise roared with laughter.</p>
+<p>‘What an idea! Only somebody who doesn’t know any of you could come up with that. Though there’s something in it.’</p>
+<p>‘Quite.’</p>
+<p>‘So who would you want to work with? Potter?’ Blaise grimaced. ‘Go for the bookworm then. She’s hot.’ Zabini waggled his eyebrows suggestively.</p>
+<p>‘Merlin, the way you tell it the whole thing sounds insane.’</p>
+<p>‘Oh, come on, it’s all good. Want to grovel to that prat of a boss? Go ahead. Open your own agency? Go for it. Hang out with Gryffindors? Fine. Draco, what matters is that you get a kick out of it.’</p>
+<p>‘Zabini, we’re not kids any more. What matters is doing the right thing.’</p>
+<p>‘Matter of perspective. What matters is getting a kick out of whatever’s right for you.’ Zabini laughed and clinked glasses with Draco before taking a sip.</p>
+<p>* * *</p>
+<p>Struggler himself devised the operation to intercept Mr X. Once gathered, the alichocia stamens would be packed up and sent out to the apothecaries the following morning. Teams of seven or eight Aurors would be stationed at each shop, covering every entrance, exit and fireplace.</p>
+<p>It was not to be. In the dead of night on the third of September, the day of the alichocia harvest, everyone was roused by the news that a group of unidentified masked assailants had attacked the Ministry greenhouses and made off with the entire harvest of the ill-fated tree. A lone guard and a botanist on duty at the time had stood no chance against eight seasoned fighters. The greenhouse staff were unhurt and alerted the Auror Office as soon as the thieves were gone. Struggler ranted and raved till his colleagues feared he’d have a stroke.</p>
+<p>In the end it was back to the dreary, painstaking business of checking lists and questioning witnesses for everybody.</p></div><h2 id="g9">Chapter 9</h2><div class="txt"><p>18.9.3 Sunday</p>
+<p>‘Merlin!’ Hermione cried, giving a violent start and brushing away the blue sparks that showered over her head as the spell hit the wall.</p>
+<p>Her heart pounded so hard she could feel every surge of blood through it. Sweat ran into her eyes. Granger looked down at her left hand. She’d caught the nail of her index finger grabbing at the corner of the wall. It had split lengthways halfway down the nail bed and blood was seeping out from underneath. Hermione winced and put the injured finger in her mouth, trying to bite off the bit of nail sticking out so it wouldn’t catch on everything.</p>
+<p>Engaged in this tricky business, Hermione cautiously peered round the wall, keeping as low to the ground as she could. She saw nobody, but there were flashes of colour in the upstairs windows. So Draco was up there. Whoever had fired that curse at her probably was too. Hermione concentrated and sent a message to the Auror Office by Patronus. It’ll take them a while to get together and Apparate to the next street, she reckoned. They can’t Apparate straight here. They’ll have to run some of the way and that’ll take time too.</p>
+<p>Hermione sighed. She couldn’t afford to wait. Treading carefully, she crept along the wall towards the nearest window. She’d barely taken two steps when a tall, heavyset man came hurtling round the very corner she’d been sheltering behind. She stood in the shadow of the wall and he ran straight past without seeing her. Hermione whipped up her wand and fired a Stunning Spell. A yellow flash and the man crumpled in a shapeless heap on the ground. Hermione cast a Binding Spell for good measure and went on. Then she heard the scuff of hurrying feet and muffled voices.</p>
+<p>One dash took her to the window. She smashed it with her elbow, climbed through and whispered ‘Reparo’, pointing her wand at the glass. Shards rose from the ground outside and the floor within and fitted neatly together into a single pane. A ripple passed across it and the fine web of cracks vanished, leaving the glass smooth, even and clear.</p>
+<p>Hermione took a cautious step sideways, feeling along the wall as her eyes adjusted to the dark. She could just make out the outline of a door by the faint glow in the gaps above and below it. She ran for it as quietly and as fast as she could, praying she wouldn’t bump into anything on the way.</p>
+<p>Reaching the door without incident, she put an ear to the wood and listened. She thought she heard the faint sounds of a scuffle overhead. Hermione took the handle and pushed. Holy Godric, it opened! Slipping her head through the gap she glanced quickly both ways and, seeing she was alone, opened the door wider. Out in the corridor she turned to survey the room by the light spilling through the doorway. It was bare of furniture. In the middle stood a single glass vessel containing some sort of crystal that gave off a faint phosphorescent glow. Hermione wondered how she’d missed it before. She was on the point of going back for a closer look at the mysterious object when she heard the unmistakable pounding of feet and shouts overhead. Closing the door quietly, Hermione set off down the corridor, trying to picture the house from the outside to work out where the stairs might be.</p>
+<p>Twenty paces or so brought her to a bend. She could hear someone breathing heavily round the corner. Hermione got down on all fours and, hugging the wall, crept silently to the edge and peered round. Two dishevelled men stood there waiting for something. No Malfoy.</p>
+<p>Hermione took a deep breath, let it out through her mouth, collected herself and shouted a Stunning Spell. One man dropped. The other flung himself to the floor, instinctively shielding his head with his elbow. That gave Hermione time to spring to her feet, take aim and Stun the second man too. She bound them both to be safe.</p>
+<p>Round the next bend Hermione spotted the stairs. Delighted, she was just about to go up when a low murmur reached her ears and the world spun round her, dimmed and vanished.</p>
+<p>* * *</p>
+<p>‘Cheeky little thing,’ one man chuckled.</p>
+<p>‘Pretty little thing too.’ The other winked, licking his lips suggestively.</p>
+<p>Hermione grimaced and tried to put a hand to her head. A fierce pain concentrated at a single point somewhere at the back was splitting her skull. When she couldn’t reach it she realised her hands were tied. Sounds and voices came to her from a long way off, muffled as if underwater.</p>
+<p>‘Why’s she bleeding?’ a new voice demanded from somewhere behind her.</p>
+<p>‘Fell awkwardly,’ Chuckles snapped.</p>
+<p>Hermione tried to turn her head towards the speaker.</p>
+<p>‘Oh, she’s with us! Good. Who are you? Answer me!’</p>
+<p>Hermione had trouble parting her lips. They felt swollen. Something told her she’d done more than fall awkwardly. Hermione took stock of the sensations in her body and the instant surge of panic subsided. She seemed to have got off with a hefty smack in the face and possibly a kick in the ribs. The back of her head hurt like hell too. Chuckles had probably told the truth and she’d hit something on the way down.</p>
+<p>‘I’m with the Auror Office. They’ll be looking for me,’ she rasped, startled by the sound of her own voice. An after-effect of the spell, perhaps, Hermione thought.</p>
+<p>‘Oh, we don’t doubt it!’ Chuckles laughed again.</p>
+<p>‘What were you doing here?’</p>
+<p>‘I wanted to speak to Mr Selwyn. Where is he? Who are you? What’s going on here?’</p>
+<p>‘Nosy little thing,’ Lecher grinned.</p>
+<p>‘He hired us. We rendered him certain services. But a little while ago Mr Selwyn departed this life rather suddenly,’ the leader gestured vaguely about the room, ‘without paying our fee. And while the lads and I were looking for our wages you two turned up. If you’d just kept still you’d have had a nice half-hour nap side by side and gone about your business refreshed. But you turned out to be quick on your feet. Don’t worry, sweetheart. We’ll catch the boy, wipe your memories and send you on your merry way. Provided you don’t do anything stupid, of course. We don’t need dead Aurors on our record.’</p>
+<p>‘That’s right, sweetheart. Nothing stupid,’ Lecher purred and, lifting her face by the chin, stroked her cheekbone with his thumb.</p>
+<p>Hermione jerked away, sharply aware of the panic rising again. Seeing her reaction, Lecher ran his tongue hungrily over his lower lip, baring yellowish teeth. Hermione fought hard to hold back tears as she realised that her resistance and distress only excited him further. She thought with horror of what might lie ahead. To suffer rape, humiliation and abuse, then forget it all and go on living a supposedly normal life while this bastard was out there tormenting other women. Hermione was angry with the brute, angry with life in general for allowing such possibilities and angry with herself for making gloomy predictions instead of constructive ones. She’d die before she let that slug touch her. Hermione looked round for a means of escape. She was tied to a chair. Her wand lay by the wall, intact, thank Godric. Then she noticed something peculiar. The entire room, walls, floor and ceiling, was covered in intricate patterns that shimmered faintly. In each of the three corners she could see lay a heap of rags. Beside one heap stood a pair of elegant women’s shoes. Only now did Hermione see the two bodies in the middle of the room. She held her breath and tried not to blink, watching for the tiniest movement, but the bodies lay still. For a moment she forgot what the leader had said about catching ‘the boy’ and thought she recognised Draco lying there lifeless. A rushing filled her head, the nape of her neck and her numb fingers went cold and clammy sweat broke out on her skin. A moment later Hermione pulled her scattering thoughts together and forced herself to look closely at the prostrate figures. Men, as far as she could tell. Dark-haired. Of course! Neither of them blond!</p>
+<p>‘Who are they? What happened here?’ Hermione asked faintly.</p>
+<p>‘Nundu knows!’ Chuckles laughed.</p>
+<p>‘This,’ the leader gave one body a kick, ‘is Mr Selwyn himself. Next to him, some unlucky young fellow. In the corners Mrs Selwyn, Miss Selwyn and their two house-elves.’ He pointed to each in turn. ‘As for what happened, Merlin alone knows. The old man hired us to pick something up from somewhere and then stand guard here while he did a bit of magic.’ The leader waved a hand round the room. ‘This one,’ he pointed to the younger body, ‘spent three days painting all this artwork and mumbling to himself like a halfwit. Then tonight at the full moon they had some sort of ceremony. We waited outside guarding the perimeter. Then we saw a glow, heard screams and bangs. Like balloons popping. Only bloody loud. By the time we got up here this is what we found. Looks like something went wrong.’</p>
+<p>Chuckles roared with laughter.</p>
+<p>‘They’re taking their time. John, go and check.’</p>
+<p>Chuckles, alias John, gave a mock salute and went out. Hermione tried to work out why nobody from the Auror Office had arrived yet. Could her Patronus have failed to get through? Was that even possible? She should have sent it to Harry personally.</p>
+<p>Dismissing these thoughts as unproductive, Hermione concentrated on the present. They didn’t intend to kill her but they could knock her out if necessary. Unconscious, Hermione could do little to help herself. So she probably had one chance. She looked round. Absolutely nothing. She examined the chair as best she could by sight and touch. Sturdy. If everyone happened to leave the room she could try breaking it by tipping herself over. Some psychological ploy? She’d read a little on negotiation, but the very thought of having to play along with Lecher turned Hermione’s stomach.</p>
+<p>‘Hey!’ Hermione called to the leader. ‘I don’t want to end up raped and my memory wiped. Can’t we come to some arrangement? There must be options!’</p>
+<p>‘Clever girl.’ The leader snorted. ‘I’ll think about it. Meanwhile keep quiet and let me get on.’</p>
+<p>‘What’s your name?’</p>
+<p>‘Samuel Rosenfeld. Now shut up.’</p>
+<p>‘I’m Hermione. Hermione Granger,’ she said and fell silent.</p>
+<p>A couple of minutes later there was a pounding of feet outside the door, panting and muffled swearing. Lecher looked enquiringly at the leader, who nodded. He crept towards the door. The leader took up a position beside him against the wall.</p>
+<p>They raised their wands at the ready. Realising what was about to happen, Hermione screamed at the top of her lungs,</p>
+<p>‘Two in here!’</p>
+<p>Lecher shot her a vicious look but the leader caught his elbow and jerked his head towards the door. Muttering a curse, Lecher wrenched it open and sprang aside. Nothing happened. Hermione could see legs. Somebody was lying on the floor.</p>
+<p>The leader and Lecher peered cautiously into the corridor and went out. Then Hermione saw the flashes of spells and heard two bodies hit the floor.</p>
+<p>A dishevelled Draco, covered in dust, peered into the room, looked round and aimed his wand to free Hermione.</p>
+<p>‘Emancipare!’ Hermione’s bonds fell away. ‘Are you all right?’ Draco asked, squatting beside the bodies on the floor to feel for pulses.</p>
+<p>The moment she was free Hermione sprang from the chair and went straight for her wand. Now she stood at the door peering down the corridor.</p>
+<p>‘Yes. Are you?’ Draco’s eyebrow was split and bleeding. No other visible injuries.</p>
+<p>‘Nothing to speak of.’</p>
+<p>‘That’s Mr Selwyn. And an unidentified young man. That one,’ Hermione nodded towards one of the men Draco had immobilised, ‘said the clothes in the corners belong to Selwyn’s wife and daughter and their two elves. These thugs are hired muscle. Selwyn died in the ritual before he could pay them and we interrupted them looting the house.’</p>
+<p>Draco went to a pile of clothes in the corner, ran a hand over the floor and sniffed his fingers.</p>
+<p>‘Ashes,’ he announced.</p>
+<p>‘Merlin!’ Hermione sighed in dismay. ‘The hired men said they heard bangs. I hoped Selwyn’s household had simply Disapparated. For some reason without their clothes.’</p>
+<p>‘We need to get out. All the fireplaces are sealed. We’ll take the street to the edge of the Anti-Apparition Shield. How many of them are there?’</p>
+<p>‘I don’t know. I sent a Patronus to the Auror Office for help. A good half-hour ago.’</p>
+<p>‘Interesting,’ Malfoy drawled. He took Hermione’s hand and headed for the stairs, keeping low and looking about him.</p>
+<p>Down on the ground floor they crept towards the exit. Once outside they looked round and headed for the gates, keeping to the shadows. Suddenly a spray of red sparks exploded at Hermione’s feet. She cried out, stumbling in surprise, and nearly fell. Malfoy tugged her hand to get her running, then let go and turned, backing away as he tried to return fire with Stunning Spells. Hermione realised they were far too exposed in the almost open ground and leapt sideways to take cover behind a dense shrub. Peering round it she fired spell after spell towards the house without bothering much about aim. Draco seized the respite to throw up a shield and dive behind the same bush.</p>
+<p>‘Saw three. Don’t think I hit any,’ he reported, breathing hard.</p>
+<p>‘What do we do?’ Hermione asked, still firing at the house.</p>
+<p>‘Three or four spells each and run for the next bit of cover. Go!’</p>
+<p>They rose together from behind the bush, wands up, shouting,</p>
+<p>‘Stupefy! Petrificus Totalus!’ Red and blue beams shot from Draco’s wand towards the house. He aimed for the spots where he reckoned their opponents might be.</p>
+<p>‘Avis! Vespertilio!’ Hermione cried, and several dozen little birds and bats appeared around them.</p>
+<p>Catching on to her idea, Draco grinned and shouted,</p>
+<p>‘Serpensortia Duodecim!’ A dozen snakes flew from his wand.</p>
+<p>‘Oppugno!’ Hermione yelled and the entire menagerie hurtled towards the house.</p>
+<p>‘Fumos Maxima!’ Draco commanded. Thick smoke billowed up around them.</p>
+<p>From the house came furious squawking, the hiss of snakes and loud swearing. Draco grabbed Hermione’s hand and they ran for the gates. They’d nearly reached the street when a chorus of voices behind them began shouting incantations and several beams of different colours streaked past. Curses struck the ground, the fence, the gates, the leaves of trees and shrubs, dying out in hisses, smoke and showers of sparks. Suddenly Hermione cried out and dropped to her knees, throwing her hands out in front of her and hitting the ground hard. A cutting curse of some sort had struck her leg and blood was pouring down it. Hermione tried to get up but gasped and sank back with a groan. Draco stopped and crouched to examine the wound. The curse had caught an artery. Hermione was losing blood fast.</p>
+<p>‘Episkey Arteria!’ Malfoy said, pointing his wand at the wound.</p>
+<p>The bleeding stopped instantly. Draco scooped Hermione into his arms and ran out through the gates, turning sharply to take cover behind the fence. He stood breathing hard, straining to catch the sounds on the other side. Wide-eyed, clutching convulsively at Draco’s neck, Hermione watched a bead of sweat roll down his temple, leaving a clean trail across his dusty face, watched his eyes dart to and fro as he stared intently at the ground, his chest rising high with each sharp, laboured breath. Then came the crunch of gravel in the courtyard.</p>
+<p>‘Get ready!’ Draco whispered in Hermione’s ear. He ran three paces out and, holding her with one arm, fired a spell at the gates.</p>
+<p>‘Confringo!’</p>
+<p>The gates exploded in flames, flying apart and lighting up five silhouettes in the courtyard.</p>
+<p>‘Bombarda Maxima!’ Hermione shouted, aiming at the ground in front of the men as Draco broke into a run, and lost consciousness.</p></div><h2 id="g10">Chapter 10</h2><div class="txt"><p>19.9.3 Monday</p>
+<p>She woke in hospital. She looked round the room. A two-bed ward. A screen stood between the beds, folded away for now since she had the room to herself. Through the uncurtained window the last of the sunset was burning out and dusk was drawing in.</p>
+<p>The little cabinet beside her bed could barely accommodate all the flowers, toys, sweets and cards. One exuberant little bouquet caught her eye. Peonies the deep red of blood. Two sticks poked out of them, a tiny bird and a bat fluttering round them, each tethered by one foot.</p>
+<p>Hermione burst out laughing when she got the point of the bouquet and blushed when it finally dawned on her who’d sent it.</p>
+<p>She took stock of her condition. Gingerly tensed the muscles of her injured leg, turned her head from side to side, worked the muscles of her face, flexed her hands. Everything in order. Nothing hurt. She felt wonderful. Even so, she was extremely careful putting her weight on the injured leg as she got out of bed.</p>
+<p>Finding no bathroom in the ward, Hermione located a pair of hospital slippers under the bed and stepped into the corridor. Nobody about. The corridor was quite long with any number of doors on either side. Between the doors stood little sofas and large pots of exotic plants with fluttering white and blue leaves. Hermione heard voices ahead and set off towards them to ask where the facilities were if she didn’t come across the loo herself on the way. The voices came from a little lobby with a nurses’ station. Halfway there Hermione recognised her friend’s voice.</p>
+<p>‘Harry!’ she called.</p>
+<p>Potter, chatting to two nurses, turned. His face lit up at the sight of Hermione but the delight immediately gave way to concern.</p>
+<p>‘Hermione! How are you?’ he asked, searching her face.</p>
+<p>‘Quite well, I think. How long have I been here?’</p>
+<p>‘A day. Come on.’</p>
+<p>He took her arm and guided her to a sofa nearby but out of earshot of the nurses’ station.</p>
+<p>‘What do you remember?’</p>
+<p>‘Malfoy came round and said he’d been comparing the lists from the reception and the Archives and he now had a theory that the man we were after was Quentin Selwyn. He wanted to talk to him but he couldn’t find you and Struggler had it in for him and none of the other lads would go with him. We Apparated near the Selwyns’ house and spoke to the neighbours. They said Selwyn had been looking ill lately and there’d been some suspicious men hanging about. When we knocked on the Selwyns’ door some man jumped out behind us and tried to Stun us. Then somebody else came running up, Malfoy and I got separated, they caught me, he got me out, we tried to escape, I got hurt, he carried me. That’s it.’ The effort of telling the story had tired Hermione. Towards the end she’d simply listed the facts without detail. Her head was beginning to hurt and she was desperately thirsty. She realised she’d left her wand in the ward.</p>
+<p>‘I’m thirsty,’ she complained.</p>
+<p>Harry drew his wand, conjured up a glass and filled it with water by magic.</p>
+<p>‘Aguamenti!’ He handed the glass to Hermione. ‘Glacius Cubus!’ Ice clinked in the glass. ‘There.’</p>
+<p>‘Thank you!’ Hermione smiled and greedily drank half the water. ‘Wait! I sent a Patronus to the Auror Office… but nobody came.’</p>
+<p>‘Yes. Turns out Robert Dalton, the one who was bewitched at the reception and walked out with the recipe, isn’t free of the spell at all. Some complicated variation on the Imperius Curse. Apparently certain triggers set off a sequence of instructions to protect the wizard who cast it. So when he heard your Patronus say you were at Selwyn’s he did everything in his power to stop anyone coming to your aid. They stopped him but three people got hurt. Dalton himself was wounded. The Healers and some research people are working on him now. Then Malfoy turned up covered in blood. He’d brought you to St Mungo’s and gone straight to the Auror Office. When the team got to the house they found three hired men you’d tied up. Two more wounded in the explosion. Several got away. Selwyn’s dead and probably his wife, daughter and two house-elves too. The dead young man’s a distant nephew of Selwyn’s. Orphan, lived with some distant relations till a month ago when “Uncle” Selwyn invited him to stay. Presumably that’s when he decided to perform the ritual. Nothing’s been touched at the house. You can examine it all later if you like. We could really do with knowing what kind of ritual it was. Six people dead!’ Harry finished unhappily.</p>
+<p>Hermione digested this.</p>
+<p>‘How’s Malfoy? Is he all right?’</p>
+<p>‘Um. Yes, he’s all right…’ Harry faltered, then went on under his friend’s searching gaze. ‘He was very wound up that evening. Came into the office covered in blood and when Struggler started laying into him in his usual charming way Draco snapped and punched him in the face.’ Harry grinned. ‘I think Struggler was actually prepared to let it slide. But Malfoy handed in his notice today.’</p>
+<p>‘Oh, Merlin!’</p>
+<p>‘Quite. He asked after you. I wasn’t sure you’d want to see him. You were finding it hard enough dealing with him as it was and after yesterday…’</p>
+<p>‘It’s all right. I tried to take your advice. And yesterday he saved me twice.’</p>
+<p>‘I spoke to the Healer looking after you. He says they’re happy to let you go tomorrow.’</p>
+<p>‘But I feel wonderful!’</p>
+<p>‘That’s good, but you lost a lot of blood. So it’s potions for supper.’ Harry smiled and went on haltingly, ‘Listen, there’s something…’</p>
+<p>He fell silent, scratched behind his ear, ruffled the hair at the back of his head, adjusted his glasses and, with a deep breath, took the plunge.</p>
+<p>‘Ginny’s pregnant.’</p>
+<p>Hermione squealed something and flung her arms round her friend’s neck.</p>
+<p>‘Oh, Harry! Congratulations!’ Harry smiled bashfully. ‘I’m so happy for you both! Quite an evening we had yesterday!’ Hermione laughed.</p>
+<p>‘And that’s not all.’ Harry hesitated again. ‘I asked her to marry me.’</p>
+<p>‘Oh, Harry! Congratulations!’ Hermione laughed at her own lack of eloquence. ‘When?’</p>
+<p>‘We haven’t decided yet. Ginny wants to talk to her parents and pick a date that suits everybody.’</p>
+<p>‘That’s just wonderful!’</p>
+<p>‘You’re invited.’ Harry smiled.</p>
+<p>‘I should hope so!’ Hermione gave her friend a playful shove on the shoulder.</p>
+<p>* * *</p>
+<p>They chatted a little longer, then Hermione begged a bit of light romantic reading off a smiling nursing orderly and went back to the ward. At about nine that evening the doctor came in, examined her, asked how she felt and left four phials of potion on the bedside cabinet with detailed instructions on when and how to take them. Having drunk the first Blood-Replenishing Potion, Hermione sat curled up on the windowsill chewing sweets in an attempt to get rid of the dreadful taste of the medicine, following with interest the twists and turns of Lilith Jusé’s turbulent life in the pages of her book.</p>
+<p>Suddenly the door opened and Draco Malfoy walked in. Hermione dropped the book in surprise and jumped off the sill, banging her heel painfully against the wall. Instantly furious with herself for being so jumpy, Hermione hopped over to the bed wincing, sat down and, massaging the injured limb, gave Malfoy a baleful sidelong look.</p>
+<p>Draco stood just inside the door, one shoulder propped against the wall, watching these manoeuvres with an expression of ironic amusement. A large fresh bruise spread from his eyebrow towards his ear.</p>
+<p>‘Malfoy.’</p>
+<p>‘Granger.’ Draco gave a playful bow.</p>
+<p>‘Thank you. Draco…’ Hermione stumbled over the name, so unfamiliar on her tongue. ‘You saved me. Twice.’</p>
+<p>‘I got you into it in the first place.’</p>
+<p>‘I rather like to think you didn’t know what we were in for.’</p>
+<p>‘I didn’t.’</p>
+<p>‘Anyway, thank you.’ Draco nodded. ‘What are you doing here?’</p>
+<p>‘Wanted to see how you were.’</p>
+<p>‘Fine. I heard what happened at the Auror Office.’</p>
+<p>‘Oh yes. The good little boy version of me didn’t last long!’ Smiling bitterly, Draco walked over to the window.</p>
+<p>He gazed for a few moments into the distance beyond the glass, ran a hand over the sill and, after inspecting his fingers, turned and sat down. Watching him, Hermione rolled her eyes. She took the pillow from the head of the bed and, sitting cross-legged, wrapped her arms and legs round it. She felt more confident behind this improvised shield.</p>
+<p>‘Thanks for the flowers.’</p>
+<p>‘You’re welcome. Granger…’ Malfoy was silent for a good ten seconds, choosing his words. ‘You’re pretty damn good.’</p>
+<p>Hermione blushed and looked enquiringly at Draco.</p>
+<p>‘You didn’t panic back there yesterday. Didn’t squeal or faint or break your nails and heels.’</p>
+<p>Hermione giggled.</p>
+<p>‘Well, you’re wrong about the nails,’ she murmured, looking down at her injured finger.</p>
+<p>‘You risked your neck to warn me about the ambush in that room. You got the details of what happened out of Rosenfeld. Took out several hired men. And that idea of yours with the birds was absolutely brilliant. If you were a man I’d have a lot of respect for you.’ Draco smiled.</p>
+<p>‘But I’m not a man.’</p>
+<p>‘You certainly aren’t.’ Draco laughed. ‘And so, miss, you have my undying admiration!’ He bowed gallantly and kissed her hand.</p>
+<p>‘I’m opening a detective agency.’ Draco kept hold of her hand, looking her in the eye. ‘And I’m offering you a partnership.’ Hermione blinked at him, mouth slightly open. ‘I need your brains, your courage, your conscience and, most of all, your reputation.’ He let go of her hand and went on as he walked back to the window. ‘I think I’m a good detective, but a lot of people won’t trust me. That’s why I need you.’</p>
+<p>He turned to study Hermione’s stunned face.</p>
+<p>‘I don’t know what to offer you to get you to say yes, but I promise you’ll have an equal say in everything. I’ll take on all the financial commitments to begin with. Given the reputational asset you’ll be bringing to the partnership, I think that’s fair. Once the agency turns a profit we split it down the middle. Until then you draw whatever salary you want. I promise to respect your opinion and take it into account.’ Draco searched Hermione’s face for some clue to her feelings. ‘You can choose the office and furnish it,’ Malfoy ventured at random. ‘You can use the library at the Manor whenever you like.’ He was rapidly running out of arguments.</p>
+<p>He fell silent, frantically trying to think of other perks.</p>
+<p>‘What’s the agency called?’</p>
+<p>‘I haven’t decided yet. Something like Patronus, perhaps, or Protego…’</p>
+<p>‘Protego Maxima,’ Hermione said and smiled.</p>
+<p>THE END</p>
+<p>To be continued</p></div><h2 id="g11">Chapter 11</h2><div class="txt"><p>The Ritual, from the Papers of Corban Yaxley</p>
+<p>And on the day the Event has marked,</p>
+<p>Behold the long-sought motion of the Eternal Ones</p>
+<p>Who, in the Pale Goddess’s wake, have pledged themselves</p>
+<p>To the long race. Be swift!</p>
+<p>Thou who art slow to haste, choose well the hour</p>
+<p>And for the Principal’s safe passage choose a Vessel.</p>
+<p>And he who pays in Youth shall be</p>
+<p>Compelled to drink the Substance of Acceptance.</p>
+<p>In three risings of Venus</p>
+<p>His farewell shall sing the praise of being!</p>
+<p>Let him give the world his song</p>
+<p>In patterns traced through space!</p>
+<p>Let him draw forth from his belly</p>
+<p>The tale of Karna and Surtr.</p>
+<p>There Bastet shall spread her wings</p>
+<p>And Aidos, listening, embrace him.</p>
+<p>Let him end standing over Phobos,</p>
+<p>Led by the Light of Kama alone!</p>
+<p>All creation shall mourn him,</p>
+<p>Forgiving the loss to the thief alone!</p>
+<p>And thou who hast trespassed on Will,</p>
+<p>A sevennight’s fast is thy due.</p>
+<p>Learn thou the worth of loss!</p>
+<p>Rise in the knowledge of freedom!</p>
+<p>And only when thou knowest the burden in full</p>
+<p>Dare make thy vow to those yet to come.</p>
+<p>By the meaning of the eclipse art thou bound</p>
+<p>To make of thyself a cunning substitute!</p>
+<p>Tell space that thou art power</p>
+<p>And thou shalt bend it to thy will.</p>
+<p>The circle patterned by the infant</p>
+<p>Must hold at bay all that opposes.</p>
+<p>By the number of the oneness of space</p>
+<p>Reveal the dissolution of the spirit,</p>
+<p>And by the number of the inward eye’s first principles</p>
+<p>Leave thou a gap for mourning!</p>
+<p>Cast thy helpers further off,</p>
+<p>Make ready to bid them farewell.</p>
+<p>To divide is their appointed task,</p>
+<p>To guide their holy thirst.</p>
+<p>Space shall reveal its bearings,</p>
+<p>Unfolding its bounds as it reads them.</p>
+<p>At the appointed points the vessels stand,</p>
+<p>Savouring the outflow of life.</p>
+<p>And on the final day lend strength unto the Gift.</p>
+<p>Spread wide thine arms and let it fall!</p>
+<p>Accept thy fate and take the place of what is given,</p>
+<p>Becoming lord of mighty Vita!</p>
+<p>Yet at the first stir of the currents</p>
+<p>Restore at once what thou hast stolen!</p>
+<p>The spirit rent asunder raised to grace,</p>
+<p>Yield it to the tremors of power!</p></div><nav class="pn"><a href="154090.html"><span>Part 2 →</span>Flufflings</a></nav></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

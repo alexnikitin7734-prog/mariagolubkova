@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
+<title>A Little Tradition — Maria</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+</style>
+<link href="/language.css" rel="stylesheet"/>
+<script defer="" src="/language.js"></script>
+</head>
+<body>
+<a aria-label="Русский" class="language" href="/proza/173659.html" hreflang="ru" lang="ru">RU</a>
+<div class="gate" id="gate"><div><b>18+</b><p>This collection includes stories for adults. By continuing, you confirm that you are at least 18 years old.</p><button id="ok18">I’m 18 or older</button><button onclick="location.href='../proza.html'">Leave</button></div></div>
+<script>
+(function(){var g=document.getElementById('gate'),k='age18';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}
+if(!ok)g.classList.add('on');document.getElementById('ok18').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}g.classList.remove('on')}})();
+</script>
+<div class="top"><a href="../proza.html"><svg viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg>Fiction</a></div>
+<header class="hero narrow"><h1>A Little Tradition<i></i></h1><p>Castle · PWP · Short story · 2022 · <span class="age a18">18+</span></p><p>When you want something big to start small. And soon.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt"><p>“What are you doing, Castle?”</p><p>“Looking for a Finding Out Day present for Meredith…”</p><p>“A what day?” Kate blinked.</p><p>“The day she told me we were going to have Alexis. I was so happy. And scared. Mostly scared, of course… Ever since then, every year on that day, I surprise her with a little something. It’s my way of saying thank you. Our little tradition.”</p><p>“Oh. I… see.”</p><p>“Something wrong?”</p><p>“No-o… No! It’s sweet…”</p><p>“But you look sad.”</p><p>“It’s just that you and I don’t have anything like that yet…”</p><p>“I bring you coffee.”</p><p>“Right.” Kate pressed her lips together. She didn’t want to pursue it. The conversation had touched a sore spot. A deep-seated fear. Had she made a terrible mistake getting together with Rick Castle? Had she been too quick to take this thing between them to the next level?</p><p>Though really, they’d known each other for five whole years. You could hardly call that quick. Still, the fear that this might just ruin everything had taken deep root in her.</p><p>* * *</p><p>They were at a crime scene, a lovely little apartment near Central Park. A young woman had been abducted from here a short while ago. They’d found her body on the shore of the Jacqueline Kennedy Onassis Reservoir in the middle of the park. The place had been turned upside down. There’d clearly been a struggle. The crime scene team had finished up and was heading out.</p><p>“Beckett, you coming?” asked Lanie, the medical examiner and Kate’s friend.</p><p>“Yeah, be right there…”</p><p>“Beckett, wait,” Castle called. “There’s something here… Go ahead, Lanie, we’ll finish up!”</p><p>Lanie shot her friend a knowing look and, with one corner of her mouth turned up, let herself out, pulling the door shut behind her.</p><p>“Castle, what did you find?” Kate asked, walking into the room.</p><p>“You know me. Very thorough…” Kate smiled. “I thought I’d take a look at the floor…”</p><p>“And what did you turn up?” Now she was interested.</p><p>Suddenly he was there, one long stride bringing him right up to her. Kate watched him, wide-eyed, expecting him to produce some vital piece of evidence the crime scene team had overlooked.</p><p>“I found…” He came closer. “I found…” He put his hands on Kate’s hips, spun her round and pushed her towards the nearest wall.</p><p>“What the hell are you doing, Castle?!” she cried, somehow getting her hands up just in time to break her fall against the wall.</p><p>She felt him press up behind her. His hands travelled possessively up her hips, tickling her ribs.</p><p>Hot breath scorched her neck, stirring the fine hairs by her ear. In a low, quiet voice he said,</p><p>“I think I’ve found a little tradition of our very own…”</p><p>“Pretty hard on yourself there, Castle…” She heard his chuckle, or rather felt it against the skin of her neck. “But I have no intention of having sex at a crime scene!”</p><p>“Nobody died here. Besides… Haven’t you ever fantasised about this? Hmm?”</p><p>“Believe it or not, no! Castle!..”</p><p>His hands grew more insistent, her clothes bunching under his strong fingers. One hand cupped her breast, his fingers slipping between the buttons and under her shirt, burning her tender skin.</p><p>“Castle…” Kate protested feebly, already a little hazy on why, exactly, they shouldn’t.</p><p>“Mmm?” came his velvet reply as he buried his nose in the hair at the crown of her head. His tongue found her ear and traced the upper rim, wet and hot, then his breath cooled her skin again. The contrast was driving her mad.</p><p>It was as though Kate were watching from a distance as all her senses gradually converged on touch. She watched it blossom into a thousand shades, every touch a firework bursting from the point of contact and racing through her body. She began to feel like a cat with an urgent need to rub against him, to nuzzle, to feel. To feel the brush of a hand, a stroke, a push, the weight of him. Her hips began to move in slow, smooth circles, pressing a little closer to his with every turn.</p><p>Rick let out a loud breath into her hair and held her closer. He moved with her, easing forward. Kate arched her back for more friction, to feel his hard cock more distinctly through his trousers.</p><p>Each time they touched, they grew more aroused, closer to the point where being together would be a matter of sheer physical necessity.</p><p>Castle slid a hand into her hair, fingers firm against her scalp, tickling the nape of her neck. He gathered her hair in his fist and pulled back. Kate moaned out loud, startling herself. But it was so intense! Castle’s tenderness, those strange, pleasurable sensations, then that gesture of power, of dominance. And the curious thing was how much she wanted to follow his lead. To surrender all power, all control, go soft and pliant and melt beneath his hands. To take everything he could give her and live every second of it as vividly as she could.</p><p>His other hand came to rest on her throat. His long fingers almost met around her slender neck. Strange how keenly she felt the heat of his dry, rough palm, as if it were red-hot. Kate swallowed. Following the movement of her throat, his palm slid down.</p><p>His fingers, loosely curled, skimmed her body.</p><p>When his hand reached her breast and brushed firmly over her nipple, Kate couldn’t hold back a soft moan. The hand travelled on, lightly stroking her ribs, grazing her hip bone, then moving down with growing pressure.</p><p>Kate wanted his palms everywhere, wanted to feel his touch with her whole body, every cell of it.</p><p>She leaned back against Castle’s chest. Her head fell back on his shoulder and she bit her lower lip and moaned.</p><p>“You’re driving me crazy,” he muttered.</p><p>His other hand came to her neck, holding her head against his shoulder, his fingers stroking her chin.</p><p>He thrust forward suddenly, hips pressing into her from behind, drawing her slender body as close as he could, and they moaned in unison.</p><p>Kate undid the button of her trousers, laid both hands over his at her crotch and pressed it hard against her. Castle slowly moved his hand up, then down again, slipping beneath her trousers. Now his palm was touching Kate exactly where she wanted it most, only the thin fabric of her underwear between the warmth of their bodies.</p><p>Castle cupped her pubis, curling his fingers slightly. Kate moaned and rubbed herself against his hand, trying to press closer to those strong fingers for some relief from the itch, the urgent need that had taken such a fierce hold of her.</p><p>Unable to hold still any longer, she jerked her hips. Castle chuckled and in the same instant his hand slipped inside her underwear. He crooked two fingers and slid them into her.</p><p>Kate moaned.</p><p>Castle flexed his wrist, drawing his fingers out and sliding them back in.</p><p>His other hand covered her breast, fingers closing around her nipple, and his mouth fastened on her neck in a hungry kiss that was half a bite.</p><p>Rick settled into a slow, steady rhythm, moving his fingers inside her, tormenting her breast and neck, scattering her sensations until she could almost believe he was everywhere at once, caressing and teasing every inch of her.</p><p>Kate lost herself in it, no longer sure where his tongue was, his fingers, his lips, his hands, knowing only that she needed it a little harder, a little sharper, a little faster, a little deeper… Ye-es, like tha-at! Just like that! Harder!..</p><p>Castle moved his wrist in sharper strokes, going deeper, finding a stronger rhythm, squeezing her tender breast harder.</p><p>He could feel in the trembling of her body how close she was. Any second now, one more breath in, half a breath out, and she’d feel the fullness of that release, that freedom, that emptiness. For now he was drunk on how open she was to him, how trusting, how pliant. Revelling in the softness and responsiveness of that staggeringly perfect body.</p><p>Kate cried out, arching against him, her back flat against his chest, breathing hard.</p><p>He planted a little kiss on her shoulder.</p><p>When she’d caught her breath and come back to herself a little, he grazed her neck with his teeth and nipped at the skin of her shoulder.</p><p>She turned to him with a faint smile.</p><p>Licking her slightly parted lips, she moved in close and said softly,</p><p>“Castle, thank you… But it’s still a bad idea…”</p><p>“Not all traditions are built on good ideas.”</p><p>She kissed his cheekbone, rubbed her nose against his cheek.</p><p>“We’re not going to make love at a crime scene, Castle.”</p><p>“Little late for that, don’t you think?”</p><p>She gave a satisfied chuckle.</p><p>“You know what I mean.”</p><p>“What about starting traditions?” he asked warily.</p><p>“Castle, it’s very sweet, but I want our traditions to come about naturally…”</p><p>“It’ll all be very natural.” His hands were back on her waist, drawing her closer.</p><p>“Castle! We are not having sex here,” Beckett said flatly.</p><p>“Damn it, you can’t be serious!..”</p><p>“Dead serious.”</p><p>“But then how am I supposed to…?”</p><p>“You started this. You figure it out. I’ll pay you back later… At home!”</p><p>Just then Kate’s phone rang. She fished it out of her jacket pocket.</p><p>“It’s Ryan,” she told Castle, glancing at the screen, and tapped to answer. “Beckett.”</p><p>“Damn it, whatever happened to male solidarity?” Castle muttered miserably, running a hand through his hair.</p><p>Beckett’s eyes softened as they came to rest on Castle. A little half-smile touched her lips.</p><p>“Yeah, I’ll be there soon,” she said into the phone.</p><p>She slipped it back into her pocket, kissed the tip of Castle’s nose and gently stroked his cheek with her thumb.</p><p>“Thanks, Castle. For trying, too… But I’ve got to go.”</p><p>And Castle was alone. Aroused and utterly spent, he stood bewildered in the middle of the wrecked room, sincerely hoping this wouldn’t become their little tradition.</p></div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

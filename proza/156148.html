@@ -84,9 +84,13 @@ footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1p
   .season b{font-size:32px;grid-row:span 3}
   .list.two{grid-template-columns:1fr}
 }
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
 </style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
 </head>
 <body>
+<a class="language" lang="en" hreflang="en" aria-label="English" href="/en/proza/156148.html">EN</a>
 <div class="gate" id="gate"><div><b>18+</b><p>Здесь есть тексты для взрослых. Продолжая, вы подтверждаете, что вам исполнилось 18 лет.</p><button id="ok18">Мне есть 18</button><button onclick="location.href='../proza.html'">Уйти</button></div></div>
 <script>
 (function(){var g=document.getElementById('gate'),k='age18';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}

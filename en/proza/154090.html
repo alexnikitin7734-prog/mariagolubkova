@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Flufflings — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/154090.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>Flufflings<i></i></h1><p>Harry Potter · Mystery · Novella · 2020&nbsp;<span class="age">12+</span></p><p>The agency’s first case. Draco and Hermione agree to help a sweet elderly lady find out what happened to her pets.</p></header>
+<div class="part"><a href="../proza.html#season">Protego Maxima Detective Agency</a> · Part&nbsp;2&nbsp;of&nbsp;5</div><main class="read"><nav class="toc"><a href="#g1">Chapter 1</a><a href="#g2">Chapter 2</a><a href="#g3">Chapter 3</a><a href="#g4">Chapter 4</a><a href="#g5">Chapter 5</a><a href="#g6">Chapter 6</a></nav><h2 id="g1">Chapter 1</h2><div class="txt"><p>When Draco Malfoy asked Hermione to go into partnership with him in a detective agency, she was stunned. She didn’t give him an answer then and there. She told him she needed time to think.</p>
+<p>On her discharge from hospital an owl arrived from McGonagall informing her that she wasn’t expected back at Hogwarts for a week and was to stay at home and get her strength back. The Headmistress promised to get away from school as soon as she could to visit her favourite. In fact, everyone close to Hermione seemed to have agreed to treat her like fine crystal and fuss over every speck of dust that settled on her.</p>
+<p>Struggler sent an apology for the conduct of his now former subordinate Draco Malfoy, along with an official certificate of gratitude ‘for zeal in the furtherance of assistance to the Auror Office’. The wording made Hermione giggle.</p>
+<p>She felt perfectly well and had no desire to be cooped up indoors, but she did as her loved ones asked. Hermione slept till noon, read all sorts of frivolous rubbish, took long walks in the countryside round Hogsmeade and stuffed herself with sweet things at the new café, Awesome, chatting to the owner, Joy Baker, about coffee, cakes and books.</p>
+<p>On Wednesday evening she was meeting Harry and Ginny there. Hermione had been dying to congratulate them in person on the engagement and the baby, but her friends had flatly refused to have her over, insisting she needed her rest. In the end they’d decided to come and see her in Hogsmeade themselves.</p>
+<p>‘Hermione!’ Ginny cried, flinging her arms round her friend. After a tight hug she took Hermione’s face between her palms and scrutinised it for several seconds. Ginny looked so very solemn that Hermione couldn’t keep a straight face.</p>
+<p>‘Don’t mind her. Maternal instinct kicking in,’ Harry joked, earning himself a black look from his fiancée.</p>
+<p>‘How are you?’ Ginny persisted.</p>
+<p>‘I’m absolutely fine! A little scratch. You can’t even see where it was.’ She hastened to change the subject. ‘Never mind me, how are you? Congratulations! I’m so happy for you both!’ Hermione’s nose prickled with the sheer rush of feeling.</p>
+<p>They hugged again. Harry decided to leave the girls to it and went up to the counter to order.</p>
+<p>‘I seem to be all right so far too. My head’s spinning a bit with all the information Mum, Fleur and Angelina so generously dump on me every day. But I’m coping.’ Ginny smiled. After a little silence she added, ‘Though sometimes I catch myself thinking, “Isn’t it a bit soon?” I mean, obviously I’ve been working towards this since school and I always knew this was how it’d be. But now it’s all happened and here it is, my life, just the way I planned it, I’m scared. Am I going to manage?’</p>
+<p>Hermione took her friend’s hand.</p>
+<p>‘Of course you are! We lived through a war. Now that took some managing. This is just life, Ginny. Nobody’s marking you. Just live it. Love people. Feel things.’</p>
+<p>‘You’re getting awfully philosophical…’</p>
+<p>‘And it’s only day three of my “rest”. Imagine what I’ll be like in a week,’ Hermione laughed.</p>
+<p>Harry returned just then and set a plump little teapot on the table and a platter heaped with tiny cakes in all shapes and colours. Joy followed with cups and saucers for everyone.</p>
+<p>‘Thank you, Mr Baker!’ Hermione said.</p>
+<p>‘Do call me Joy, Miss Granger.’</p>
+<p>‘All right, Joy, but then you must call me Hermione.’</p>
+<p>‘With pleasure, Hermione! Miss Granger, I’ve been meaning to ask you, was it you who taught the upper years at Hogwarts last year?’</p>
+<p>‘Yes, it was.’</p>
+<p>‘Fancy that! You might remember a pupil called Lizzie Gerald?’</p>
+<p>‘Of course I remember her! Lovely girl. Do you know her?’</p>
+<p>‘Yes! She talked my ear off about you last year. Her mum and I were old school friends. I watched Lizzie grow up. Such a shame the way things turned out.’ He sighed heavily.</p>
+<p>‘What way?’ Hermione felt a vague stir of unease.</p>
+<p>‘Oh, haven’t you heard?.. Lizzie’s parents were killed this summer. Left her with two children on her hands. Her brother and sister. Twins.’</p>
+<p>‘How awful! The poor girl!’ Hermione was horrified.</p>
+<p>Lizzie had been so full of life. She’d wanted to go to the Academy, to travel to America. And now, at seventeen, she’d have to grow up practically overnight.</p>
+<p>‘How is she?’</p>
+<p>‘Oh, getting by. Better now. Tries to hold it together in front of the little ones. She’s looking for work. But hardly anyone’ll take on a girl that young with no experience, and those who will pay peanuts.’</p>
+<p>‘Poor thing! I’ll ask around. Someone might be looking for a trainee or an assistant.’</p>
+<p>‘Thank you, Miss Granger!’</p>
+<p>‘Hermione,’ she corrected him.</p>
+<p>‘Oh yes, of course.’ Joy smiled and went about his business.</p>
+<p>‘How awful!’ Ginny murmured, a hand instinctively covering her still flat stomach.</p>
+<p>‘God, yes. I’ll ask around too,’ Harry said.</p>
+<p>‘Speaking of looking for work…’ Hermione faltered, searching for the right words. ‘Harry, did you know Malfoy’s opening a detective agency?’</p>
+<p>‘First I’ve heard of it.’</p>
+<p>‘He’s asked me to join him. As a “reputational asset”.’ Hermione gave a wry smile.</p>
+<p>Harry put down his cup and looked closely at his friend.</p>
+<p>‘Am I right in thinking it’s the wording you object to most?’ Ginny enquired.</p>
+<p>‘No, you’re not,’ Hermione bristled. ‘He offered me a partnership. He puts up the money, I supply the “reputational asset”. Once we turn a profit we split it down the middle.’</p>
+<p>‘And what do you think?’ Harry asked cautiously.</p>
+<p>‘I don’t know,’ Hermione admitted.</p>
+<p>She’d thought of little else these past few days. A month ago she’d have turned him down without a moment’s hesitation. Now it wasn’t so simple. And it wasn’t just that she felt sorry for the Draco she knew today. She was curious. What would it be like? What sort of life would she lead? With teaching she could see exactly what lay ahead, and that had suited Hermione down to the ground. But now, with the sudden prospect of a little intrigue, she found herself unexpectedly excited. Besides, looked at dispassionately, it made sense. She really could supply something Malfoy lacked. Be his ‘conscience’.</p>
+<p>‘He’s really not as bad as you think,’ Harry ventured.</p>
+<p>‘You’re in favour?’ Hermione said in surprise.</p>
+<p>Harry shrugged.</p>
+<p>‘I won’t worry about him if you’re there.’</p>
+<p>‘You’re both mad!’ Ginny broke in. ‘First of all, let’s remember who Draco Malfoy is.’ She gave them both a stern look. Neither face showed any sign of repentance, so she went on. ‘Secondly, it’s downright dangerous! And we don’t have to look far for an example.’</p>
+<p>Hermione lowered her eyes. Ginny was right.</p>
+<p>‘Perhaps I could just consult…’</p>
+<p>‘You’ve made up your mind already!’ Ginny gasped.</p>
+<p>And in that instant Hermione realised she really had made up her mind. She’d simply been casting about for arguments and excuses to make it look as though she had to do it when the truth was she wanted to. Her heart felt suddenly light and she smiled.</p>
+<p>‘You’re right, Ginny. I have made up my mind.’ Hermione’s smile grew broader. ‘And I’ve just realised exactly when I made it up.’ She was laughing now.</p>
+<p>Harry and Ginny exchanged worried glances.</p>
+<p>‘And when was that?’ Ginny played along.</p>
+<p>‘When he said I could use the library at the Manor.’</p>
+<p>* * *</p>
+<p>That same evening Hermione sent Malfoy an owl to say they needed to talk. Exactly seven minutes later her fireplace cleared its throat delicately and enquired in Draco’s voice whether he might come through.</p>
+<p>At her assent Malfoy himself appeared in the grate. In three days he’d managed to grow quite drawn and grey about the face. When Draco offered Hermione a partnership in the agency he’d expected a flat refusal on the spot. Instead she’d asked for time to think and Draco had learnt something new about himself. Apparently he hated waiting. He’d left the Auror Office bursting with energy, itching to get to work. He was almost sorry he’d asked Hermione. In the sense that perhaps he ought to have set up the agency first and invited Granger to join him once it was up and running. As it was he had to sit on his hands and wait for her answer, which in his gloomier moments he was certain would be no. He’d promised her an equal say in everything and had no wish to go back on his word if by some miracle she said yes.</p>
+<p>So he arrived at Hermione’s thoroughly irritable and wound up. Draco expected a refusal and he was angry with Hermione for taking so bloody long about it.</p>
+<p>‘Malfoy.’</p>
+<p>‘Granger.’</p>
+<p>‘I have two conditions,’ Hermione began without preamble. ‘First, I’ve found us an office. A loft just round the corner here in Hogsmeade. There’s a café downstairs.’</p>
+<p>‘Second?’</p>
+<p>‘You’ll take Lizzie Gerald on as secretary and pay her a decent salary.’</p>
+<p>‘That’s all?’ Malfoy raised an astonished eyebrow.</p>
+<p>‘Erm… Yes…’ Hermione said uncertainly. She’d been expecting to have to bargain over every point, singing the praises of her proposals and offering concessions in return.</p>
+<p>‘Done,’ Draco said simply.</p>
+<p>Hermione was taken aback.</p>
+<p>‘Well, all right then,’ she said tentatively. It had all been much too quick and easy. ‘What now? When do we start?’</p>
+<p>‘Tomorrow, unless you’ve got other plans. I’ll sort things out with the landlord. You get hold of your protégée.’</p>
+<p>* * *</p>
+<p>Lizzie Gerald was very surprised to hear out of the blue from one of last year’s teachers. On Thursday morning she stepped out of the fireplace at sixteen Main Street, Hogsmeade, and took the stairs up to the loft. Lizzie was seventeen, a slender girl with light brown hair and large brown eyes.</p>
+<p>Waiting for her in the big empty room were Miss Granger and a handsome young man whom Miss Granger introduced as Draco Malfoy. The surname rang a faint bell. The young man explained that these were to be the offices of a detective agency and they needed someone bright to greet clients, keep the files in order and run the odd errand. When he told Lizzie what she’d be earning she could barely contain her delight. It was several times what she’d make waiting tables or delivering messages, the only jobs she’d been offered so far.</p>
+<p>Draco too was quite pleased with the prospective employee. Lizzie was pretty, quick on the uptake and inspired confidence. He considered these ideal qualities in a detective agency secretary.</p>
+<p>For Lizzie the wonders didn’t end there. Once she’d accepted the job, the three of them went shopping for furniture. Lizzie got to pick out her own desk, chair and cupboards for books, papers and files. By the end she’d quite lost her shyness and was having as much say as Draco and Hermione in the choice of the rest of the furniture.</p>
+<p>At the end of that long, astonishing day, before going home, Lizzie surveyed her new workplace. The empty attic had changed beyond recognition. To get to PROTEGO MAXIMA you took the stairs up from the ground floor of Awesome café. At the top a sign on the door gave the name of the agency and its opening hours (Monday to Friday, 9 am to 8 pm, weekends by appointment).</p>
+<p>The door opened onto a spacious room full of light. On the right a huge half-moon window reached to the ceiling, flanked by two smaller windows of the same shape. The view was glorious. A field, woods to the right, the Black Lake and the tips of the towers of Hogwarts. To the left of the entrance stood tall open-backed bookshelves (Hermione had really gone to town there), dividing the loft into sections. Lizzie’s desk faced the door so she could see and greet people as they came in. Two comfortable visitors’ chairs stood in front of it. There were also couches for anyone waiting, to the left of the door and on the right by the window.</p>
+<p>Draco and Hermione had argued at length over the necessity of these last items. Draco doubted they’d ever have a queue. Hermione insisted on providing for the comfort of their visitors, arguing that someone might suddenly feel faint and then they’d have somewhere to lay them down. It was hard to argue with foresight like that, and the office acquired several upholstered benches.</p>
+<p>Through the bookshelves, further into the room, you came in sight of the fireplace. In front of it lay a fluffy rug made from the hide of some enormous creature, with a soft leather sofa, several pouffes and a coffee table. Two substantial desks faced each other across the room. Hermione’s on the right, Draco’s on the left. Behind Draco another window took up half the wall. Behind Hermione a corridor led to a few small back rooms. A kitchenette, a loo, an alchemy lab and a private office for confidential discussions. So far they’d fitted out the kitchen and loo and bought a sumptuous leather sofa for the private office, deciding to do the rest as the need arose. A sign on the office door read DIRECTOR, with no name attached. The idea was that either Draco or Hermione could fill the role as circumstances required. Essentially the room was somewhere to talk without fear of being overheard, or to take visitors who insisted on speaking to ‘someone in charge’.</p>
+<p>Lizzie ran a fond fingertip over her new desk, looked out of the window to admire the Black Lake, picked up her handbag and set off home humming a cheerful little tune.</p></div><h2 id="g2">Chapter 2</h2><div class="txt"><p>All Thursday and Friday Hermione and Draco called in favours from their many friends and contacts and gave interviews to the press. The idea was to let the public know about the launch of an agency that would ‘approach your problem with reverence and respect and bring it to a professional resolution’. The press, as usual, had its own angle. The headlines were about anything and everything except the agency. ‘Draco Malfoy and Hermione Granger — From Hate to Love’ (Spell), ‘Draco Malfoy, London’s Most Eligible Bachelor, Turns Professional in His Search for Girlfriends’ (Witch Weekly), ‘Tolerance of Ex-Death Eaters — Have We Gone Too Far?’ (Which Wizard).</p>
+<p>Hermione fretted over every article. Draco was openly delighted. Poor Lizzie could barely keep up with the owls laying siege to the windowsill. They’d certainly caused a stir. Public opinion was sharply divided, with letters ranging from congratulations and good wishes to threats and outright curses.</p>
+<p>And on Monday morning their first clients finally arrived. Two ladies, one of very advanced years, the other a fairly young woman tenderly guiding her frail companion. They introduced themselves to Lizzie and said they wished to engage PROTEGO MAXIMA on a matter of the utmost importance. The elderly lady, Mrs Godelina Green, wished to speak to Hermione Granger in person and to her alone.</p>
+<p>Mrs Green, it turned out, had spent many years selectively breeding flufflings. In more than half a century of work Godelina Green had achieved astonishing results that no one else could match. She’d been written up in any number of respected specialist publications and for years her flufflings had carried off prizes at magical pet shows in the Tiny and Adorable Life Forms class. People queued up to pay fabulous sums for the offspring of her little darlings.</p>
+<p>But recently this idyll had been shattered. It was as if someone had switched her flufflings. Overnight the sweet, fluffy, well-mannered creatures had turned savage and furious. They even bit! Mrs Green was quite certain someone had done this out of malice. Close to tears, she begged Hermione to take the case and help her.</p>
+<p>Hermione was deeply touched. She took Mrs Green’s story very much to heart. Godelina Green was a hundred and thirty-two years old, and whatever was really going on with her pets, the old lady was terribly distressed.</p>
+<p>Draco, meanwhile, stood to one side taking no part in the conversation but listening intently and rolling his eyes at frequent intervals. At the mention of flufflings he’d begun to suspect a practical joke of the sort Zabini or Nott might play. But he caught a warning look from Hermione and kept his observations to himself.</p>
+<p>Hermione agreed to take the case and they arranged for the detectives to call at Mrs Green’s house later that day. Once the ladies had gone, Lizzie stood shifting impatiently from foot to foot, waiting for orders. With only the vaguest idea how to start an investigation, Hermione told Lizzie to dig up everything she could on flufflings, pet shows and Godelina Green. When the girl had hurried off, fired with enthusiasm for her important mission, Draco enquired,</p>
+<p>‘Flufflings? Granger, are you serious? Our first case is a bunch of flufflings gone round the bend?’</p>
+<p>Hermione squared up to him.</p>
+<p>‘Yes, Malfoy! Flufflings. And if a first-year came in here and asked me to find his missing trainers I’d take that on too.’</p>
+<p>‘I had a slightly different picture of private investigation in mind,’ Draco remarked. Their first client was a far cry from anything he’d imagined, but the whole thing was so absurd, so funny, that he was more amused than annoyed.</p>
+<p>‘So did I,’ Hermione admitted. ‘But the principle’s right. We’re here to help people in situations they can’t handle on their own. If it turns out those flufflings have stuffed themselves with jimsonweed or Mrs Green’s forgotten to take her Calming Draught, who cares? If we can help, we should. It’s what we’re paid for, after all!’</p>
+<p>On this stirring note Hermione fell silent. She studied Draco’s face, trying to gauge his response. Drawing breath, she went on in a brisker tone.</p>
+<p>‘Why don’t you tell me how we go about it?’ Hermione smiled expectantly at Draco.</p>
+<p>‘Well, you’ve made the right start. Gathering information. At Mrs Green’s we’ll examine the animals, their quarters, the house itself, the garden and the surrounding grounds. Take samples of water and feed for analysis. Interview the household and the neighbours. We’ll be looking for signs of outside interference with the animals or something to account for their owner’s anxiety.’</p>
+<p>At the appointed hour, leaving Lizzie in charge, they set off for the home of Mrs Godelina Green.</p>
+<p>* * *</p>
+<p>Mrs Green’s neat white cottage stood right on the bank of the Medway in Rochester, a little way out of London. Muggles lived here alongside wizards, so they couldn’t just Apparate in the middle of the street. For some reason the cottage fireplace was closed to the Floo Network. They had to use the nearest available grate, at a cosy little second-hand bookshop called The Medway Catch. Both in the shop and out on the high street everything breathed the languor of a seaside holiday. So close to the great city, yet life here moved to an entirely different rhythm. Fluffy Kneazles basked on broad stone walls patched here and there with moss. A hazy sun, barely breaking through lacy layers of low cloud or perhaps mist that reached all the way to heaven, steeped the late morning in soft light. In autumn the sun never climbed overhead but traced a low arc, bathing everything in that warm light of the much-talked-of ‘golden hour’, only here it lasted all day. Where the leaves had begun to turn yellow, red and deep crimson they seemed lit from within, glowing with a still, bright warmth.</p>
+<p>They walked down the little high street reading the signs over the shops. In the air hung that unmistakable scent of towns by the water. Iodine, salt and a quiet, measured life.</p>
+<p>When they found the cottage, Mrs Green’s companion, Miss Anna Ray, was waiting for them. A youthful-looking woman, tall, trim and dark-haired, in a severe dark dress. She reminded Malfoy of the German governess who’d taught him when he was five or so. He hadn’t spoken to Miss Ray at the office. In Mrs Green’s presence she’d maintained a respectful silence. But watching her face as Godelina told her story, Malfoy had seen that Anna felt strongly about the matter under discussion. Quite what she felt remained unclear.</p>
+<p>‘Miss Ray, this is my partner, Mr Malfoy,’ Hermione introduced Draco.</p>
+<p>‘Please, just call me Anna,’ she said shyly.</p>
+<p>‘Of course, Anna. Could you give us your account of what happened?’</p>
+<p>‘Certainly. Shall we go inside? We’ll be more comfortable there. Mrs Green’s gone to lie down so we shan’t disturb anyone.’</p>
+<p>They crossed a pretty terrace furnished with wicker chairs and tables, passed through the hall into a conservatory with picture windows and out into the garden proper. Outside, ornamental maples and mimosas blazed scarlet, a striking contrast to the lush green of the broad-leaved shrubs crowding the conservatory. Draco and Hermione sat down on a little sofa. Anna took the armchair opposite. A pretty young house-elf brought the visitors coffee.</p>
+<p>Anna explained that she’d been with Mrs Green for about seven years. Mrs Green had found her through an agency when she needed nursing after a heart attack. At first Anna came in by the day, but in time she became Godelina’s secretary and companion and helped with the animals too. Five years ago, at her employer’s invitation, she’d moved into the cottage. She now had the whole left wing to herself, with its own front door and fireplace, so she was free to lead her own life. Three house-elves, a couple and their daughter, saw to the housekeeping, leaving Anna free to devote her time to Godelina and the flufflings. Miss Ray had grown so fond of the little creatures she’d even started sitting in on Magizoology lectures at the Academy. She confessed she’d come to love the old lady like her own grandmother and was desperately worried about her.</p>
+<p>Godelina Thomas was French by birth. Her mother had died in childbirth and the headstrong girl couldn’t get on with her stepmother. At sixteen she’d run away from France to join a penfriend in London. She was lucky. Eighteen-year-old Benjamin Green turned out to be a decent young man. They fell in love and married, but for a long time they couldn’t have children. Eventually two came along in quick succession, a boy and a girl. Godelina had the misfortune to bury both her children and her husband. Her son was killed at twenty in Grindelwald’s day, her daughter and son-in-law in the first war against Voldemort. Perhaps that explained Mrs Green’s fascination with Hermione, who’d helped defeat the Dark Lord. Godelina had also said Hermione reminded her of her youth. Mr Green died of natural causes some twenty years ago at a very respectable age.</p>
+<p>Mrs Green’s only surviving relative was her grandson Danny, her daughter’s boy. They weren’t on speaking terms. His grandparents had brought him up after his parents died. In his final year at the Academy of Magic Danny had met a woman and fallen in love. She was older than he was and in Godelina’s opinion entirely unsuitable. But Danny wouldn’t listen and ran away with the woman in defiance of his grandmother. Godelina couldn’t forgive her grandson’s betrayal. She’d taken it terribly hard. Perhaps that was what brought on the heart attack. Though usually only too happy to reminisce, she went to great lengths to avoid the subject.</p>
+<p>Apparently the woman did eventually cheat Danny and leave him, but grandson and grandmother alike were too proud to ask each other’s forgiveness. Neither would make the first move. Godelina had even cut her grandson out of her will, leaving everything to the Fluffling Protection Trust (FPT), which was to look after her pets when she died.</p>
+<p>Coming at last to the purpose of the detectives’ visit, Anna suggested they go and see the animals. The right wing had been converted into specially equipped quarters for the flufflings. Anna currently had ten in her care. She explained that when the flufflings began behaving strangely they’d consulted the local magical veterinary clinic. The vet prescribed a medicine with a sedative effect and a special diet. On the medicine the creatures did nothing but sleep, so to show the visitors exactly what was wrong with their behaviour Anna had put one in a carrier by himself and withheld his morning dose.</p>
+<p>They were still some distance from the little room where the carrier stood when Hermione and Draco heard a dreadful scraping and clattering. A tiny ball of fluff was going berserk inside the carrier. He sank his minute teeth into the metal grille and tore round the cage, crashing into the sides. All the while he squealed at the top of his lungs, making his displeasure at being locked up abundantly clear.</p>
+<p>Anna said that when all ten behaved like this it was very hard to manage them. Most extraordinary of all, the flufflings could now fly! At first she and Godelina thought they’d been at the hovergrass, but when the effect persisted for several days they had to abandon that theory.</p>
+<p>As Draco and Hermione watched, Anna gave the little fellow his medicine in the form of a treat, which he pounced on greedily. Within minutes the fluffling was snuffling sweetly in his sleep and Anna carried him back to join the others in the main enclosure.</p>
+<p>Godelina Green’s flufflings really were extraordinarily beautiful. A pretty species to begin with, but these were quite exceptionally endearing. Their fur, more like down really, was so silky that even Draco had trouble resisting the urge to stroke one. All ten flufflings were different. Five breeding pairs, with coats of different colours, lengths and textures. Neither Draco nor Hermione had ever seen creatures quite like them. They bore about as much resemblance to ordinary flufflings as a peacock to a pigeon. Clearly envy couldn’t be ruled out as a motive.</p>
+<p>Anna explained that the breeding process was extremely complex and only Godelina knew it in full. Many had tried to get her to divulge her methods but she’d stubbornly refused them all. The distinctive traits came through in the first generation, but subsequent generations failed to inherit them and the young were perfectly ordinary, run-of-the-mill flufflings.</p>
+<p>Normally the flufflings had the run of the house. It was only for outings in the garden that a spacious enclosure had been built. That day was like any other. The flufflings had been put out in the garden enclosure to bask in a rare spell of autumn sunshine. A little later Anna heard a dreadful racket and squealing. Terrified that a wild Kneazle or some other beast had got into the enclosure and attacked the flufflings, she ran out into the garden. There was no other creature in sight, but the flufflings were flying round the enclosure shrieking fit to burst. Anna rushed to fetch Mrs Green, who was equally at a loss to explain what could have brought about such a change in her pets. So they called in Mr Craig Roberts, a magical vet with a practice nearby. Mr Roberts failed to show the concern the situation warranted, dismissed Mrs Green’s suspicions that someone had poisoned the flufflings and prescribed a sedative and special feed. He suggested the creatures might have a congenital tendency to hysteria. After all, who knew what Mrs Green did to them to achieve such brilliant results?</p>
+<p>Anna showed the detectives round the house and garden and let them see the feed and medicine. Draco took several samples for testing. Hermione checked the house and garden for spells or magical objects but found nothing obvious. Mrs Green was still resting and they decided to leave her in peace and speak to her another time.</p>
+<p>Anna told them sadly that the annual Magical Pet Show was this weekend and it looked as though they’d have to miss it. As they were leaving, Miss Ray begged them to take the matter seriously. She knew perfectly well how it all sounded, but there really was something fishy going on and Mrs Green was fading away before her eyes. They’d gone to the Auror Office and been laughed at. Even the vet had implied Godelina had only herself to blame.</p>
+<p>* * *</p>
+<p>‘So what do you think?’</p>
+<p>They’d stopped for a late lunch at a little restaurant with a fish on the sign and a view over the bay. Hermione looked expectantly at Malfoy, who was studying the rather limited menu with interest.</p>
+<p>‘I’m thinking… Knyter or Hambledon…’</p>
+<p>‘Malfoy!’</p>
+<p>Draco grinned and put down the wine list.</p>
+<p>‘I think there’s something in it.’ Hermione smiled triumphantly. Draco spread his hands in acknowledgement. ‘Flufflings don’t fly. There’s magic involved here, which means somebody wanted it to happen.’</p>
+<p>‘So what now?’</p>
+<p>‘We need to analyse the samples of water, feed and medicine I collected. And we haven’t got a lab at the office yet. We’ll have to get Lizzie to order what we need. She’s good, by the way.’</p>
+<p>‘You can tell after three days?’</p>
+<p>‘Well, she doesn’t annoy me. I can usually tell pretty quickly whether someone annoys me.’</p>
+<p>‘Do put that in her reference. “Annoyance-free.”’</p>
+<p>Their soup of the day arrived with a basket of multicoloured rolls.</p>
+<p>Draco tasted the soup, pulled a face, added salt and swallowed a couple of spoonfuls without any discernible pleasure. Hermione, who lived alone and of course had no servants, tucked in with a splendid appetite. Her diet consisted largely of ready meals and assorted snacks. She ate properly on Wednesdays and Fridays when she taught at Hogwarts. So a simple but rich and fragrant soup made with fresh fish was her idea of an excellent lunch.</p>
+<p>Draco watched her with a wry smile.</p>
+<p>‘We need to speak to the grandson, this Danny. And to Godelina herself. Check the details of the will. And go to this show on Saturday.’</p>
+<p>‘I’m at Hogwarts till noon on Wednesdays and Fridays. McGonagall’s let me come back from sick leave.’</p>
+<p>‘Right, I’ll bear that in mind. Get Lizzie to set up a meeting with Mr Danny Green.’</p>
+<p>Their main course arrived, fried fish, the catch of the day. The portions were enormous and Hermione, having managed barely a third of hers, leaned back in her chair with a contented sigh. Draco idly contemplated his untouched plate.</p>
+<p>Outside the restaurant they parted ways. Hermione went back to the office to give Lizzie her instructions and look through the material she’d dug up. Malfoy headed straight for the Manor, where he had some alchemical equipment.</p>
+<p>The first day of the first investigation undertaken by the PROTEGO MAXIMA detective agency was drawing to a close.</p></div><h2 id="g3">Chapter 3</h2><div class="txt"><p>Lizzie arranged for them to meet Danny at lunchtime the following day. Danny worked at the International Wizarding Patent Office, licensing new spells. He was very surprised at the girl’s request that he meet the detectives his grandmother had hired, but promised to come.</p>
+<p>In the morning they all met at the office. Lizzie had spent the evening looking up flufflings and now proudly handed Hermione the fruits of her latest research. Malfoy looked distinctly puzzled. He’d examined the samples of feed and medicine carefully and found them very odd indeed.</p>
+<p>‘I even went to a pet shop and bought every standard small-animal feed and sedative they had. None of them had anything like this composition,’ he said thoughtfully. ‘What’s particularly odd is I found traces of bicorn horn in both. That’s a rare and expensive ingredient.’</p>
+<p>‘Do you think Dr Roberts has been putting something in the animals’ food?’ Hermione asked.</p>
+<p>‘I don’t know,’ Malfoy replied. ‘But I think we ought to talk to him. Lizzie, make us an appointment for today.’</p>
+<p>Lizzie nodded and made a note in a little pad. Consulting her previous entries, she reported that the editor of Wizarding World News had been in touch. He wanted to interview Mr Malfoy and Miss Granger about their first investigation together. He’d also asked to do a photo shoot at the office.</p>
+<p>‘Bit premature, I think,’ Malfoy muttered without enthusiasm. He remembered the recent articles and had no intention of handing the press fresh material to make a laughing stock of his name.</p>
+<p>‘I agree with Malfoy. Lizzie, tell the editor we’ll give him an interview, but only once we’ve wrapped up this case. We’ll be in touch.’</p>
+<p>* * *</p>
+<p>At lunchtime they met Mr Danny Green at a little restaurant near his work on the outskirts of London. Danny Green was a rather unkempt young man. You could tell he had no woman about the place to look after him.</p>
+<p>‘Has something happened to my grandmother?’ Danny asked anxiously. His concern looked perfectly genuine.</p>
+<p>‘She’s been getting on in years for quite some time,’ Malfoy said, ‘and she needs care and attention. So far, though, nothing serious has happened.’</p>
+<p>‘Then why are we here?’</p>
+<p>‘Mrs Green thinks someone’s poisoned her pets,’ Hermione put in. ‘She thinks it might have been done out of envy. Or someone might be trying to upset her, put a strain on her nerves.’ She gave Danny a significant look.</p>
+<p>‘If you think it was me,’ he protested irritably, ‘I’m afraid I’ll have to disappoint you. I’ve no reason to do it. For one thing I love my grandmother, and for another you can rule out financial gain straight away. She cut me out of her will years ago.’</p>
+<p>‘If you love your grandmother, why don’t you speak to her?’ Hermione asked.</p>
+<p>‘She’s a very difficult woman.’ Danny sighed.</p>
+<p>‘But she’s not getting any younger, Mr Green. You must realise these could be her last days,’ Hermione said earnestly.</p>
+<p>‘I know all that,’ Mr Green said. ‘But I’m afraid if I try to make it up with her she’ll turn me away. And then I really won’t have anyone left.’</p>
+<p>‘What can you tell us about Mrs Green’s enemies?’ Draco asked, changing the subject.</p>
+<p>‘Well, as far back as I can remember her pets have always stirred up strong feelings.’ Danny frowned in recollection. ‘Lots of people wanted to know her breeding secret. They tried to buy it, tried to worm their way into her confidence. A couple even broke into the house. But she always said it had to stay in the family.’ He gave a sad little smile. ‘She wanted me to take it up. To study Magizoology. Said I was the only person she’d ever tell. But I was young and I couldn’t have cared less. I wanted to play Quidditch. Then I fell in love and everything went wrong.’</p>
+<p>‘Is there anyone in particular you suspect of wishing your grandmother harm?’</p>
+<p>‘As far as I know Gran’s left her entire fortune, and it’s quite a fortune, to some trust or other to look after the flufflings. Perhaps you should talk to whoever runs it? I did hear something about her companion too. I believe she’s left her something, but I’m not sure.’</p>
+<p>Danny assured them he cared very much what happened to his grandmother, said they could count on his help if they needed it and asked to be kept informed. Then he went back to work. Hermione and Draco stayed on at the restaurant. Hermione ordered coffee.</p>
+<p>‘I thought he seemed sweet and quite sincere,’ she said. ‘It’s silly of him to be out of touch with Godelina, of course, but perhaps she’s rather domineering and her disapproval still weighs on him.’</p>
+<p>‘Or he thinks he really did betray her and he’s ashamed.’</p>
+<p>‘Either way, I believe he has no motive and nothing to do with it.’</p>
+<p>‘Being left out of the will doesn’t mean a thing. It might be the breeding method he’s after,’ Malfoy said. ‘Perhaps Danny wants to give his grandmother a fright. Get her all worked up and then turn up to make his peace. And wheedle the secret out of her.’</p>
+<p>‘Well, I suppose it’s possible,’ Hermione conceded doubtfully, ‘but it seems awfully complicated. Besides, if things start going that way we’ll see soon enough.’ She smiled and sipped her coffee.</p>
+<p>‘Granger, I can’t believe my eyes. You’re not putting away a small mountain of food!’ Malfoy grinned.</p>
+<p>Hermione pulled a face.</p>
+<p>‘Mum came round yesterday and brought me enough home cooking to last a couple of years.’ She smiled warmly. ‘So I’m eating like a civilised human being now.’</p>
+<p>* * *</p>
+<p>Towards evening they set off for Dr Craig Roberts’s clinic, Parum Bestia. A short walk from Mrs Green’s cottage, the clinic occupied the whole of a small detached house. The street door opened into a hall where a nurse was on duty behind a counter. Benches lined the walls for waiting owners and their pets. Several doors led off the hall to the operating theatre, consulting room, laboratory, dispensary and Mr Roberts’s office. The vet was most surprised to hear Mrs Green had hired private detectives. Nevertheless he was brisk and friendly and readily agreed to speak to them.</p>
+<p>‘I think the creatures got into something nasty and that’s why they’re behaving like this,’ he began. ‘Though nobody knows how Mrs Green achieves those results, so I can’t be sure of anything. They may have some innate predisposition.’</p>
+<p>‘But then why did they all start behaving strangely at precisely the same time?’ Hermione asked.</p>
+<p>‘Yes, that’s odd, but any number of factors could have affected them. Anything from their food or water to a change in the weather or their daily routine,’ the doctor said.</p>
+<p>‘What treatment did you prescribe?’ Malfoy asked.</p>
+<p>‘A sedative and a special light diet. The sort of feed we prescribe for animals recovering from stress, prolonged illness or surgery.’</p>
+<p>‘Are these standard medicines and feed?’ Draco asked. ‘Could I buy them at any dispensary?’</p>
+<p>Mr Roberts gave the young man a searching look.</p>
+<p>‘No, I make up many of my medicines myself.’ He glanced proudly at Hermione and gestured towards the next door. ‘I dabble in alchemy. Do a bit of research, publish papers, go to conferences. I have a dispensary here where alongside the commercial preparations I sell remedies of my own invention and manufacture. Give me a moment, please.’ The doctor began rummaging through his notes.</p>
+<p>Eventually he fished a scrap of parchment out of the chaos on his desk, read it and said,</p>
+<p>‘Yes, indeed. For Mrs Green’s pets I prescribed my own Sweetdream and a feed called Diet Number Three, also my own. Both available here at the dispensary.’</p>
+<p>‘How do you account for the flufflings taking flight? We’ve been through all the available literature and there’s no mention of any such phenomenon.’</p>
+<p>‘Oh! Miss Ray’s a young lady with a lively imagination. She must have mistaken the animals darting wildly about the cage for flight. I saw nothing of the kind when I visited my patients.’</p>
+<p>‘Doctor, could you tell us,’ Hermione asked, ‘was there any sign the animals had been poisoned or someone had done something to them?’</p>
+<p>‘Well, I saw no evidence of it, but of course one can’t rule it out.’</p>
+<p>‘And what motives might someone have?’</p>
+<p>‘Rumour has it Godelina will leave quite a handsome estate.’</p>
+<p>‘But she’s leaving everything to the Trust,’ Draco put in.</p>
+<p>‘I hear,’ the vet confided in a conspiratorial whisper, ‘she’s changed her will several times already and in the latest version I believe she divides everything between her grandson and her companion.’</p>
+<p>‘Who told you that?’</p>
+<p>‘I play bridge on Fridays with our local solicitor and after a glass or two of Firewhisky he gets very chatty.’ Dr Roberts chuckled.</p>
+<p>Draco and Hermione exchanged glances.</p>
+<p>‘And what about her little animals? Mrs Green thinks someone’s after her breeding secret,’ Hermione said.</p>
+<p>‘Well, I doubt her methods are all that hard to fathom. I’m afraid it’s a case of amateurs having a go, hence the talk of a process so complicated nobody could ever reproduce it. I think any competent specialist, myself for instance, could equal or improve on her results. If I felt so inclined!’ the doctor concluded with a lopsided smirk.</p>
+<p>Hermione and Draco thanked Dr Roberts for his time and returned to the office firmly resolved to speak to Mrs Green at the earliest opportunity.</p>
+<p>* * *</p>
+<p>Godelina was still feeling poorly and agreed only to a short conversation strictly to the point. Draco’s chief concern was the current disposition of Mrs Green’s estate. She told them she had indeed altered her will several times in the heat of the moment. At one time Danny had been her sole heir, but when he ran away she’d changed her will in a fit of anger, leaving everything to the Fluffling Protection Trust. Then Anna came into her life and Godelina grew very fond of her companion. She was touched by the girl’s sincerity and recognised in her a genuine interest in Magizoology. So Mrs Green changed her will again, this time leaving some of her assets to Miss Ray. In recent months Godelina had been thinking more and more about death. She’d come to see how little her grievances against her grandson really mattered. But she couldn’t bring herself to make the first move for fear of rejection. She was afraid Danny wouldn’t forgive her for trying to interfere in his life. She loved him, though. He was her grandson. She wanted him to be happy. So recently she’d changed her will again. Danny would now receive seventy per cent of her estate, Anna twenty and the FPT ten.</p>
+<p>As for her breeding secrets, Mrs Green said she could hardly remember the details herself any more and that Anna or Danny would carry on her life’s work now.</p></div><h2 id="g4">Chapter 4</h2><div class="txt"><p>At ten o’clock sharp on Saturday morning Hermione, Draco, Lizzie and her little brother and sister Apparated onto a lawn in the middle of Regent’s Park, London. The ‘wonderful’ idea of bringing Lizzie and the children along (and Draco insisted on the quotation marks) was, naturally, Hermione’s. Draco was distinctly uncomfortable in the role of head of this peculiar little family and turned away whenever he caught a curious glance from a passer-by. At the first opportunity he beat a retreat in search of Anna or the show organisers. He had some questions for them. Hermione, utterly charmed by Lizzie’s little sister Ellie, scarcely seemed to notice. Logan was the very opposite of his lively twin, a shy, thoughtful boy with intelligent eyes who never let go of his elder sister’s hand. The Gerald twins had started at Hogwarts that year. To nobody’s surprise Ellie, an inquisitive little busybody, had gone to Gryffindor and quiet, well-read Logan to Ravenclaw. Hermione had arranged with the school for the children to have half a day out with their sister. Lizzie was overjoyed, forever tidying her sister’s hair and clothes and holding tight to her brother’s hand. Ellie was bouncing round in circles in transports of delight at having a Hogwarts professor come to the show with them.</p>
+<p>The show took up most of the park. An Insignificance Charm covered the entire site and today, for reasons quite mysterious to themselves, Muggles were giving the place a wide berth. Right in the middle stood a large board with a detailed map showing where each section was, where to find each species and the times of the competitions and entertainments. Occasionally the lettering or illustrations got bored with hanging about on the board and crawled off, flew away or tried to hide behind one another. Then the steward in charge of the board and answering visitors’ questions had to chase after them and put them back.</p>
+<p>The main avenue leading to the various sections was lined with stalls selling sweets, souvenirs and all manner of entertaining magical odds and ends. You could buy coloured clouds of candyfloss that floated along behind you, or miniature replicas of the animals on strings. They flew after you all day and out of the window in the evening, and nobody knew what became of them after that. Today a genie was selling the little animals. He was a young wizard in a turban, enchanted so that his skin was blue all over and in place of legs he had a swirling haze of blue-grey smoke.</p>
+<p>The show was divided into sections by type of animal, size or use. In the extra-large section, for instance, there were dragons, a pearly whale with a flowing veil of a tail in a huge transparent pool, a pair of Graphorns and even a Manticore in a stout cage. In the farm animals section you could see beautiful cows of various sizes whose milk came ready-flavoured. Everything from the classic chocolate, strawberry and vanilla to such outlandish flavours as herring and cucumber. It tasted of whatever you fed the cow. There were also sheep with exceptionally soft, silky wool. And what colours they came in! Checks, polka dots, extraordinary hues, some even patterned with little carrots and stars. A skilled wizard breeder could shear a scarf, a pair of socks or a jumper straight off one of those sheep.</p>
+<p>For some reason winged creatures rated an entire section to themselves in a separate pavilion. To get there you had to take to the air in a delicate filigree chair drawn by winged fairies of every colour. Fwoopers, Occamies, Chatterwings, Augureys and even a phoenix fluttered about the pavilion in a glorious riot of colour. Off to one side Thestrals, Hippogriffs and snow-white winged horses grazed on the treetops from above.</p>
+<p>For obvious reasons Mrs Green’s flufflings weren’t competing this year. Godelina herself had also decided to stay away to spare herself the upset, but Anna should be here somewhere.</p>
+<p>Hermione headed with Lizzie and the twins for a marquee marked ‘Tiny and Adorable Life Forms’. On the way she bought the children some flying candyfloss, which they were happily munching. Inside the marquee cages of all sizes were stacked one on top of another up the full four yards of one wall. In each cage adorable little creatures, most of them fluffy, sat or slept or played the fool. Some had scales, every scale shimmering with all the colours of the rainbow. A few of the flufflings, surprisingly, had feathers. They fluffed them up at such funny angles they looked like little balls.</p>
+<p>On the far side of the cages witches and wizards in the official robes of the judging panel paced importantly up and down, awarding marks on several counts.</p>
+<p>Suddenly Ellie, liberally smeared with turquoise-green candyfloss, stopped to pull up a frilly sock that had slipped down. She handed her airborne sweet to Hermione and squatted down. The rest of the party stopped to wait. Lizzie was telling her brother something with great animation and much waving of hands. Hermione was looking about her. Just then a little fluffling, drawn presumably by the smell of candyfloss, came swooping down from a cage overhead. He skimmed over Hermione, tore off a morsel of the treat with his tiny teeth and landed on her shoulder. Lizzie gave a loud cry of surprise and threw up her hands. Thoroughly frightened, the fluffling dived with his prize under the collar of Hermione’s robes. She’d collected the children from school that morning and was wearing the regulation robes of a Hogwarts teacher. The fluffling began to make his way to what he considered a safe, secluded spot. Her armpit. Hermione was laughing far too hard from the tickling to concentrate on how to get him out. The one thing she was quite clear about was that the creature was very small and fragile and she’d have to be extremely careful fishing him out. The children were howling with laughter. Lizzie stood rooted to the spot, at a loss what to do.</p>
+<p>Malfoy came to the rescue. He’d been on his way over and seen the fluffling dive at Hermione. Draco too found it extremely funny, but kept a clear head. With a flick of his wand he slit Hermione’s robes neatly open with a Severing Charm. As the garment began to fall Draco suddenly remembered that some wizards wore nothing under their robes. Thank Merlin, Hermione had on jeans and a light, close-fitting vest. Unfortunately, since the fluffling had gone into hiding with a mouthful of candyfloss, Hermione’s vest and shoulder were now smeared all over with bright green sticky sugar.</p>
+<p>Deprived of the shelter of the robes, the fluffling took even greater fright and leapt onto Malfoy, seeking refuge in his hair. The little animal set to work burrowing as deep into it as he could. His owner and a show official were already hurrying over. Hermione looked down at herself and her robes, then up at the fluffling on the head of a long-suffering Malfoy and burst out laughing. The children joined in and after a while even Lizzie recovered enough to venture a smile. By the time the owner arrived Malfoy was grinding his teeth, barely holding his temper. The wizard retrieved his pet from Draco’s head and spent a long time stroking him and mumbling apologies. Then he and the official went off to check the Locking Charms on the cage the creature had escaped from.</p>
+<p>‘Malfoy, you saved me!’ Hermione said.</p>
+<p>‘Again,’ Malfoy added.</p>
+<p>‘Only it’s a shame my robes are ruined beyond repair.’</p>
+<p>They tried Reparo but it didn’t work. Muttering a cleaning spell under his breath, Malfoy ran his wand over Hermione’s shoulder, neck and chest. At some point the intimacy of the moment struck her and she blushed scarlet, though she said nothing. Draco noticed and smiled inwardly. Nothing of the sort had so much as crossed his mind. And the very instant he thought it he began to notice the tiny goosebumps rising on the translucent alabaster point of Hermione’s shoulder, how high her small breasts rose with each deep breath, snug in her bra and vest, how the faint outlines of her nipples were beginning to show through the fabric, presumably from the cold. Swallowing the lump in his throat, Malfoy hurried to finish.</p>
+<p>Lizzie meanwhile was busy with the children, trying to get the coloured stains off their faces and clothes too.</p>
+<p>Hermione soon felt the cold in just her vest. For all the sunshine it was a chilly September day. At the souvenir shop they had to buy her a quilted robe covered in Fwooper feathers and multicoloured tassels, modelled on traditional African dress. To Hermione’s great regret there was nothing less extravagant on sale that would keep her warm. Now everyone took her for a visitor from some distant land and kept trying to get a wizarding photograph taken with her as a souvenir.</p>
+<p>In all the commotion Hermione caught a glimpse of the top of Dr Roberts’s head bobbing through the crowd. She mentioned it to Malfoy, who saw nothing odd in it. The vet was probably here in a professional capacity.</p>
+<p>Leaving Lizzie and the children to explore a souvenir stall, Malfoy and Hermione made their way over to Anna Ray in the crowd. Judging in the fluffling competition was over and now the scores were being tallied and prizes awarded in the various categories.</p>
+<p>Hermione greeted Anna as they drew level with her.</p>
+<p>‘If only our flufflings hadn’t started behaving so strangely this year, I’m sure we’d have won the grand prize!’ Anna said miserably.</p>
+<p>‘Absolutely,’ Hermione agreed. ‘Your pets are extraordinarily beautiful. There are some very interesting specimens here, but I think you’d have won.’</p>
+<p>Anna smiled gratefully.</p>
+<p>‘Several of our regular rivals have come up to me,’ she said. ‘They asked where our little fluffballs were with barely concealed delight. I find the whole lot of them extremely suspicious,’ Anna concluded.</p>
+<p>Then came the awards and, quite unexpectedly, the grand prize went to Dr Roberts.</p>
+<p>Draco and Hermione were stunned. When they’d spoken to the doctor he’d omitted to mention that he too bred flufflings and intended to enter the competition. Anna recalled that he entered every year and was forever asking Godelina about her breeding methods.</p>
+<p>‘Interesting,’ Draco drawled, giving Hermione a significant look.</p>
+<p>She was in complete agreement. She too found it highly suspicious that the doctor had failed to tell them this when they spoke.</p></div><h2 id="g5">Chapter 5</h2><div class="txt"><p>For several days after the show all was quiet. Hermione combed the literature for information on flufflings, the history of the shows and articles on Godelina Green. She even struck up a correspondence with several eminent Magizoologists abroad. She was looking for similar cases and was particularly concerned about the animals’ newfound ability to fly.</p>
+<p>Draco questioned the neighbours and collected local gossip. Nothing of substance emerged. Nobody had seen anything that day and as far as the neighbours were concerned nothing suspicious had happened in the vicinity before or since.</p>
+<p>Three nights later Hermione was woken by a persistent tapping at the window. Wrapping herself in a blanket, she opened the window and Anna Ray’s owl tumbled into the flat in a great disarray of ruffled feathers. She hooted anxiously and flapped her wings in an agony of impatience. Hermione caught the bird’s alarm. She untied the letter from the owl’s leg and read that Godelina had vanished and Anna didn’t know what to do. She was in a panic and begged Hermione and Draco to come to Mrs Green’s cottage at once.</p>
+<p>Hermione threw on the first clothes that came to hand and took the Floo to the Manor. Thank Merlin Malfoy hadn’t closed the connection between the estate and Hermione’s flat.</p>
+<p>Only when she stood in the dark, deserted hall of the Manor did it dawn on Hermione that she hadn’t the faintest idea where to look for Draco or what to do now. After a couple of minutes of furious thought she remembered Malfoy introducing her to his elf.</p>
+<p>‘Tinky!’ Hermione called loudly.</p>
+<p>A moment later a little house-elf appeared in the middle of the hall with a sharp crack. She was yawning and rubbing her sleepy eyes with tiny fists.</p>
+<p>‘Tinky, I need to speak to your master urgently!’ Hermione rattled off.</p>
+<p>Tinky took her hand and without a single question Apparated them to a dark, empty corridor, right outside a closed door of dark wood.</p>
+<p>Hermione knocked several times in quick succession.</p>
+<p>‘Malfoy! Malfoy, wake up! Godelina’s missing!’ Hermione kept pounding.</p>
+<p>There was a rustle inside the room and a moment later the door was wrenched open. Draco stood in the doorway bare-chested in black silk pyjama bottoms. His slightly rumpled hair suggested he’d been asleep.</p>
+<p>‘Malfoy! Godelina’s been kidnapped!’ Hermione burst out. The next instant she registered that Draco was standing before her half naked. Her cheeks flamed. She spun round and went on,</p>
+<p>‘I’ve had an owl from Anna. She says Godelina’s gone missing, she’s in a panic, she wants us to come over.’</p>
+<p>Malfoy gave a sleepy yawn and smiled at Hermione’s modesty. He went back into his room and dressed quickly.</p>
+<p>* * *</p>
+<p>Within five minutes they were standing in the sitting room of Mrs Green’s cottage. Thank Merlin Anna had thought to open the fireplace to them.</p>
+<p>Anna met them in tears, her eyes red and swollen. She thanked Hermione for coming so quickly and explained that Godelina had gone upstairs to her room after dinner. Anna had gone to the theatre with a friend. On her return she was to give Mrs Green her bedtime medicine as she’d done every evening for several years. When she knocked on Mrs Green’s door there was no answer. At first she thought Godelina was asleep. Anna opened the door quietly, meaning to wake her to take her medicine, but the room was empty. She searched the whole house. Not a trace of Godelina. The elves had no idea where their mistress could have gone either. They’d seen nothing. It was quite unlike Mrs Green to go off like that, particularly as she’d been ill these past few days. So Anna was sure she’d been kidnapped.</p>
+<p>Draco inspected the cottage but found no sign of forced or magical entry. It looked for all the world as though Godelina had gone out of her own accord. What worried him was the hour of her disappearance and the fact that Mrs Green hadn’t told anyone she was going out.</p>
+<p>Hermione persuaded Anna to go to the Auror Office. They’d keep looking for Mrs Green themselves, but things had taken a serious turn and there was real cause for alarm.</p>
+<p>* * *</p>
+<p>By morning Hermione had a message from Harry at the office. Struggler, furious that Mrs Green and Anna had gone to Draco Malfoy’s detective agency, had detained the girl pending a full investigation into her employer’s disappearance. It hadn’t taken Struggler long to establish that Anna was a beneficiary of the will. He now suspected the poor girl of kidnapping with intent to murder.</p>
+<p>Hermione buried her head in her hands, helpless in the face of Clint Struggler’s high-handedness. Malfoy reassured her. Anna was in no real danger. It was just a spot of revenge and a message to him, Draco. What they needed to focus on now was finding Mrs Green.</p>
+<p>Since Anna was being held and couldn’t go home, Hermione sent Lizzie to the Greens’ cottage to feed the flufflings. Meanwhile she called on Danny at work to tell him what had happened. Danny Green was deeply distressed and said he had no idea where his grandmother might have gone. He agreed to look after the flufflings while Anna was at the Auror Office and his grandmother was still missing. He could go straight to the cottage after work and stay there from tonight.</p>
+<p>* * *</p>
+<p>At five that evening a Patronus in the shape of a fluffling raced into the detective agency and cried in Danny Green’s voice,</p>
+<p>‘Help!’</p>
+<p>Hermione and Draco Apparated straight into the house. An astonishing sight met their eyes. Danny, trussed up in towels with a small flowerpot stuffed in his mouth for a gag, dangled from the ceiling beside the chandelier. His wand lay on the floor beneath him. The elves had taken cover behind the sofa and armchairs and only occasionally ventured a cautious peep. And Cornish pixies were running riot all over the room. Every stick of furniture was upended, any number of things were broken and strips of torn wallpaper hung here and there, covered in stains and splodges. Several pixies had put on portraits of Mrs Green’s ancestors, poking their heads through where the painted heads had been, and were flying round the room in them, laughing uproariously at one another.</p>
+<p>‘Immobulus!’ Hermione shouted.</p>
+<p>Every pixie froze, stunned, on the spot. The elves came out of hiding and helped Danny down, untied him and removed the gag.</p>
+<p>‘I don’t understand!’ Danny began incoherently. ‘Someone’s put a spell on them! All Gran’s flufflings suddenly turned into pixies!’</p>
+<p>‘Mr Green, calm down and tell us exactly what happened,’ Hermione insisted.</p>
+<p>Danny explained that when he got in from work he’d had something to eat and gone to feed the animals. It turned out they’d run out of their special feed. So Danny offered them the remains of his dinner. He remembered doing it often as a child and it had never done the animals any harm. He’d nip out for feed in the morning before work.</p>
+<p>But after a while the flufflings had suddenly started turning into pixies one after another and getting up to mischief. He’d barely had time to send Hermione a Patronus. She checked to see what spell had been used on the animals.</p>
+<p>‘This is their true form,’ Hermione gasped in astonishment. ‘They never were flufflings! They’ve been pixies on Polyjuice Potion all along!’</p>
+<p>‘That’s why they could fly and why they were acting so mad,’ Malfoy realised.</p>
+<p>‘And the Polyjuice was in the feed or the medicine,’ Hermione realised.</p>
+<p>They looked at each other.</p>
+<p>‘The clinic! Quick!’ Draco ordered.</p>
+<p>‘Mr Green, get the pixies into a cage,’ Hermione instructed.</p>
+<p>* * *</p>
+<p>They went to Parum Bestia at a near run. Luckily it really was very close to the Greens’ cottage. The lights were out and the door was locked.</p>
+<p>Draco hammered on the door but nobody came. At one point Hermione caught his arm and, putting a finger to her lips, listened to the sounds coming from inside. Rustling, scuffling, squeaking. There was definitely someone in there.</p>
+<p>Draco went back to rattling the handle, banging on the door and calling loudly for the doctor. Hermione thought frantically. What were they to do? If Mrs Green was inside she might need help. But they couldn’t just break into the clinic. And given Struggler’s feelings about Draco they’d need a lot more evidence to get help from the Auror Office. As she pondered, the door of the next cottage opened and out came Dr Roberts’s neighbour, her head a mass of rustling magic curlers. She eyed the young couple suspiciously, hiding her wand hand behind her back.</p>
+<p>‘What do you want?’ There was a shrill edge to her voice. ‘The clinic’s closed. Dr Roberts hasn’t seen patients all day.’</p>
+<p>Draco stopped hammering and turned to the neighbour, easing Hermione behind him as he addressed the woman.</p>
+<p>‘Hello! My name’s Trent, Trent Butler.’ Hermione raised one eyebrow. ‘Dr Roberts has my pet. I was meant to collect her this afternoon but I was held up at work. I sent the doctor an owl and he promised to wait for me or leave someone at the clinic.’</p>
+<p>‘I’m very sorry, Mr Butler, but the clinic’s closed today. Come back tomorrow,’ said the neighbour, somewhat reassured. She was just turning to go when Draco gave a loud cry, wringing his hands.</p>
+<p>‘Oh no! How can this be?! I told the doctor I have to leave for Lapland on urgent business first thing tomorrow morning! I simply must take Flossie with me! She’s all I have left of my dear departed grandmother!’</p>
+<p>Staggered by this outpouring of emotion, Hermione barely restrained herself from rolling her eyes or slapping a palm to her forehead. She did her best to arrange her features into an expression of infinite sorrow. She didn’t much care for Malfoy’s methods but it was too late to explain things to the neighbour. She’d have to play along. Apparently she didn’t make a very good job of it, because the neighbour fixed a suspicious stare on Hermione and asked Draco,</p>
+<p>‘And who’s this?’</p>
+<p>Draco turned and pulled a face at Hermione that said, Thanks a lot. After a moment’s thought he said,</p>
+<p>‘Oh, this is my fiancée, Georgette.’ Hermione choked.</p>
+<p>He went over to Hermione, who was barely holding back her laughter, slipped an arm round her waist and, smiling sweetly, nuzzled his ear against her shoulder.</p>
+<p>‘We’re getting married soon. Flossie was going to be our ring bearer,’ Draco said mournfully. He looked on the verge of squeezing out a single manly tear.</p>
+<p>Hermione was almost ready to confess to the neighbour that the whole thing was a farce and they suspected there was an elderly woman inside the clinic who might need help.</p>
+<p>‘Dr Roberts must be terribly busy or something’s detained him. We’ll wait here, dearest Georgette, as long as it takes!’ he said, giving Hermione a conspiratorial look. He turned back to the neighbour. ‘You don’t mind if we wait for the doctor right here on his doorstep, do you, miss?’ He gazed beseechingly at the neighbour, who could have passed for practically anything but a ‘miss’.</p>
+<p>Blushing a little, the neighbour said, ‘Oh, just a moment,’ and went back into her house.</p>
+<p>‘Malfoy! What in the name of the hippogriff are you on about?!’ Hermione hissed the moment the woman was out of sight. ‘What’s with the theatrics? And Georgette?!’</p>
+<p>‘Relax, Granger. In little neighbourhoods like this the neighbours often have keys.’ Malfoy watched hopefully for the woman’s return.</p>
+<p>Sure enough, a couple of minutes later the woman came down her steps proudly jangling a bunch of keys.</p>
+<p>‘Craig went away to a conference a couple of years ago and asked me to water his Comedentis. Nearly took a bite out of me, it did,’ she complained coquettishly.</p>
+<p>Genuinely overjoyed and still very much in character as Flossie’s spineless owner, Malfoy rushed up to the woman, swept her into his arms and spun her round. By the time her feet touched the ground the neighbour had melted completely and probably wouldn’t have minded if Draco had carried off every valuable in Dr Roberts’s clinic.</p>
+<p>The moment they opened the door they heard a loud rustling behind a door marked ‘Laboratory’. Malfoy held both women back with one arm and advanced, wand at the ready. The neighbour opened her mouth to protest but Hermione forestalled her with a warning gesture, pressing a finger emphatically to her lips.</p>
+<p>The laboratory door was unlocked. Draco yanked it open and peered inside. It was dark, so he whispered ‘Lumos Maxima’ and lit up the room with his wand. At the sight that met their eyes the neighbour gasped and threw her hands protectively over her heart.</p>
+<p>In an armchair in the middle of the room sat Mrs Godelina Green, bound and gagged, either asleep or unconscious. Her flufflings fussed round her trying to rouse their mistress. Several animals were locked in a cage. One cage stood open. Draco hurried over to Godelina to make sure she was alive. Mrs Green was alive but unconscious.</p>
+<p>Hermione took the distraught neighbour out to reception and gave her a glass of water. Then she sent a Patronus to the Auror Office to say they’d found Mrs Green, she needed medical attention and would they please send someone to arrest Dr Roberts.</p>
+<p>Meanwhile Draco untied Mrs Green and carried her carefully to a couch. He also shut the animals in a cage to keep them from getting underfoot.</p>
+<p>They had an extraordinary stroke of luck that night. Harry was on the night shift at the Auror Office. He and two other men, one of them the duty Healer, Apparated straight into Roberts’s clinic. After going over events with the detectives Harry questioned the neighbour, who corroborated Hermione and Draco’s account. Mrs Green was still unconscious and in a serious condition, so the Healer took her to St Mungo’s. Harry ordered Anna’s release from the Auror Office.</p>
+<p>Anna identified the creatures in the cage as Mrs Green’s pets. A check for Polyjuice Potion revealed that at last they had the genuine article. Anna was allowed to take them back to the cottage.</p>
+<p>Since Mr Roberts was away from the clinic and they’d found no sign of any alarm charms, they decided to lie in wait for him there. Harry thanked Hermione and Draco but had to send them home to spare himself a dressing-down from Struggler tomorrow. The mere fact that they’d been the ones to find Godelina was quite enough to put the boss in a foul mood.</p></div><h2 id="g6">Chapter 6</h2><div class="txt"><p>First thing in the morning Hermione went to St Mungo’s to see Mrs Green. Dr Roberts had been arrested during the night when he’d turned up at the clinic suspecting nothing. He’d had a very great and exceedingly unpleasant surprise when the Aurors asked what Mrs Green had been doing tied up in his laboratory. And how he came to have all ten of her flufflings.</p>
+<p>Dr Roberts refused to say a word, but all became clear when Godelina came round in hospital. Craig Roberts, it transpired, had been selectively breeding flufflings for years. He’d always envied Godelina and tried to ferret out her secret. She’d never taken it seriously, putting it down to healthy competition. It was Roberts who’d stolen all the flufflings a week earlier. He’d been hunting for the secret of their breeding for a long time, ever since he’d taken samples from the animals at a routine check-up. Eventually Roberts realised he needed the animals themselves to pursue his research. So the vet used the samples he had to brew Polyjuice Potion and fed it to ten Cornish pixies. Then he switched the pixies for the real animals. He was counting on Godelina coming straight to his clinic for help when she noticed her pets behaving oddly. And he’d been quite right. Craig Roberts really was a brilliant chemist. He’d managed to freeze-dry Polyjuice Potion and turn it into animal feed. And now he had all the fur he needed. Yet even with the live animals at his disposal he couldn’t come remotely close to matching Godelina’s results.</p>
+<p>Winning the show went to his head. He felt he could get away with anything. On Tuesday evening Roberts lured Godelina out of the house with a note saying he’d found her real flufflings. The ones she had at home were an illusion, a mirage. Mrs Green must come and collect her little ones as soon as possible.</p>
+<p>Godelina was so delighted she never stopped to tell anyone where she was going or why. When she got to Roberts’s he immobilised her, tied her up and set about prising the breeding secret out of her. At this point in her story Godelina burst out laughing.</p>
+<p>‘He wasted several bottles of Veritaserum on me!’ She laughed harder and harder. ‘But you see, I’ve absolutely no recollection of how I got those results! My memory’s quite gone.’</p>
+<p>Godelina had recorded every stage of the breeding process in a notebook protected by family magic. She’d always hoped Danny would carry on her work. She wanted those notes to go to him. All she could remember was that it had been a long, involved business. A special diet in the preparatory stages, several potions and spells of Godelina’s own devising during mating, special conditions during pregnancy. Only then could you achieve the desired result and make it last.</p>
+<p>Dr Roberts was very put out to discover the elderly woman couldn’t remember a thing and had gone home for a Memory Potion, leaving Godelina alone.</p>
+<p>Mrs Green thanked Hermione warmly for rescuing her and her little ones and getting to the bottom of such a devious affair.</p>
+<p>‘I was right about you, Miss Granger!’ Godelina concluded with a warm smile.</p>
+<p>Hermione was delighted everything had turned out well and no one had come to any lasting harm. She told Mrs Green how readily Danny had responded when they’d asked for his help. He’d been dreadfully worried about his grandmother and it was thanks to him they’d finally worked out what was really going on.</p>
+<p>Mrs Green gave Hermione a sly smile and a wink.</p>
+<p>‘I know! He’s forgiven me.’ The old lady’s eyes filled. ‘He sat up with me all night. And then Anna came along…’ Godelina gave Hermione another knowing wink. ‘And I think those two are rather taken with each other.’</p>
+<p>The old lady giggled mischievously. Hermione smiled, thinking that a romance between those two might well give Godelina a new reason to live. Great-grandchildren to look forward to.</p>
+<p>* * *</p>
+<p>When Hermione got to the office a most peculiar sight met her eyes. Flufflings sat on the cupboards, the mantelpiece, the sofa and the desks, blissfully crunching away at assorted treats.</p>
+<p>Hermione raised an astonished eyebrow at Lizzie. Blushing, Lizzie explained that Anna had rushed in that morning and begged her in tears for help. Naturally Lizzie had said yes. By the time it emerged that helping meant giving the little animals a temporary home Lizzie couldn’t very well back out. While Mrs Green was in hospital Anna and Danny were taking turns at her bedside. Every so often they were called in to the Auror Office, and the cottage was in a dreadful state after the pixies’ rampage. The elves were working flat out to clear up, but it would take a while.</p>
+<p>By now resigned to the fluffling invasion of the last few days, Hermione asked if Malfoy knew. To her surprise he did and didn’t even mind. In fact he occasionally went so far as to stroke one. Just then Malfoy himself appeared. He’d come up from the café downstairs with coffees for the girls and himself and a paper bag of tiny multicoloured biscuits. Draco tipped them into a little bowl and began handing them out to the fluffballs swarming all over him. Utterly unafraid of Draco, the creatures crowded onto his arm. A few enterprising souls climbed onto his shoulders and head in the hope of catching his eye and jumping the queue for a treat.</p>
+<p>Stunned by this picture of domestic bliss, Hermione cried, ‘Eureka!’</p>
+<p>‘I’ve had a brilliant idea,’ she added with a sly smile.</p>
+<p>* * *</p>
+<p>A few days later wizarding Britain was treated to an account of the agency’s first investigation featuring interviews with Mrs Godelina Green and Miss Hermione Granger. A magical photograph of Draco Malfoy covered in fluffy little animals filled an entire double-page spread. Draco was smiling an irresistibly sweet smile and feeding them biscuits.</p>
+<p>THE END</p>
+<p>To be continued</p></div><nav class="pn"><a href="153503.html"><span>← Part 1</span>Protego Maxima Detective Agency</a><a href="155880.html"><span>Part 3 →</span>When Spirits Want to Leave</a></nav></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

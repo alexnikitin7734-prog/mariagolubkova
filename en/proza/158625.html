@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
+<title>They — Maria</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+</style>
+<link href="/language.css" rel="stylesheet"/>
+<script defer="" src="/language.js"></script>
+</head>
+<body>
+<a aria-label="Русский" class="language" href="/proza/158625.html" hreflang="ru" lang="ru">RU</a>
+<div class="gate" id="gate"><div><b>18+</b><p>This collection includes stories for adults. By continuing, you confirm that you are at least 18 years old.</p><button id="ok18">I’m 18 or older</button><button onclick="location.href='../proza.html'">Leave</button></div></div>
+<script>
+(function(){var g=document.getElementById('gate'),k='age18';var ok=false;try{ok=localStorage.getItem(k)==='1'}catch(e){}
+if(!ok)g.classList.add('on');document.getElementById('ok18').onclick=function(){try{localStorage.setItem(k,'1')}catch(e){}g.classList.remove('on')}})();
+</script>
+<div class="top"><a href="../proza.html"><svg viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg>Fiction</a></div>
+<header class="hero narrow"><h1>They<i></i></h1><p>Original fiction · Romance · Short story · 2021 · <span class="age a18">18+</span></p><p>She wanted absolute love. Written for round one of Monsieur 2, Kink Edition, in the Pistils and Stamens category (NC-17). Prompts included touchless intimacy, attraction to inanimate objects, telepathic and empathic bonds, and sex against a wall.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt"><p>He kisses her with such force she has to take a step back.</p><p>“Ow!” The sound of something hitting wood.</p><p>“Sorry!” he whispers without breaking the kiss.</p><p>She reaches up to feel for a bump on the crown of her head. But he catches her hand, gropes blindly for the other and pins them both above her head.</p><p>She looks up from under her brows, biting her lower lip. Little devils dance in her eyes. To her it all seems to be a lovely game.</p><p>* * *</p><p>She watched other people forever looking for someone in a crowd of people exactly like themselves, and she was genuinely puzzled. Later they’d come to her in pairs, eyes shining, boasting that they’d found what they were looking for! And she couldn’t understand. Found what? That dress, that jacket, the bottle of wine on the table?</p><p>“No, silly!” they’d laugh. “Each other.”</p><p>And after a while they’d be back, each with somebody else. And so on, endlessly. The only exceptions were people who, having once made their choice, were now simply too lazy to replace the current version of their partner.</p><p>And as she watched them all, a conviction grew in her that this couldn’t be right. It was nonsense, sheer madness! Why, that meant you could just pick anyone, she thought in horror. There were so many people in the world! How, how could you ever be sure you’d found the one? Much to her regret, trying out a relationship with every man in the world was quite impossible.</p><p>So everyone just chose something handy and available. Like a refrigerator. And traded it in when the metaphorical refrigerator broke down and a newer model or a different make would go better with the décor of their lives.</p><p>She wanted no part of it. She didn’t want to shop around and settle, plagued all her life by vague misgivings. Or, more frightening still, reduce love to a matter of function and convenience.</p><p>Sometimes she thought she didn’t need any of it. She was a whole person, sufficient unto herself. But a tugging, gnawing, inexhaustible longing kept up a thin ache in her heart, making her dream, desire, need. Oh, how she wanted to love! She wanted something true, real, the one and only thing of its kind. She wanted absolute love.</p><p>* * *</p><p>Still holding her wrists captive, he bends slowly and kisses her chin, softly. His nose travels along it, over her cheekbone, burrows into her hair. He breathes in deep.</p><p>Then he reaches her ear and blows gently into it. It tickles. She laughs, bends one knee in a vague attempt to defend herself, shakes her head from side to side. He laughs into her shoulder.</p><p>When she settles down he plays the game again. Only this time, instead of blowing, he touches her earlobe with the tip of his tongue. He follows the delicate curve of her ear upwards, his warm breath stirring the short fine hairs that have escaped her hairdo.</p><p>* * *</p><p>She asked herself how things would have to be for her to know for certain that he was the only one. For it to be physically impossible, at the very level of the laws of the universe, for him to die and her to go on breathing for some reason.</p><p>To be entirely herself and never lonely. To feel and discover things and have someone beside her to share them with, someone who’d always understand and appreciate them. To be needed and irreplaceable. And “irreplaceable” in the most literal sense. Without her he wouldn’t exist at all.</p><p>She asked herself what, if anything, existed that she could be sure of. And the sounds of the world, its smells, the breath of the wind gave her an answer. She felt with sudden intensity that this world, this life, was the one thing that was real, unique, unrepeatable.</p><p>Playing with this strange thought, she tried to treat everything around her as a whole. In her mind she gathered matter and time into a single entity that was most definitely other than herself.</p><p>* * *</p><p>He spins her round and bears down on her from behind, pressing her flat against the wall. She gives a muffled gasp and waits, offering no resistance.</p><p>She feels his hands moving up her legs from mid-thigh, carefully tracing the contours of her body. Feels the light skirt of her summer dress riding up with his hands, baring her buttocks. It embarrasses her a little and she smiles to herself at the absurdity of being shy now.</p><p>His hands are already travelling up her back, letting the skirt slip down again. Warm palms caress her neck and collarbones as he undoes the little buttons at the neck of her dress, easing down fabric and straps, layer by layer, unwrapping her like a chocolate-covered ice cream bar.</p><p>His sensitive fingers travel down from her hairline, pressing firmly, tracing the outline of each vertebra.</p><p>* * *</p><p>She imagined herself at the centre of the universe and tried to give the universe itself human form, to conceive of it as her beloved. As her lover. She tried to feel the world around her as a single, indivisible person.</p><p>When she closed her eyes she could feel him everywhere. He was the air she breathed, the surface she sat on, the force of gravity bearing down on her.</p><p>She tried to live every instant through her body. To catch every scent, to play with the flecks of sunlight that fell on her lashes and broke into myriads of tiny rainbows, to feel the breath of the wind, to touch the pile of the carpet, burying her fingers in its fluffy fibres.</p><p>In the shower, eyes closed, she felt the difference between surfaces, the meeting of three mediums at three different temperatures, skin, water and air. Like a painstaking researcher she took an interest in every nuance of how that interaction felt. She lost herself in these reflections, her own identity dwindling to something of little consequence.</p><p>At such moments she felt like tonnes of stardust driven by a wind of radiation, twisting into the spiral arms of galaxies, pulsing to the hot rhythm of primordial love.</p><p>* * *</p><p>His lips fasten on her neck. He kisses her, stroking her skin with the firm spring of his tongue. She’s convinced his lips contain some preposterous number of muscles quite unknown to her, in defiance of every anatomy textbook. How else could she feel so much!</p><p>“That’s cheating,” she hisses. Her neck is an erogenous zone.</p><p>He laughs softly into the crown of her head.</p><p>“Are we competing in something?”</p><p>“Of course! I’ve lost my mind and I intend to make the moment last.”</p><p>Now he’s laughing somewhere near her ear.</p><p>“You haven’t lost your mind.” A kiss on the cheekbone.</p><p>“Says my hallucination,” she mimics him. Her breathing falters.</p><p>Meanwhile he’s demonstrating by every means at his disposal that he’s real. One hand has found its way under her dress to her breast and now a finger gently but firmly circles her areola, while his other hand, having pulled the clip from her hair, buries itself in the loose strands, combing through them. His lips and tongue kiss her neck tenderly, finding with astonishing precision all the places she’s always wanted to feel them.</p><p>* * *</p><p>She wanted to feel this living, sentient space for real. To touch him and feel him whole, conscious, possessed of meaning and a will of his own. She wanted him human. Hands on shoulders, lips on lips, breath on skin. She wanted to feel his weight on her, touch his skin with hers.</p><p>Lying under the blanket, she’d close her eyes and try to imagine what it would be like to have a living world around her, sensitive and responsive. A world that loved and wanted her. And for a fraction of a second the fabric against her lips would feel like someone else’s lips, real, firm and dry. Then she’d yield to the impulse and press herself ardently into the flesh of the blanket, and the illusion would break.</p><p>Sometimes she felt soft waves of excitement come to her unbidden, and it seemed she could hear someone’s thoughts. She seemed to feel warmth low in her belly, rolling in and receding in waves. It hardly seemed like sexual arousal at all. Something new, something she’d never experienced before was filling her from within. Drawing her into unfamiliar sensations, resonating in a sweet languor. And again she’d forget who she was, lose all sense of her body, absorbed in those elusive feelings that were like nothing else.</p><p>Yet the shades of sensation were so subtle, so finely drawn, that at first she tried to bring these fantasies into the realm of the flesh, helping herself along with her hands. And every time afterwards she felt vaguely guilty and promised herself she’d never do it again.</p><p>* * *</p><p>Once more he lifts the skirt of her dress to squeeze her buttock fiercely in his palm. She lets out a long moan, her head falling back on his shoulder, her arms winding round his neck.</p><p>She hears his breathing break its steady, measured rhythm. Holding her by the hips, he draws her against his groin and she feels his arousal.</p><p>His hands move between her legs and she moans louder, lets go of his neck and braces her hands against the wall. Her buttocks press hard against him. In her mind she begs him not to draw it out and hears a chuckle.</p><p>“I really am here,” he whispers into her neck, bunching up her skirt, caressing her breast.</p><p>Struggling to surface through the haze of desire, she asks,</p><p>“How is this even possible?”</p><p>She thinks she hears him chuckle, hears the rustle of fabric. Something firm and cool and damp touches her between the legs. She gives a sob, throwing back her head.</p><p>“I don’t know,” he whispers.</p><p>He moves her underwear aside and, without guiding himself with his hands, enters her with agonising slowness, drawing her to him by the waist. He slides all the way in and stops, letting out a long breath.</p><p>Recognition sweeps over her. She knows it’s him. Always and only him. In other bodies, with other faces, without a body or a face, it’s only ever been him. The one she needed, the one who’d always been all around her, her very life.</p><p>“One day I became aware of you. I felt your longing…”</p><p>He withdraws slowly, drawing away. When a blind panic seizes her at the thought that she might lose him now, he stops.</p><p>“I felt your desire…”</p><p>He drives forward again, all the way in, reaching, it seems, to her very soul.</p><p>“You loved so much… wanted so much… needed so much…”</p><p>He pulls back sharply and thrusts again at once.</p><p>“And your fantasies were no longer enough for me…”</p><p>He picks up the rhythm and she, capable only of ragged, broken moans, moves away from the wall, bends at the waist and assumes the position she’s dreamt of through long, lonely nights. He buries one hand in her hair and pulls it taut, making her arch more convulsively, straining eagerly to meet him.</p><p>Her body answers his every movement and a sweet languor takes possession of her, running all the way to her fingertips. For some reason she’s trying to put what she feels into words, just for herself, and she can’t find them.</p><p>It’s like goosebumps on the inside, under her skin. It’s as if her heart were huge now, warm and made of crystal, pressing against her ribs. It’s like the long-awaited release of muscles after an exhausting strain. Sweet waves that catch her breath, spreading outwards in concentric circles, filling her, him, space and time.</p><p>She feels a lurch in her chest as though she’s flown off a swing, hears a cry and squeezes her eyes tight shut.</p><p>* * *</p><p>She opens her eyes and blinks uncertainly a few times. Blackness all around. She feels astonishingly light. Cool, fresh and somehow clean.</p><p>She raises a hand to her face and gives a little cry. Her hand is a cluster of tiny points of light. Like stars flickering in the impenetrable dark of night. Where her fingernails should be, little spirals of light swirl in a haze.</p><p>A moment later fright gives way to wonder. She’s so beautiful! Arms, legs, the outline of her body, everything she can see is star clusters and galaxies.</p><p>“Hello,” she hears a voice say suddenly. There’s no sound. It’s a vibration of matter itself, a tremor in the matrix that holds all substance.</p><p>She turns and sees him, a velvet blackness shimmering with the iridescence of quasars. She’s sure he’s smiling. She smiles back, feeling warmth where her heart used to be.</p><p>“Hello.”</p></div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

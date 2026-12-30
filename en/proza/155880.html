@@ -1,0 +1,512 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>When Spirits Want to Leave — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/155880.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>When Spirits Want to Leave<i></i></h1><p>Harry Potter · Mystery · Novella · 2020&nbsp;<span class="age">16+</span></p><p>On All Hallows’ Eve, Hermione and Draco have a missing ghost to find.</p></header>
+<div class="part"><a href="../proza.html#season">Protego Maxima Detective Agency</a> · Part&nbsp;3&nbsp;of&nbsp;5</div><main class="read"><nav class="toc"><a href="#g1">Chapter 1</a><a href="#g2">Chapter 2</a><a href="#g3">Chapter 3</a><a href="#g4">Chapter 4</a><a href="#g5">Chapter 5</a><a href="#g6">Chapter 6</a><a href="#g7">Chapter 7</a></nav><h2 id="g1">Chapter 1</h2><div class="txt"><p>Outside the window it was a quiet October evening. The wind gave a low moan, stirring the leaves. An occasional drop trickled down the glass. Lizzie hummed under her breath as she sorted through a mound of parchments. Malfoy sat at his desk deep in work. Mrs Green’s case had brought a little rush of business to the agency, but the cases were all straightforward so Malfoy was handling them himself. There were the missing jewels whose owner, it transpired, had simply transferred them to another box and promptly forgotten all about it. Tailing an unfaithful wife. The efforts of rival bakeries to get hold of the secret recipes for one another’s signature buns.</p>
+<p>Hermione had wanted to join in but Malfoy waved her away, telling her to get back to her book or her teaching. He could handle the small fry himself.</p>
+<p>And Hermione had indeed gone back to her book. She was writing a chapter on spell design, looking at the very first impulse exerted on magic itself. She’d discovered certain gaps in scholarly knowledge on the subject. She’d worked her way through every book she could find at Hogwarts, in the Ministry Archives and in the Great British Library of Magic.</p>
+<p>It turned out that wizards regarded magic much as Muggle computer users regarded microelectronics. They couldn’t have cared less how the whole thing worked so long as it did what they were used to it doing. Hermione was surprised at this strictly practical attitude to magic. She was beginning to suspect there simply wasn’t any great body of scholarship on the subject. On the one hand it frightened her. On the other it gave her wings. Perhaps she could be the first to discover something important. For the moment, though, with neither a body of research of her own nor so much as the beginnings of a name in magical science, Hermione knew she’d have to base her investigations and calculations on the findings of earlier scholars. The scarcity of their writings presented certain difficulties. She was even beginning to give serious thought to research trips abroad. According to references in the books she’d read there were ancient tomes on the subject in other countries that had never been translated.</p>
+<p>Now it occurred to her that a couple of the rare books she needed might very well be in the library at Malfoy Manor. She remembered Draco giving her permission to use the library, but they’d never gone into the details. And now she didn’t know how to ask him. She paced back and forth past Malfoy’s desk, collecting her thoughts.</p>
+<p>On Hermione’s third pass Malfoy gave up, put his work aside and looked at her.</p>
+<p>‘Granger, what’s the matter? Writer’s block?’ Draco asked with a deep sigh.</p>
+<p>Hermione flushed but seized gratefully on the opening.</p>
+<p>‘Almost.’ She dropped her eyes, searching for words. ‘Malfoy… Remember what you said about the library at the Manor?..’</p>
+<p>‘The fireplace is open to you. You can go any time and stay as long as you need. I’m surprised it’s taken you this long to ask.’ Malfoy gave her a searching look.</p>
+<p>Hermione bit her lower lip. What a half-baked Nargle I am! Smiling, she sprang up from the edge of her desk where she’d perched to talk to Draco. She grabbed a handsome leather-bound folder and stepped into the fire without wasting another moment. A handful of Floo powder already in her palm, she turned to Draco and asked,</p>
+<p>‘What if Narcissa’s there?’</p>
+<p>‘I’ve told her. She doesn’t mind.’ With that Malfoy went back to his notes.</p>
+<p>Taking the matter as settled, Hermione set off happily for the Manor library.</p>
+<p>* * *</p>
+<p>Several hours later, when Hermione decided she was tired and ought to go home, she remembered she’d left some of her material at the office. She’d drop in there and walk home through Hogsmeade. It was a cloudless evening. The stars ought to be out in all their glory. She’d just popped into the office and gathered up everything she needed when a very cheerful Lizzie came bounding up from downstairs.</p>
+<p>‘Lizzie? What are you doing here at this hour?’ Hermione asked in surprise.</p>
+<p>‘Miss Granger! You’ll never guess what Mr Baker’s found!’ Lizzie was flushed and a little out of breath. Her eyes shone feverishly.</p>
+<p>‘Lizzie, I did ask you to call me Hermione.’</p>
+<p>‘Yes, of course, Hermione. Sorry.’</p>
+<p>‘So what’s Mr Baker found?’</p>
+<p>‘Oh, it’s so exciting! Come with me. Let him show you himself.’ Lizzie bounced impatiently on the spot, then caught Hermione’s hand and tugged her towards the door. With a deep sigh Hermione followed.</p>
+<p>Mr Baker was setting out boxes on the tables in the café, which had closed for the night. The barman and a waitress were tidying up ready for the next day.</p>
+<p>‘Hello, Joy,’ Hermione greeted him.</p>
+<p>‘Oh, Hermione! Has Lizzie told you what I’ve found?’ Mr Baker was positively glowing, even brighter than Lizzie.</p>
+<p>‘No,’ Hermione said cautiously.</p>
+<p>‘Ah! Come with me then!’ Mr Baker seized her hand and pulled her after him.</p>
+<p>Hermione reflected wearily that people had been grabbing her hand and leading her places all evening. They went down to the cellar and in one of the rooms Hermione saw a cupboard pulled slightly out of position. Behind it a huge hole gaped in the wall.</p>
+<p>‘Turns out there’s a whole intricate network of tunnels running for miles under Hogsmeade!’ Mr Baker began breathlessly. ‘Passages everywhere, under practically every house, and several tunnels heading off towards Hogwarts! I haven’t tried those yet. I’ve found several big galleries.’ He lit the way with his wand to show Hermione the nearest hall.</p>
+<p>It was a spacious vaulted chamber built of once-white brick. Patches of green now stained the walls and in places centuries of seeping water had left rusty streaks. Here and there lay rubbish, the broken remains of old possessions and a few forgotten odds and ends. Signs that the tunnels had seen use in the past. Hermione remembered the Marauder’s Map and the passages leading out of Hogwarts, including the one to Honeydukes. So Hogsmeade too was honeycombed with tunnels. Mr Baker was radiant with joy.</p>
+<p>‘I’ve spoken to the chairman of Hogsmeade Community Council. He said technically these rooms don’t belong to anybody and he’s given me permission to throw a Halloween party down here! I’m counting on seeing you there, Hermione!’</p>
+<p>The unexpected invitation took Hermione aback but on reflection she had no particular plans, so she accepted. Besides, she could invite her friends along and show them the new office while they were here.</p>
+<p>‘Of course, Joy. I’d love to.’</p>
+<p>Mr Baker beamed.</p>
+<p>‘Lizzie was so excited about the discovery and the idea of a party she’s promised to help me decorate the place. You don’t mind, do you, Hermione?’</p>
+<p>Hermione smiled to see Lizzie getting back to the normal, carefree life of a girl of seventeen.</p>
+<p>‘Only outside office hours,’ she said sternly, then laughed to show she was teasing.</p>
+<p>* * *</p>
+<p>Just before lunch on the twenty-fifth of October a Mr Jonathan Lewis called at the offices of the PROTEGO MAXIMA detective agency. He introduced himself as the father of the late Linda Lewis. His daughter had been born with a heart condition. She’d been a sickly child and even the finest Healers had held out little hope. Yet with the love and care of her parents and friends Linda had lived to twenty-seven. She’d had a boyfriend, an interesting job, travelled to many countries. Sadly the bleakest predictions had finally come true. Her heart had failed her and Linda had died two months ago.</p>
+<p>Many years before, when Jonathan Lewis was still a young man, he’d lost his twin sister in tragic circumstances. He’d found it so hard to accept what had happened and come to terms with his loss that a friend, taking pity on Jonathan, had recommended a certain Isabel Monty, a witch with an extraordinary gift as a medium.</p>
+<p>Isabel had been able to help Jonathan. He’d spoken to his sister’s spirit. Said goodbye to her. And his heart had found peace in the knowledge that all was well, everything was taking its natural course. His sister had simply moved on while he was still needed here.</p>
+<p>Although on the whole his daughter’s death had come as a surprise to nobody, Jonathan, who’d loved her beyond measure, was taking it very hard. Remembering Isabel and finding she still saw clients, he’d gone to see her. But Isabel had been unable to reach Linda’s spirit. Miss Monty told him there could be only two explanations. Either Linda was alive or she’d become a ghost. Jonathan knew his daughter was dead. He’d found her body himself. He’d buried her. So Mr Lewis was certain that for some reason Linda had become a ghost. In tears he begged the detectives to find her. He needed to say goodbye to his daughter and help her move on.</p></div><h2 id="g2">Chapter 2</h2><div class="txt"><p>In the wizarding world, as in the Muggle world, the soul was a rather hazy concept, largely a matter for philosophical speculation. It was generally believed that people who were unprepared for death became ghosts. They had unfinished business and were unwilling to leave this world. Ghosts were something of an aberration. The prevailing view is that once a soul has run its earthly course, it ought to move on.</p>
+<p>Hermione and Draco’s first port of call was Isabel Monty. Judging by the room in which Miss Isabel received visitors, she was of Romani descent. For Hermione the room held unpleasant echoes of the Divination classroom at Hogwarts. The walls were hung with black silk patterned with stars and little crescent moons that shimmered mysteriously. Scores of tiny figures in crystal, glass and pottery hung from the ceiling, tinkling melodiously. The carpet was so soft and deep that the floor felt more like a lawn. Scattered about were low little pouffes upholstered in silk and velvet, their sides studded with tiny mirrors that sent bright spots of sunlight dancing merrily about them.</p>
+<p>The fireplace served its original purpose. A fire crackled cosily in the grate. There was something peculiar about the flames, though. They turned green, then raspberry red, then turquoise, and sometimes each tongue of flame would take on a different colour, as though they were playing a game together. In the middle of the room stood a large round table draped in what looked like an enormous shawl.</p>
+<p>At its centre sat a large crystal ball with a faint mist swirling inside. Around it lay several little pottery animals, crystals of various colours and shapes, a few round pebbles and some seashells.</p>
+<p>Beside the table stood a great carved wooden armchair with several tall turrets crowning its back. And in the chair sat Miss Isabel Monty herself.</p>
+<p>Miss Isabel looked to be middle-aged. She had piercing black eyes and sleek black hair, currently drawn back into a tight bun at the nape of her neck. She wore a loose shirt of unbleached linen and a long, full red skirt. Hermione couldn’t help thinking that if Miss Isabel took it into her head to twirl round, that skirt would fill the entire room.</p>
+<p>There was something so natural about her. Not a trace of cheap fairground glitter. This particular woman belonged in this particular place, in precisely these surroundings. And every last detail belonged there too.</p>
+<p>‘Good afternoon, Miss Monty! My name’s Hermione Granger and this is my colleague, Mr Malfoy. We work for a detective agency. Mr Lewis has engaged us to find out what’s happened to his daughter’s spirit.’</p>
+<p>‘Welcome. I’m glad Mr Lewis took what I said seriously. I suspect poor Linda really does need help,’ said Isabel.</p>
+<p>‘Miss Monty, Mr Lewis was very upset. I’m not sure we quite grasped the nature of the problem. Could you tell us a little more?’</p>
+<p>Isabel smiled, nodded, waved them towards the pouffes and began.</p>
+<p>‘As a little girl, before I’d shown the slightest sign of magic, I could talk to spirits. It first happened when my grandmother died. I was given her musical box. It was a beautifully clever little thing. Depending on my mood, the figures inside would act out different scenes to make me laugh, soothe me or cheer me up. I took Granny’s death very hard and spent hours and hours with that box. One day I told the little figures that they were quite wonderful, of course, but I’d still much rather have Granny there with me. And suddenly I heard an answer! It was my grandmother speaking to me. She called me Izzykins. Nobody else ever called me that. She said she was always with me, that she’d always loved me, loved me still and always would. That we’re all close to one another in this world and she hadn’t gone anywhere, she’d simply changed her form, the way an egg becomes a hen or water turns to steam. I was overjoyed. I ran to tell Mum all about it, but she didn’t believe me. That upset me, so Granny told me a few stories about Mum to convince her I wasn’t making it up. After a while Mum began to wonder. She went to our clan’s council of elders and one of them remembered a story about a similar gift many, many generations ago. They started bringing me things, asking me questions, telling me things, testing me. It turned out I really could reach the departed.’ Isabel paused for breath. ‘The life a spirit has lived stays with it for ever. The most intense experiences and emotions, the attachments we form, are never forgotten. They survive even as energy, because those powerful bonds change the spirit that came into this world, and when it leaves, it carries those memories away in its keeping. And that’s how those closest to us, our families, those who love us and those we love, can reach us. Some time after I left school I set up in private practice. I help people get in touch with their loved ones so they can find some peace. I’ve learnt to channel that energy, the voice I hear, into various little aids. The ball, the figurines, the crystals…’ She swept a hand over her equipment. ‘That way people can hear a familiar voice for themselves and take its word for it instead of mine. Now, the mystery with Linda is that if I can’t reach her, her spirit can’t yet have rejoined the great current of life energy. She’s still here, bound in some form or other to this physical, material world. Which means she’s either alive or she’s become a ghost.’</p>
+<p>‘Are you saying ghosts are different from these spirits of yours?’ asked Draco.</p>
+<p>‘Of course, dear. What we call a ghost is the very same soul, only it’s remained in this world without a body. It isn’t free. There could be any number of reasons. A violent death and a quest for some sort of justice, an attempt to punish whoever wronged them. Some unfinished business. Or fear. A spirit may fear the new and unknown, have no understanding of its own nature. It’s easier to cling to a shadow of the familiar everyday world than to go forward. A free spirit simply moves on.’</p>
+<p>‘Mr Lewis is certain Linda’s dead.’</p>
+<p>‘Yes, I know, and I think he’s right,’ Isabel said thoughtfully. ‘Which means Linda’s become a ghost.’</p>
+<p>‘How do we find her if she’s a ghost?’</p>
+<p>‘By their very nature ghosts aren’t free. They’re bound either to the place where they died, to their remains, or to some object or person connected with the business they left unfinished in life. I think if you find out more about Linda’s life, you’ll find Linda.’</p>
+<p>‘Miss Monty, do I understand correctly that you practise here in Muggle London and see Muggles too?’ asked Draco.</p>
+<p>‘Quite right, my boy. At heart, one soul is much like another.’</p>
+<p>‘What about the Statute of Secrecy?’</p>
+<p>Isabel laughed.</p>
+<p>‘The Muggles themselves came to my rescue there! They have so many frauds passing themselves off as mediums and psychics that I simply got lost in the crowd. I have a Ministry permit to practise. Most Muggles think I’m a charlatan, so that’s all right. The only ones who come to see me are those who really need to.’</p>
+<p>‘Have you ever had another case where you couldn’t reach the spirit of someone who’d died?’ asked Hermione.</p>
+<p>Isabel smiled and gave her a searching look.</p>
+<p>‘I think you’re a good detective, Miss Granger. Now I see a certain parallel myself.’ She studied her fingers, smoothed the folds of her skirt over her knees and gazed thoughtfully into space as though leafing through her memories. ‘I was young then, barely out of school. The son of the recently deceased Mr Torquil Travers came to see me. He wanted to speak to his father, who’d been quite a bigwig in his day. I tried to reach him and was very surprised when Mr Travers failed to respond. I wondered whether perhaps he and his son hadn’t got on and, I must confess, I even began to doubt myself a little. I kept an eye on the news in case Mr Travers’s ghost turned up somewhere. Over the years I’ve learnt to trust myself and my gift. If a spirit hasn’t moved on, you can’t reach it. That much I know for certain now.’</p>
+<p>‘Miss Monty, once we find Linda’s ghost, how can we help her move on?’ asked Hermione.</p>
+<p>‘I don’t know yet,’ said Isabel thoughtfully. ‘I’ll speak to the elders and the spirits.’</p>
+<p>‘I’ll try digging through the literature,’ said Hermione. ‘Surely in the entire history of magic there must be examples of, oh, I don’t know, exorcism…’</p>
+<p>Miss Monty smiled warmly.</p>
+<p>‘I wish you both the very best of luck, detectives!’</p>
+<p>* * *</p>
+<p>They stepped out of Miss Isabel’s into Muggle London. Looking about her, Hermione spotted the Camden Market building. Her face lit up and she seized Malfoy’s left arm in both hands.</p>
+<p>‘Oh! Malfoy! Let’s go to Camden Market! We can get a bite to eat and talk over what we learnt from Miss Monty.’</p>
+<p>Draco stared in astonishment at Hermione’s hands resting on his wrist. By some unspoken convention they’d fallen into the habit of taking great care never to touch each other. In her excitement Hermione had quite forgotten about it and was already tugging him towards the unassuming building.</p>
+<p>‘We used to come here sometimes when I was little! They sold all sorts of strange old things and you could get something to eat!’ Hermione went on happily towing a reluctant Draco along behind her.</p>
+<p>Once inside, Hermione picked a Mediterranean street food stall, chiefly because you could make up your own salad from an array of bowls laid out for you to help yourself. She took a tray and two plates and began piling assorted vegetables and salad leaves on to one of them.</p>
+<p>‘What are you having?’ she asked Malfoy in a tone that brooked no argument. Draco’s face was frozen in an unmistakable grimace of disgust.</p>
+<p>‘Oh, don’t be such a misery! They won’t poison you. And even if they do, wizarding medicine will save you!’ Hermione concluded brightly.</p>
+<p>She filled the second plate with whatever took her fancy, picked up two cups of coffee and several sachets of sugar — she knew by now how Draco took his coffee — paid and headed for the far end of the counter, which was free. Customers were evidently meant to eat at the counter perched on stools made from the back ends of vintage scooters.</p>
+<p>In excellent spirits, Hermione tucked in, stealing sly glances at a distinctly uncomfortable Draco. Malfoy sat down beside her, took a sip of coffee and finally started on his salad, muttering a ‘Thank you’. A little later he grunted, ‘Edible,’ and relaxed a fraction.</p>
+<p>‘Do you believe all that?’ asked Hermione. ‘That Isabel can talk to spirits who haven’t become ghosts, who’ve left this life for good?’</p>
+<p>‘Yes, why not? I remember hearing stories and legends about it as a child.’</p>
+<p>‘And how are we going to find Linda Lewis’s ghost?’</p>
+<p>‘Honestly? I don’t know. Ghosts are well outside my field. They’re pretty rare.’ Draco drummed his fingers thoughtfully on the counter. ‘I suggest we take Miss Monty at her word for the time being. Talk to the late Linda’s friends, her family, her boyfriend. Have a look round the house, the cemetery. We need to make sure she wasn’t leading a double life that’s now preventing her from dying in peace.’</p>
+<p>‘We also need to work out how to help her spirit move on once we find her.’ Hermione traced the rim of her plate with her fork. ‘Perhaps we could talk to the Hogwarts ghosts? They might know something.’</p>
+<p>‘Yes, good idea. Come to think of it, we could also talk to Mr Travers’s descendants. Find out if they ever did locate their relative’s ghost. Let’s bear in mind that Miss Monty could be wrong.’</p>
+<p>‘Speaking of ghosts,’ Hermione suddenly remembered, ‘did you know Mr Baker’s discovered a whole network of tunnels under Hogsmeade?’</p>
+<p>‘Yes, Lizzie spent the entire morning prattling on about it and trying my patience,’ said Draco sourly.</p>
+<p>‘And that Mr Baker wants to have a Halloween party down there?’</p>
+<p>‘Yes.’</p>
+<p>‘I’d like to invite my friends and show them the office while they’re here. Would you mind?’ Hermione asked cautiously.</p>
+<p>‘As long as you leave the ginger halfwit at home,’ said Draco. Hermione drew herself up, clearly about to say something exceedingly unflattering, but Draco grinned and went on, ‘I’m joking. Bring whoever you like.’</p>
+<p>‘Why does Ron get on your nerves so much?’</p>
+<p>‘Competition between species. Don’t lose sleep over it, Granger.’ He changed the subject. ‘I was planning to do the same, actually. With the exception of Weasley, of course.’ Draco raised his hands in a gesture of peace as Hermione made an elaborate lunge at him with her plastic fork. ‘If it gets too dreary we can always escape to the office and get some work done.’</p></div><h2 id="g3">Chapter 3</h2><div class="txt"><p>Draco and Hermione began their investigation with a visit to the Lewis family cottage. In an ancient tome Hermione had found the formula for summoning a ghost. Some ghosts might be reluctant to show themselves to the living, but the manuscript claimed that any ghost bound to the area would be compelled to answer a wizard’s summons if this spell were used. The book gave no indication of the spell’s range. Hermione decided she could investigate that on the spot.</p>
+<p>Jonathan Lewis met them outside the house. Mrs Lewis, who disapproved of her husband’s enterprise, declined to come out and meet the detectives. She locked herself in her room and pointedly stayed there throughout Draco and Hermione’s visit to the cottage.</p>
+<p>Mr Lewis showed the detectives his daughter’s room and the spot where he’d found her dead. It had happened in the evening, when the whole family were getting ready for bed. Suddenly Jonathan had heard a loud thud downstairs, where his daughter’s bedroom was, as though something heavy had fallen. He’d called out to Linda and, getting no answer, gone into her bedroom. The room was empty. The bathroom door stood ajar. His daughter lay lifeless beside the washbasin. A heart attack had killed her instantly in the midst of her ordinary bedtime routine, washing her face, taking her medicinal potions, plaiting her long hair for the night.</p>
+<p>Following the formula, Hermione recited the spell in various rooms of the house and out in the garden in an attempt to summon Linda’s ghost. There was no response. Hermione wasn’t entirely sure the spell was working properly, but since nobody in the household had seen Linda’s ghost either, it seemed safe to assume that her spirit hadn’t lingered in or around the house.</p>
+<p>‘Mr Lewis, are you quite certain there was no foul play involved in Linda’s death?’ Malfoy enquired.</p>
+<p>‘My daughter was ill and she died of her illness. Nobody made any attempt to investigate. Even I have no doubts or suspicions on that score. We were very lucky to have little Li-Li with us as long as we did.’</p>
+<p>Mr Lewis couldn’t go to the cemetery with the detectives. His wife was upset and he was afraid to leave her alone. He gave them the most detailed directions he could to his daughter’s grave.</p>
+<p>* * *</p>
+<p>The overcast day was perfectly in keeping with the scene that unfolded before Draco and Hermione. To reach the wizarding section of Kensal Green Cemetery, you had to enter Kensalia Greensley’s crypt, descend to the very bottom and pass through the enchanted, flooded lower level to emerge on the other side, safe from prying Muggle eyes. The cemetery was old by wizarding and Muggle standards alike. Every stone surface, from railings, kerbs, leaning crosses, headstones and memorial statues to the grottoes of the family vaults, was covered in soft, inviting moss that made you want to stroke it.</p>
+<p>At Linda’s fresh grave Hermione recited the spell to summon a spirit.</p>
+<p>‘Veni, spiritus, ego vocavi te!’</p>
+<p>While Hermione murmured the incantation, Malfoy examined the messages of condolence on all the ribbons adorning the wreaths and the still fresh flowers on the young woman’s grave.</p>
+<p>‘How long does it take a spirit to answer your call?’ asked Malfoy.</p>
+<p>‘I don’t know. The description of the ritual didn’t say,’ Hermione admitted miserably.</p>
+<p>‘So how long do we wait?’ asked Malfoy.</p>
+<p>‘Half an hour?’ she suggested.</p>
+<p>Draco whistled.</p>
+<p>‘I can wait here if you’ve got things to do,’ Hermione offered. She hated having anyone witness a moment of uncertainty. Especially Malfoy!</p>
+<p>‘Oh no, Granger. What if she comes?’</p>
+<p>Malfoy wandered about looking at the neighbouring graves, reading the names, dates and epitaphs on the headstones. Hermione repeated the spell several more times, stressing different syllables and varying the intonation of the incantation.</p>
+<p>About fifteen minutes later an icy draught sprang up quite suddenly and a little breeze spun the fallen leaves that had collected in the corners of the railings into tiny whirlwinds. Hermione shivered and tried to burrow deeper into her warm tweed jacket. Suddenly Malfoy, who was on his way back to Linda’s grave, stopped short, his expression wary.</p>
+<p>Hermione turned. Behind her, hovering in mid-air and shimmering faintly, was a ghost. In the dull daylight the translucent apparition was barely visible. Great tatters of its torn robes rippled in the wind as though underwater. The ghost’s face suggested no great warmth of feeling. One thing was clear. This was certainly no ghost of Linda Lewis’s. The wrinkled face of an old woman twisted with rage and a crooked, knobbly finger pointed straight at Hermione. She took an instinctive step back. The old woman rasped,</p>
+<p>‘You! Was it you who summoned me? What do you want, you filthy little girl?’</p>
+<p>‘I’m looking for Linda Lewis’s ghost. This is her grave.’ Hermione tried to steady her voice and address the dead old lady as respectfully as possible.</p>
+<p>The ghost swept round Hermione and peered at the young woman’s headstone.</p>
+<p>‘There’ve been no ghosts here for a long time. A long time I’ve been here alone.’</p>
+<p>Hermione wasn’t quite sure how to talk to a ghost. The Hogwarts ghosts were spoilt for attention and company, and many were only too happy to strike up a conversation themselves. Hermione had no idea how to handle this old witch.</p>
+<p>Suddenly the old woman spoke of her own accord.</p>
+<p>‘But I saw that grave disturbed after the burial. Somebody wanted something here.’</p>
+<p>‘What do you mean? Did somebody dig up Linda’s body?’</p>
+<p>‘I’ve said my piece, girl!’ The ghost turned and began to drift away.</p>
+<p>‘Wait! Why are you here? Can’t you leave? I’d like to help you.’</p>
+<p>‘Fool! There’s no place for me there. There’s no place for me here. I punish myself, for I alone know what I truly deserve!’</p>
+<p>The ghost’s words sent a chill through Hermione.</p>
+<p>‘You mean you don’t want to leave? If you wanted to, could you?’</p>
+<p>‘I’ve seen it done more than once. All I’d have to do is forgive myself.’</p>
+<p>‘What about the ghosts who stay because they want revenge?’</p>
+<p>‘All they’d have to do is forgive somebody else!’ The old woman cackled and began to dissolve into thin air.</p>
+<p>* * *</p>
+<p>The whole affair was prompting some rather melancholy reflections on the futility of life. Hermione had classes at Hogwarts the next day and took the opportunity to ask the resident ghosts whether they could cease to be ghosts of their own free will or needed help to do it. Hogwarts’s ghostly population was divided. Some boasted that they could shed their spectral forms and move on whenever they pleased (though nobody quite dared to try), while others said it was their dearest wish and they couldn’t possibly manage it alone. In the end they shed no light on the matter whatsoever.</p>
+<p>That evening Hermione and Malfoy went to see Linda’s boyfriend, Norman Brooks. He’d invited them to his home, saying that lately he hadn’t felt up to going anywhere even moderately crowded, such as a café or restaurant. He lived in a spacious studio flat in a tower block in Muggle London.</p>
+<p>‘Good evening, Mr Brooks. We’re detectives. I’m Draco Malfoy and this is Miss Granger,’ Draco introduced them. ‘Mr Lewis is concerned about the fate of his daughter’s spirit and has hired us to find her ghost.’</p>
+<p>Taken aback, Norman stared blankly at the detectives.</p>
+<p>‘You’ve lost me. He’s hired you to find what? I mean, who? Does he think Linda’s alive?’</p>
+<p>‘No, no. He’s quite certain she’s dead. But he thinks her soul’s become a ghost and got lost somewhere round here.’ Malfoy waved his hands vaguely at their surroundings.</p>
+<p>‘What utter rubbish! Whatever gave him that idea?’</p>
+<p>‘Mr Lewis tried to contact her spirit through a medium and failed. So he thought she might have become a ghost and stayed behind somewhere.’</p>
+<p>‘This is ridiculous! What, do you think I’ve got my Linda’s ghost hidden away somewhere?’</p>
+<p>‘No, no, of course not! We don’t suspect you of anything, Norman. We’d just like to know a little more about what she was like, the circumstances of her death. Perhaps some very powerful attachment is keeping her from moving on. Or perhaps it’s all in her grieving father’s imagination.’</p>
+<p>Mr Brooks relaxed a little.</p>
+<p>‘There’s a special spell that can summon her spirit. With your permission, my colleague will cast it.’</p>
+<p>‘This is utter rubbish!’ Norman exploded again. ‘Old Lewis has gone completely round the bend! I’d have noticed if my Linda’s ghost was here! Get out! At least let her rest in peace now she’s dead!’</p>
+<p>So furious was Mr Brooks that he practically shoved Draco and Hermione out of the door. Since they were in Muggle London, reaching the nearest fireplace meant a walk to an Owl Post office disguised as a bird sanctuary.</p>
+<p>‘What do you think, Granger?’</p>
+<p>‘Well… I was surprised by Mr Brooks’s display of wounded dignity and that rather violent temper. He didn’t strike me as particularly impulsive when we first started talking.’</p>
+<p>‘Agreed. I thought it was odd too. What I can’t work out yet is whether he objects to us looking for Linda’s ghost or to Mr Lewis interfering in her life after death.’ Malfoy smiled wryly at the unintended pun.</p>
+<p>‘Do you think there was bad blood between them?’</p>
+<p>‘Let’s ask Mr Lewis.’</p></div><h2 id="g4">Chapter 4</h2><div class="txt"><p>Tracking down Mr Travers’s descendants proved no easy task. Lizzie struggled with it for days. In the end it was Draco who, through acquaintances of his mother’s, managed to locate a great-grandson, Jeb Adams, now living in London with his family. A change of surname somewhere along the line had made tracing the descendants so difficult.</p>
+<p>Draco felt decidedly odd questioning Jackie Adams, the wife of Travers’s great-grandson, about the ghost of her husband’s great-grandfather. He was after family stories, rumours, legends. Imagine his surprise when Mrs Adams cried, ‘So it’s true!’ leapt to her feet and dashed into the next room.</p>
+<p>Draco and Hermione exchanged bewildered glances. What on earth was going on? A few minutes later Jackie returned leading a boy of about eight by the hand.</p>
+<p>‘Björn, tell these people about Grandpa’s ghost,’ she said to the boy, then turned to the detectives to explain. ‘Our son Björn has a very lively imagination. When he told us he’d seen his great-great-grandfather’s ghost, we believed him at first. But since nobody else ever saw him, after a while we began to have our doubts. We thought he was an imaginary friend. It even became something of a family joke.’ She smiled and ruffled her son’s unruly curls. ‘Now I think he was telling the truth.’</p>
+<p>Hermione smiled at the boy, crouched down and held out her hand.</p>
+<p>‘Hello, Björn! I’m Hermione.’ The boy shook hands uncertainly, glancing back at his mother, who gave him an encouraging nod. ‘Will you tell us about your great-great-grandfather’s ghost?’</p>
+<p>‘You won’t believe me either,’ the boy muttered.</p>
+<p>‘Of course we will! We’re looking for him, you see.’ Hermione smiled. ‘The thing is, there’s a young woman who’s been made into a ghost against her will, and your grandpa might be able to help us find her.’</p>
+<p>‘He’s see-through and a bit chilly,’ the boy began, casting his mind back. ‘He comes to see me when there’s nobody about. He shouts a lot and says rude words.’ The boy giggled. ‘Mostly he just looks at me. Sometimes we play chess or he tells me stories. I was pleased at first when he came, but nobody else ever saw him because he’s always hiding. Everybody started saying they didn’t think I was telling the truth. They called me a liar!’ His lower lip stuck out indignantly. ‘I asked him to let the others see him, but he just swears.</p>
+<p>‘I’m cross with him and I’m not speaking to him any more,’ the boy concluded.</p>
+<p>‘Did you ask him why he won’t let the others see him?’</p>
+<p>‘Yes. He says they’re all fools and scoundrels and de-fec-tive,’ the child pronounced each syllable carefully, trying hard to remember, ‘and I’m the only real Travers. Grandpa’s always getting angry and swearing.’</p>
+<p>‘Björn, when did you first see him?’</p>
+<p>‘Don’t remember,’ said Björn.</p>
+<p>‘He started talking about it about two years ago,’ Mrs Adams put in.</p>
+<p>‘Did anything happen around that time? Did you move house, perhaps?’</p>
+<p>‘We moved to London before Björn was born.’ Mrs Adams thought for a moment. ‘That would have been about the time they settled the dispute over the estate of some distant relation of my husband’s.’</p>
+<p>‘Did you inherit anything?’</p>
+<p>‘Yes! Jeb got some land and a few boxes of old books and odds and ends.’</p>
+<p>Draco and Hermione exchanged glances. Hermione asked,</p>
+<p>‘Are those things still in the house?’</p>
+<p>‘Yes, I suppose so,’ Jackie said uncertainly.</p>
+<p>The detectives asked her to try to remember everything that had been in the boxes and gather it all in one place. Mrs Adams summoned the house-elves, gave them a few instructions and went off to her room to fetch something from there too.</p>
+<p>* * *</p>
+<p>Before long quite an impressive collection of antiques and books had assembled on the sitting-room coffee table. Hermione and Draco set about examining each item for concealed spells, traces of Transfiguration or anything of the kind.</p>
+<p>One antique box with a lid inlaid with mother-of-pearl and pearls caught Hermione’s eye. She turned it over in her hands and tested it for enchantments. Nothing obvious. And yet, given the size of the box, there seemed to Hermione to be far too little room inside it. Which suggested the possibility of secret compartments.</p>
+<p>Having finished examining everything else, Malfoy too turned his attention to the box. He took it from Hermione, turned it this way and that, shook it beside his ear and muttered several spells with his wand trained on it. Nothing happened. Then he began pressing the little pearls that stood proud of the lid, trying to slide them about. At last one of them gave. There was a quiet but distinct click and a second lid on the underside of the box sprang open a fraction. Everyone in the room looked at everyone else.</p>
+<p>Draco set the box in the middle of the table and eased the secret compartment open with his wand. Inside lay a mummified human finger.</p>
+<p>* * *</p>
+<p>‘And here’s Mr Travers,’ murmured Malfoy. ‘Granger, I think it’s time we had a word with Torquil Travers.’</p>
+<p>Hermione nodded and recited the spell to summon a spirit. After a little while the ghostly outline of an elderly gentleman materialised in the room.</p>
+<p>‘What the hippogriff?!’ roared the ghost in a fury. ‘How dare you summon me? Give me orders?! Do you know who I am?! And what’s that useless creature doing here?’ He pointed at Mrs Adams. In her astonishment she let the insult pass.</p>
+<p>‘Mr Travers, I’m Draco Malfoy,’ Draco introduced himself formally, hoping the Malfoy name would be familiar to the ghost and command a measure of respect. ‘I need to ask you a few questions.’</p>
+<p>He’d judged correctly. Travers’s ghost gave a stately nod.</p>
+<p>‘What can I do for you, Mr Malfoy?’</p>
+<p>‘Mr Travers, we suspect you became a ghost against your will. We’ve found a finger we believe to be yours.’ Draco indicated the box on the table. ‘We think it’s keeping you in this world.’</p>
+<p>‘We’d like to help you move on, if you wish,’ Hermione continued. ‘We’d like to understand how you became a ghost. Do you know anything about it?’</p>
+<p>The ghost bent over the table and examined the finger with interest.</p>
+<p>‘Yes, that’s my finger,’ he said after a few seconds. ‘It’s all that bastard Scott’s doing!’</p>
+<p>The ghost gave the assembled company a significant look. Seeing only bewilderment on their faces, he elaborated.</p>
+<p>‘My wife was expecting when I married her. Her young husband had been killed before he could become a father. Our eldest was no blood relation of mine. He took after those thick-headed Roswells in every particular! The same arrogant, ill-tempered, insolent little runt!’ Torquil’s ghost spat out the insults. ‘Later we had three children of our own. By the time Scott was grown nobody could handle him. He went to the bad. Gambled, drank, mixed with Muggles.’ The ghost gave a spectral spit. ‘Even his mother came to be disappointed in him over the years. I cut him off from the family, disinherited him and threw him out of the house. I was Head of the Department of Magical Law Enforcement at the Ministry. My lads had to haul him in for petty thuggery on any number of occasions. He was a disgrace to the family. When I died I discovered that he’d been nursing a grudge against me too. Somehow, by stealing a piece of my body, he’d brought my spirit back and bound me here as a ghost. He tormented me for years.’ The ghost fell silent for a moment, as though reliving those years of humiliation.</p>
+<p>‘Once or twice Scott let slip that he’d hired somebody to do it to me. After he died I moved here along with the receptacle containing that little piece of me. My great-grandson’s a milksop and his wife’s an empty-headed little philistine! I had no wish to show myself to them. But then I saw Björn. He’s so like me, like my father. My great-great-grandson’s a true Travers!’ The ghost’s eyes shone with pride. ‘I didn’t want to hide from him,’ Travers finished sadly.</p>
+<p>‘Mr Travers, please try to remember what Scott said about how he managed to trap you in ghostly form.’</p>
+<p>‘He never said anything specific. He just tormented me. There were several spells that let him pin me to a particular spot. He’d stand me in the wastepaper basket and keep me there for hours. He’d do vile things in front of me and I couldn’t leave,’ the old man recalled bitterly. ‘I tried to shut him out, take my mind elsewhere. Those years were hell for me.’</p>
+<p>‘Mr Travers, we’re looking for a way to help spirits move on when they’re ready. We could help you if you like.’</p>
+<p>‘For the time being I wish to stay with my great-great-grandson!’ Travers snapped and melted into thin air.</p>
+<p>‘I’ll leave you my card, Mrs Adams,’ said Hermione. ‘Perhaps you’ll manage to get on speaking terms with your late relative. When he’s ready, get in touch and we’ll do our best to help him.’</p>
+<p>‘Thank you,’ murmured Jackie, still stunned.</p>
+<p>* * *</p>
+<p>‘So where does that leave us?’ Malfoy mused, sitting at his desk with his eyes fixed on the ceiling. ‘It’s possible to bind a person’s spirit to this world after death. To do it you need a piece of the body. Which means we’ll have to exhume Linda’s body to establish whether someone’s done it to her.’ He drummed his fingers on the desk.</p>
+<p>‘Remember the old woman’s ghost at the cemetery saying something about Linda’s grave being robbed?’</p>
+<p>‘Yes, chances are someone desecrated the body and stole part of it.’</p>
+<p>‘How awful,’ Hermione said pensively. She stood by the picture window. ‘We’ve tried her home, the cemetery, the houses and flats of all her friends and relations, her workplace. No sign of her ghost anywhere.’</p>
+<p>‘Those closest to her say her life was an open book. No shady bits of unfinished business,’ Draco added.</p>
+<p>‘Let’s say that’s true,’ Hermione picked up the thread. ‘We’ve tried summoning her with the spell. We know now that it works.’</p>
+<p>‘Don’t forget we couldn’t use it in Brooks’s flat,’ Draco added. ‘And his whole manner was odd.’</p>
+<p>‘Yes, so far he’s the most suspicious character in the whole affair.’</p>
+<p>Hermione sat down at her desk and glanced at the hefty volume lying open there.</p>
+<p>‘I found a spell in one manuscript that will strip a spirit of its ghostly form. The trouble is, I think it’s Dark magic. I doubt it would be gentle enough with the ghost to simply usher it across to the other side. What do we do next?’</p>
+<p>‘Talk to Jonathan about exhuming his daughter’s body. I’d also like to keep an eye on Linda’s boyfriend. I think he’s hiding something. He’s far too jumpy.’</p>
+<p>‘What are you expecting to see, the two of them out for a stroll arm in arm, him and Linda’s ghost?’</p>
+<p>‘What do you suggest? Break into his flat and cast the summoning spell?’</p>
+<p>‘No. We’re not breaking into anybody’s flat. Perhaps we could try talking to him again?’</p>
+<p>‘I thought he made his point quite convincingly last time.’</p>
+<p>Hermione gave in and agreed with Draco that they might discreetly keep an eye on Norman Brooks for a while.</p>
+<p>* * *</p>
+<p>Linda’s father was deeply distressed by the suggestion that they exhume his daughter’s body. He was willing to consent, but only as a last resort. To spare his feelings Draco and Hermione decided to leave it to the very last, when every other lead, however tenuous, had come to nothing.</p></div><h2 id="g5">Chapter 5</h2><div class="txt"><p>On Friday, 28 October, Hermione spent the morning teaching at Hogwarts. As far as she knew, Draco was supposed to be following Norman Brooks. After school she dropped in at the office to catch up on the news. Lizzie, however, told her Draco still hadn’t been in. Hermione felt a vague uneasiness. If Mr Brooks had gone to work as usual, Draco would have come back to the office for lunch and to discuss their next move with her. If Malfoy wasn’t back yet, Norman Brooks must be up to something interesting. Or something had happened to Draco.</p>
+<p>* * *</p>
+<p>Hermione went to Brooks’s flat but found nobody home. She went downstairs to see the caretaker and introduced herself as an old friend of ‘Normy’s’ who’d come all this way to town to surprise her darling Normy and now — wouldn’t you just know it! — he was out and he wasn’t answering his phone. She was terribly upset, practically in tears, and had no idea what to do. Hermione pouted industriously, opened her eyes very wide and wrinkled her nose in an effort to make her eyes glisten. Might the caretaker have any idea where her dear friend could be?</p>
+<p>The caretaker, a balding little man with oily eyes that were busy devouring Hermione, explained that today was Friday, which meant ‘Mister Norm’ had gone off to his cottage by the lake. He’d been fishing there at weekends all autumn. Delighted, Hermione wondered whether such a clever, observant caretaker might happen to know where the cottage was.</p>
+<p>The little man furrowed his brow for a long time, trying to remember something, anything, and at last exclaimed happily,</p>
+<p>‘Got it! Harefield! There’s a lake out by Harefield, Pinesfield Lake. Used to go there with me dad when I was a lad. That’s where Mister Norm’ll be.’</p>
+<p>Hermione thanked him warmly and hurried away, much to the caretaker’s disappointment.</p>
+<p>From Brooks’s flat she went to his place of work, only to be told that lately he’d been working from home on Fridays, catching up on paperwork. His colleagues knew nothing about a weekend cottage on Pinesfield Lake.</p>
+<p>Having scoured the surrounding streets, cafés and alleyways for Draco and established that he was nowhere to be found, Hermione concluded that Norman must have gone to the cottage and Draco followed him there. Her sense of impending danger grew stronger by the minute.</p>
+<p>Hermione hurried back to the office to enlist Lizzie’s help in finding the exact address of Brooks’s cottage and the nearest Apparition point or fireplace.</p>
+<p>* * *</p>
+<p>By evening Hermione was standing at the fence of a small house right in the middle of a causeway thick with tall trees that divided the lake into a series of pools. It was dark and quiet. Lights shone in several windows.</p>
+<p>Hermione could sense an Anti-Apparition Shield around the cottage. This alarmed her still further, if that was possible. She didn’t know what to do.</p>
+<p>Her first priority was to find Draco and make sure he was safe.</p>
+<p>She circled the house as quietly as she could, lighting her way with a faint phosphorescent pool of light from her wand. She hoped Malfoy was somewhere close by, concealed among the trees and bushes under a Disillusionment Charm. When she’d come full circle without encountering Malfoy, Hermione swore viciously to herself. They’d have to devise some way of communicating in situations like this, she thought. Something like the enchanted Galleons. She couldn’t shake the thought that Draco might have been distracted at the very moment she passed and missed her, or that he might be somewhere deeper among the trees.</p>
+<p>After another circuit of the house Hermione forced herself to call a halt. She’d have to get over the fence and closer to the building. Remembering their conversation with Brooks, she doubted he’d be particularly pleased if she simply turned up on his doorstep asking, ‘Have you seen my colleague who’s been following you about all day?’</p>
+<p>Hermione meant to look in at a window and fervently hoped Draco was hiding somewhere inside the fence. She climbed carefully over it and began creeping towards the dimly lit windows. Just then a treacherous twig snapped loudly underfoot. The door flew open at once, as though Mr Brooks had been waiting for precisely that signal. He burst out of the house, his face contorted with rage, and levelled his wand menacingly at Hermione.</p>
+<p>The door opened so suddenly that Hermione’s heart seemed to miss a beat. She threw up her hands in a gesture of peace and said,</p>
+<p>‘Mr Brooks, it’s me, Hermione Granger! We spoke the other day.’ She was about to add something else soothingly innocuous, but Norman gave a nasty smile, said, ‘Excellent!’ and fired a Stunning Spell at her.</p>
+<p>‘Stupefy!’ And before Hermione had quite registered what had happened, he added, ‘Expelliarmus!’</p>
+<p>* * *</p>
+<p>Yanking the door open, Norman shoved her hard into a dark room. The instant she felt Brooks release her elbows Hermione spun round and backed away from the door. She tripped over something and landed painfully on her backside on the hard, cold floor. Brooks slammed the door with a tremendous bang.</p>
+<p>Hermione rubbed her arms where he’d gripped them to manhandle her into the cellar. There’d be bruises later, that was certain. Brooks had taken her wand.</p>
+<p>The room was dark, with only a dim, ghostly trickle of moonlight coming through a narrow window just below the ceiling. Once her eyes had adjusted a little, Hermione began cautiously feeling her way about. She discovered she was sitting against a wall. When her hand found the thing she’d tripped over, her blood ran cold. It was a person.</p>
+<p>It must be Draco. She tried to feel which end was his head and which his feet. As her eyes grew a little more accustomed to the dark she could make out the head of the man lying before her, a vague blur of unmistakable white.</p>
+<p>Hermione felt for a pulse in Draco’s neck. Suddenly her hand touched something sticky, warm and wet. She snatched it back in fright. Then she made herself sniff it. She thought she caught a trace of iron. A cold, clammy sweat broke out on the back of her neck. She felt sick. She scrambled to her feet and hurried to the window, groping blindly ahead with her clean hand to avoid bumping into anything. Perhaps in that faint light she could make out what was smeared all over her hand.</p>
+<p>As luck would have it, she did collide with a piece of furniture on the way, cracking her knee quite hard. But she was so frightened, so utterly overwhelmed by the horror of it, the sense that something had happened that could never be put right, that she didn’t even notice.</p>
+<p>Under the window she stood on tiptoe, stretching as high as she could to examine her hand. She didn’t like what she saw one bit. Her whole hand was covered in something dark. Finally, to make absolutely sure, Hermione plucked up her courage and gave her finger a quick lick. There was no longer any doubt. Blood.</p>
+<p>Hermione immediately thought the worst. Tears sprang to her eyes. Automatically she wiped her hand on her trousers and threw herself back down beside the man on the floor. She located his neck and wrist by touch and tried again to find a pulse. For one wild moment of joy she thought she felt a faint flutter under her fingers. An instant later she was certain there was no pulse and she’d imagined the whole thing.</p>
+<p>Panic seized her. Hermione realised she couldn’t possibly think straight while she was lurching from one extreme of emotion to the other. She sat back on her heels, straightened up and took several deep breaths. The pitch darkness was playing tricks on her. In her mind’s eye the entire floor was awash with blood. A little steadier after the breathing exercise, Hermione thought to put her ear to his chest. She couldn’t hear a heartbeat, but there was a faint smell of scorching and ozone.</p>
+<p>She tried to bring Draco round, patting his cheeks lightly and shaking him by the shoulders. She ran her hands over his arms, ribs and legs, feeling for wounds or broken bones. Finding nothing, she returned to his head. Whenever she touched Draco near his chest, the hairs on her arm stood on end and a tiny blue spark leapt between her fingertips and Malfoy’s body. Hermione thought Norman must have knocked Draco out with some sort of electric shock. Judging by the warmth of his body he hadn’t been like this long.</p>
+<p>Hermione tried to recall the first aid lessons she’d had at Scout camp one summer. Concentrating hard, she pieced together the sequence of events and began chest compressions. She couldn’t remember exactly how many times to press, but she remembered the rhythm very well. She remembered there’d been quite a lot of pushes when they’d practised as children. After about twenty-five compressions and two breaths into his mouth, she put her ear to his lips. Nothing happened. She couldn’t hear him breathing. Swearing, Hermione tried another round. Still nothing.</p>
+<p>She pumped and pumped, pumped and pumped at Draco’s heart. It felt like hours. In fact no more than three minutes had passed.</p>
+<p>And suddenly, on one of those rounds, just as Hermione was blowing hard into Malfoy’s mouth, he opened his eyes. She knew because his eyelashes tickled her cheek.</p>
+<p>‘Malfoy!’ Hermione called loudly, then caught herself and went on more quietly, ‘Malfoy, can you hear me?’</p>
+<p>Draco raised a hand to the back of his head, groaning softly.</p>
+<p>‘Granger, what were you doing?’</p>
+<p>‘Trying to save you.’</p>
+<p>‘By kissing me?’</p>
+<p>Hermione was taken aback. It occurred to her that people born and bred in the wizarding world might know nothing about Muggle resuscitation techniques. The relief she’d felt when Malfoy came round was so immense that now she actually found it funny that Draco thought she’d been kissing him.</p>
+<p>‘In fairy tales you’re always supposed to kiss Sleeping Beauty,’ Hermione said tartly. ‘How do you feel?’</p>
+<p>‘My head hurts like hell.’ Malfoy touched his chest. ‘And I think that’s going to come up in a burn. Granger, why were you kissing me?’ Draco asked again.</p>
+<p>Hermione rolled her eyes and deigned to answer.</p>
+<p>‘Muggles call it resuscitation. You do chest compressions, pressing down on the casualty’s chest, then blow air into their lungs. It’s called mouth-to-mouth.’ She paused. ‘Brooks took my wand and I couldn’t find yours either.’</p>
+<p>‘And you did all that to me?’</p>
+<p>‘Yes. What happened to you?’</p>
+<p>‘Brooks spotted me and immediately blasted me with some spell that looked like a bolt of blue lightning.’</p>
+<p>‘It must have been an electric shock. Are you getting any muscle spasms?’</p>
+<p>‘No, just a pain in my chest. Could be the spell, could be those Muggle whatsits of yours. And my head’s splitting. I must have hit it when I fell.’</p>
+<p>Malfoy tried to sit up. Hermione helped him, steadying him by the arm. Draco leaned back against the wall.</p>
+<p>‘Granger, you kissed me.’ Hermione could hear the smile in Draco’s voice.</p>
+<p>‘Oh, please give it a rest!’ she begged. ‘I did not kiss you!’</p>
+<p>‘Well? Did you like it?’ In the dark Hermione gave his shoulder a vicious pinch.</p>
+<p>‘Ow! Granger, I am wounded, you know.’</p>
+<p>Draco made a great show of rubbing the injured shoulder. Admittedly, in the dark nobody could see him do it.</p>
+<p>‘My first official order as director of the Protego Maxima Detective Agency. All employees are to carry spare wands in a concealed pocket somewhere next to the skin.’ He sighed. ‘Where are we?’</p>
+<p>‘A cellar. I haven’t had much of a look round. Stay there. I’ll see if I can find anything useful.’</p>
+<p>Hermione pushed herself upright against the wall and began feeling her way along it. She looked round. She could just make out the outlines of some simple furnishings. Stools, perhaps, or boxes. That might be a cupboard, or possibly a bit of wall jutting out. Hermione took a few steps towards the door Brooks had shoved her through. She felt about on the wall for a light switch, hoping this was a Muggle house and there’d be one close at hand. Unfortunately there wasn’t.</p>
+<p>Against the wall Hermione felt some boxes full of unpleasantly damp rags. As quietly and carefully as she could, she tried to shift the whole lot under the window and stack them up, hoping to open the window or knock the glass out. Meanwhile Malfoy slowly eased himself up the wall and stood for a few seconds fighting a wave of dizziness. There was a fine tremor in his right hand. He kept clenching and unclenching his fist hard, trying to regain control of the muscles.</p>
+<p>Suddenly the faintly shimmering figure of a woman floated out of the wall, bathing the cellar in a pale, ghostly silver light. Hermione spun round.</p>
+<p>‘Linda!’ she exclaimed.</p>
+<p>‘Yes, it’s me. Are you the people who’ve been looking for me? Did my father send you?’ The ghost’s voice was a rustle.</p>
+<p>‘Yes! How did you get here? How did you become a ghost?’</p>
+<p>‘It was Norman. I wanted to leave him. I started seeing him because I thought how hard it must be to live with someone who could die at any moment. Very few people would take that on, and I ought to be grateful to Norman for being willing to. But in time I realised what I felt was gratitude, not love. And that was unfair to him. I told him everything. He seemed to go mad! He cried, he shouted, he hit me. Then he crawled after me on his knees apologising. I was frightened. I said after all that we definitely needed some time apart. Two days later I died,’ the young woman said sadly.</p>
+<p>‘A few days after that I suddenly found myself a ghost here in this house. Norman told me he’d gone mad with fear at the thought of losing me. He’d fixed it so that now I belonged to him and could never leave.’</p>
+<p>‘Did you become a ghost because he killed you?’</p>
+<p>‘I don’t really know. He said something about knowing a man who could turn any dead person into a ghost, imprison them in some object so the ghost would have to stay wherever the object was. I’ve come to help you. After he locked you in here he went upstairs and paced about, wondering what to do next. In the end he got drunk and now he’s asleep.’ She pointed a ghostly finger at one of the boxes. ‘There’s an old Muggle tool kit in that box over there. There aren’t any spells on the window. You could prise the catch open or smash the glass. Once you reach the fence you’ll be able to Apparate.’</p>
+<p>Malfoy staggered over to the box the ghost had indicated. After rummaging about he pulled out a small case. He couldn’t get the clasp undone. His fingers wouldn’t do as they were told. Linda floated closer so Draco could see better by her ghostly glow. After some fumbling he got the case open and took out what looked like the heftiest object in it, a screwdriver. Swaying on his feet, Draco made his way back to Hermione and handed it to her.</p>
+<p>Hermione explored the window carefully with her fingertips. She could find no holes for fittings or catches, but the wooden frame holding the pane was rotten and oddly soft. With the sharp edge of the screwdriver she got under a splinter and tugged. It came away. Encouraged, Hermione dug away at the frame faster, occasionally tapping the glass with the screwdriver. Swearing softly under her breath, she worked on at speed.</p>
+<p>After a while she held one hand up as a precaution and gave the bottom of the pane a thump with her other fist. The glass flopped gently into her waiting palm. She took it in both hands, cutting herself, of course, and passed it to Draco. Hermione stuck the injured finger in her mouth and sucked it absently. Having carefully felt round the opening for any dangerous spikes, shards or splinters, she announced that they could climb out. On his second attempt Draco managed to join her on the makeshift platform she’d built out of cabinets, stools and boxes. He took her by the waist and lifted her up to help her through the window. Once outside she drew a blissful breath of fresh night air fragrant with grass, dew and earth. Turning, Hermione reached down a hand and Malfoy, catching hold of the sill with his other hand and hauling himself up, climbed out of the cellar too.</p>
+<p>They ran for the edge of the Anti-Apparition Shield as quickly and quietly as they could. Hermione caught Malfoy by the hand.</p>
+<p>‘I’m going to the Auror Office. You’re going to St Mungo’s.’</p>
+<p>‘Granger, I feel fine.’</p>
+<p>‘You could barely drag yourself along just now, you kept stumbling and you still can’t catch your breath,’ she countered. ‘You said I’d get to make decisions too.’</p>
+<p>Draco ground his teeth.</p>
+<p>‘Fine,’ he muttered and Disapparated on the spot.</p>
+<p>Hermione breathed a sigh of relief. Glancing back at the house in the shadow of the trees, she saw Linda.</p>
+<p>‘Come back for me,’ came the faint rustle of the girl’s voice.</p>
+<p>‘Of course!’ Hermione whispered and Disapparated.</p></div><h2 id="g6">Chapter 6</h2><div class="txt"><p>Having gone straight to the Auror Office after escaping from Brooks’s cottage, Hermione found herself in Struggler’s office. Much to her surprise the Head of the Auror Office had listened to her account with a perfectly serious expression, dispatched a team at once to arrest Norman Brooks and was now looking thoughtfully at her, drumming his fingers on the desk.</p>
+<p>With the adrenaline still racing through her veins, Hermione could barely restrain herself from having it out with Struggler, both about his prejudice against Malfoy and the agency and about the missing file on Mr Trent’s illegal garden. Thank Merlin, Struggler broke the silence first.</p>
+<p>‘Miss Granger, I’m afraid our relationship has taken a rather different course from the one I envisaged after our first meeting.’ Hermione made a noncommittal noise as Struggler scrutinised her face. ‘I was a little surprised by the radical change in your opinion of Mr Malfoy…’ He paused. Hermione pressed her lips into a thin line. ‘Still, that’s your prerogative. After all, you’re young and he’s a very attractive man…’</p>
+<p>Hermione gasped with indignation, casting about for something to say in her defence. Watching her, Struggler smiled and raised his hands placatingly.</p>
+<p>‘Forgive me, Miss Granger. Perhaps I’ve misinterpreted your motives.’ He looked at her expectantly.</p>
+<p>‘Ahem. Ahem.’ Hermione had to clear her throat to get her suddenly hoarse voice under control. ‘Mr Malfoy offered me an opportunity which I believe will broaden my horizons…’ Hermione was trying to marshal her thoughts, choosing her words with care. Struggler’s insinuation offended her quite as much as his sheer effrontery appalled her.</p>
+<p>‘Precisely my point.’ The Head of the Auror Office gave a nasty little smirk.</p>
+<p>Hermione flushed at what she took to be a suggestion that she stood to gain something of a decidedly intimate nature from her association with Malfoy. She was getting thoroughly angry with Struggler, and it suddenly struck her that the man opposite her was, after all, the Head of the Auror Office. Chances were he was deliberately making her uncomfortable to study her reactions rather than indulging in a spot of cheap innuendo.</p>
+<p>Hermione narrowed her eyes a fraction as she studied the man across the desk. The thought that he was playing a game with her helped her collect herself and calm down. She decided to play along with her former, if very brief, superior.</p>
+<p>Assuming an expression of deeply wounded dignity and remembering to put a tremor in her voice, Hermione began,</p>
+<p>‘Mr Struggler, with all due respect, I see no reason to account to you for my motives in matters which do not…’ Hermione never got to finish her rebuke.</p>
+<p>‘My dear Miss Granger, Merlin forbid! Nothing could have been further from my mind than to give offence!’ The flicker of satisfaction that crossed Struggler’s face, however, told Hermione otherwise.</p>
+<p>It was as though he’d made a private bet and won. He’d got precisely the reaction he’d counted on. Interesting, thought Hermione. Meanwhile Struggler went on,</p>
+<p>‘It seems I ought to have taken Malfoy’s plans to set up an agency seriously from the outset. On the whole I’ve no objection. This latest case of yours, the smuggling of souls, strikes me as extremely serious. I’ve heard rumours that such a thing was possible. And I’d like access to your findings.’ Hermione raised a single eyebrow in surprised scepticism. ‘Yes, indeed,’ Struggler confirmed with a chuckle. ‘A spot of “interdepartmental” cooperation. I’m well aware that essentially we’re in the same line of work. People may not always find it convenient to have us involved, however. For my part I’m prepared to offer you the full backing of my department, access to our intelligence and whatever manpower you need.’</p>
+<p>Hermione’s mouth fell slightly open in surprise. So much for her chosen role of cool observer.</p>
+<p>‘In exchange for what?’ she managed.</p>
+<p>‘Your loyalty.’ Seeing the suspicion in Hermione’s eyes, Struggler elaborated. ‘I like this venture of yours. I remember Malfoy’s eye for detail and his doggedness. I also appreciate how much he values his freedom. I’d hate to see the enterprise fail. I’m prepared to give you carte blanche and see what comes of it.’</p>
+<p>Struggler was looking at Hermione quite openly now, as though to say the games were over and he was waiting for her answer.</p>
+<p>Hermione cleared her throat.</p>
+<p>‘I think this is a wonderful opportunity for Protego Maxima…’</p>
+<p>‘Excellent!’ Struggler interrupted, springing out of his chair.</p>
+<p>He shook Hermione’s hand and opened the door.</p>
+<p>‘Naturally you’ll want to discuss it all with your partner.’ Struggler, of course, laid particular emphasis on the last word.</p>
+<p>Hermione duly glowered at her former boss, giving him the expected reaction. Struggler smiled in satisfaction and invited her to wait for the Aurors to bring Mr Brooks in and sit in on his questioning.</p>
+<p>Hermione was torn. On the one hand, for a tiny detective agency that had barely opened its doors, an offer like that from the Head of the Auror Office was a gift from heaven. On the other, she was almost certain Struggler was trying to manipulate her. She simply couldn’t see what he stood to gain by it.</p>
+<p>Hermione decidedly disliked the Head of the Auror Office and his studied boorishness. She couldn’t fathom his motives and had no idea what to expect of the man.</p>
+<p>* * *</p>
+<p>Norman Brooks had to be levitated into the Auror Office. He was blind drunk and dead to the world. It was decided to let him sleep for now to give the Auror in charge of the investigation time to get to grips with the case.</p>
+<p>Hermione was dispatched to Brooks’s cottage to find the object anchoring Linda’s spirit. It proved to be a little cardboard box painted with a paisley pattern and tied with a shimmering silk bow. Inside lay a young woman’s slender, mummified little finger.</p>
+<p>The box took very little finding. Linda herself told them where to look. It also contained a lock of hair and a little dried leaf of some sort.</p>
+<p>‘I gave him that myself, you know,’ the girl’s ghost sighed sadly. ‘Last Christmas. There was a silver collector’s coin in it. Norman collected them. He was so upset when he missed out on one like it at an auction. And I remembered.’ She gave a sob. ‘Why did he do this to me?’</p>
+<p>Hermione sighed. She felt desperately sorry for Linda. She wondered at the sheer force of the selfish love that had driven Brooks to do such a thing. They knew now that he’d imprisoned his beloved in the form of a ghost, but Hermione suspected him of her murder too. There was no denying a certain sinister romance to the whole affair. Hermione, however, would far rather have heard it as a tale told by Lavender at night in the Gryffindor girls’ dormitory than stand here watching Linda’s ghostly tears.</p>
+<p>Hermione hoped it was something about Brooks himself. An unwillingness to lose or to share. Something in his childhood. She was afraid to think there might be feelings like that, sensations powerful enough to drive anyone to commit a crime. To make you act in defiance of common sense and another person’s free will. She both wanted and didn’t want to feel something like that herself. It frightened her, though she hoped there was enough in her own make-up to channel that torrent of feeling into something constructive. And sometimes she was afraid she’d never feel anything like it at all. That Professor Trelawney had been right all those years ago when she’d lamented Hermione’s rational turn of mind.</p>
+<p>By the age of twenty-four Hermione had somehow managed never to fall in love. There’d been nice boys who’d fancied her, there’d been Ron and Viktor. But in truth she’d felt nothing very much for any of them. It had all been something of an experiment, an attempt to be normal. And all those ‘relationships’ had soon fizzled out. The one good thing about it was that she and Ron hadn’t got very far, so there was nothing now to spoil the easy friendship between them.</p>
+<p>Hermione was no longer a virgin, of course. Curiosity, a generous quantity of alcohol, a nice-looking boy from another tutorial group and problem solved. The experience had left Granger distinctly unimpressed, however. It had barely hurt and on the whole it had been pleasant, but she hadn’t felt anything terribly special. Of course she hadn’t had an orgasm that time. Hermione had hardly expected to on losing her virginity. Orgasms in general were a complicated business. She had them reliably enough when she masturbated and explored her own body, but pleasant as the sensations were, they were so faint that Hermione seldom felt any particular urge to repeat the experience. The process of getting aroused, of responding to another person, seemed infinitely more vivid and exciting than anything that followed, even the moment of release itself.</p>
+<p>This side of life only ever occurred to her when she was slightly tipsy. Then, quite suddenly, she’d want it so badly her eyes stung. Someone warm and solid beside her, looking at her with a fierce, all-consuming hunger, someone who needed her and wanted all of her, mind, soul, will and body.</p>
+<p>* * *</p>
+<p>The box containing Linda’s finger, and consequently her ghost, was taken to the Auror Office in the hope of finding some clue to the identity of the wizard who’d done this to her. Mr and Mrs Lewis were invited to join them. In one of the staff rooms Linda’s parents and their translucent daughter could now be seen weeping inconsolably together.</p>
+<p>Hermione promised the Lewises she’d do everything in her power to find a way to help Linda’s spirit move on.</p>
+<p>The Aurors, meanwhile, would have to question Brooks, track down the wizard trading in ghosts, search the Lewises’ house and possibly even exhume Linda’s body. Brooks was now suspected of her murder too.</p>
+<p>It was very late by the time Hermione was free to go. She was physically and emotionally exhausted. Still, she found a last reserve of strength to go to the hospital and see how Malfoy was doing.</p>
+<p>To Hermione’s great surprise Draco wasn’t at St Mungo’s. A young Healer who, as Hermione had rather hoped, remembered Malfoy told her that he’d been put into a healing sleep on admission. The electric shock had done serious damage to several of his body’s internal systems. As protocol required, his next of kin, in this case his mother, had been informed of his admission. And only a short while ago Narcissa Malfoy had arrived at the hospital accompanied by the family Healer. The young woman’s eyes positively lit up as she described the sumptuous elegance of Mrs Malfoy’s outfit. Having visited her sleeping son, Narcissa had consulted the Healer-in-Chief at St Mungo’s and the family Healer and insisted on taking Draco back to the Manor.</p>
+<p>A little irritated by the wealth of detail in the chatty young woman’s account, Hermione nevertheless thanked her and went straight to Malfoy Manor via the visitors’ fireplace.</p>
+<p>Standing in the dim hall, Hermione once again felt awkward, unsure what to do next. As she’d done before, she called for Tinky. The house-elf didn’t keep her waiting, appearing before Hermione with a muffled pop.</p>
+<p>‘Hello, Tinky! Do you remember me? I work with Draco.’ When the elf nodded, Hermione went on, ‘He was hurt today, but they brought him back here from hospital… I wanted to know how he was. Do you know anything?’</p>
+<p>‘Young Master is very pale and sleeping very soundly,’ squeaked the elf. ‘Mistress told Tinky to bring you to her,’ she added, seizing Hermione’s hand.</p>
+<p>Hermione wanted to decline. She felt uncomfortable in Narcissa’s company and was just about to flap her hands in protest when the nimble little elf robbed her of the opportunity, whisking her instantly away into the depths of the Manor. They found themselves before a door standing slightly ajar. Hermione had been in this part of the house before and guessed this was Draco’s bedroom. Again she had no time to protest. Tinky was already knocking and, pushing the door a little further open, announced,</p>
+<p>‘Miss Hermione, Mistress.’ With a small bow she vanished.</p>
+<p>Hermione gave a resigned sigh and, hearing a ‘Come in!’ stepped inside.</p>
+<p>Hermione had never been inside Malfoy’s bedroom before and couldn’t resist taking a good look round. Though there was precious little to look at. Malfoy, it turned out, had a taste for minimalist interiors. Hermione knew the term from leafing through decorating magazines in the waiting room at her parents’ practice. She’d never have suspected Draco of such tastes, however, and the sight that greeted her left her quite staggered. She’d expected Rococo. Empire style at the very least. Lots of gold, ornate plasterwork, emerald green.</p>
+<p>The room lay in a cosy half-light, so Hermione couldn’t fully appreciate the interplay of charcoal grey and a grey so pale it was almost white. The boundaries between light and dark wove an intricate pattern wherever they met, across the floor, up the walls, over the ceiling. The bed was set deep in an alcove with a floor-to-ceiling picture window overlooking the garden. The ceiling of the alcove was a skylight, or possibly a glazed section of the sloping roof. Hermione didn’t know quite what to call it, but she realised the bedroom was on the uppermost of the Manor’s three floors. And thought how lovely it must be to fall asleep looking at the stars.</p>
+<p>The bed, an enormous plain rectangle without a headboard, seemed to float in mid-air.</p>
+<p>To the left of the sleeping area was a door, presumably to the bathroom. To the right of the entrance, opposite the bed, stood a long black desk of striking simplicity. Essentially it was a single slab bent down at right angles at either end to form the legs. Peer as she might, Hermione couldn’t tell what it was made of. The whole thing looked as though it had been carved from a single block of some smoothly polished stone. Beside it stood a chair with a bent steel frame and a leather seat and back studded with rivets.</p>
+<p>To the left of the door a fire crackled cosily in a stark rectangular recess of marble. And that was the entire furnishing of the room. In the right-hand wall Hermione noticed recesses that apparently served as bookshelves. They stopped just short of the bed, probably to allow for a built-in wardrobe.</p>
+<p>Draco lay asleep under the covers. Beside him, at the head of the bed, sat Narcissa in a richly ornamented armchair that looked utterly alien in these surroundings. At the sight of Hermione she rose abruptly and crossed to where the girl hovered uncertainly in the doorway.</p>
+<p>Hermione murmured a greeting.</p>
+<p>‘I wanted to see how Mal… Draco…’ she began timidly.</p>
+<p>‘The Healers say he’ll be back to normal tomorrow. I was hoping to see you. Hermione, tell me what happened,’ Narcissa demanded.</p>
+<p>‘Er… Mal… Draco,’ Hermione stumbled, ‘was following a suspect earlier today. The man must have spotted him and stunned… Draco… with some sort of energy spell. Disarmed him and locked him in the cellar of his country cottage. When Draco didn’t turn up for lunch I got worried and went looking for him. I ended up locked in the same cellar, actually. We escaped. Draco went straight to St Mungo’s and I went to the Auror Office. They’ve already arrested the man, Norman Brooks.’</p>
+<p>‘Merlin Almighty!’ Narcissa implored. ‘I do so hate this agency idea of his. I’m beside myself with worry!’ she lamented.</p>
+<p>Hermione didn’t know what to say. She felt awkward. Since getting to know Draco again she’d come to see him as a man, a grown, independent adult. But to Narcissa he was her son, still a child. Her own mother would probably worry herself sick too if she knew in detail, instead of in the broadest terms, what her only daughter was up to. Hermione felt as though she were being told off by the parents of a drunken friend she’d failed to keep an eye on, having got pretty well plastered herself.</p>
+<p>‘Well,’ Hermione drew the word out, ‘I’m glad M… Draco’s all right… will be… I’ll go home now?’ That last bit had come out almost as a question and Hermione gave herself a mental scolding for it.</p>
+<p>‘Yes, yes, of course.’ Already making her way back to her son’s bedside, Narcissa looked straight through her. ‘You can use this fireplace. Draco opened it to you ages ago.’</p>
+<p>Flustered, Hermione mumbled an indistinct farewell and stepped into the fireplace. It took her a little while to locate the small recess in the wall containing the Floo powder. With one last glance at Narcissa’s drooping shoulders she finally went home.</p></div><h2 id="g7">Chapter 7</h2><div class="txt"><p>Hermione had been holed up in the Hogwarts library since early Saturday morning, trying to find out how to help Linda’s ghost. Towards lunchtime Harry tracked her down there with news.</p>
+<p>‘Lively chap, your Brooks!’ Harry snorted. ‘As soon as he’d slept it off and realised where he was, he went for Bishop and Totty. No idea what he hoped to achieve.’ Harry scratched the top of his head. ‘The lads pinned him down and pumped him full of Calming Draught and Veritaserum.’</p>
+<p>Hermione looked expectantly at her friend. Harry sighed.</p>
+<p>‘He killed Linda.’ Hermione drew a sharp breath. Harry took off his glasses and polished them. ‘Brooks switched the potion that regulated her heartbeat for one that stimulated the heart. Joshua said the poor girl didn’t stand a chance.’</p>
+<p>‘Why did he do it…?’</p>
+<p>‘He was afraid Linda would leave him. Brooks said he couldn’t bear even to think about it.’</p>
+<p>‘And you lot keep telling me, “Fall in love, go on, fall in love,”’ Hermione muttered. ‘How did Linda become a ghost?’</p>
+<p>‘Oh! That’s where it gets complicated. Brooks doesn’t know the wizard’s name and he’s never seen his face. Somebody let it slip to him once. You have to put an advert in the Daily Prophet on a Wednesday, worded just so. Then you get a message telling you how much to pay and where to leave the money and the name of the person whose spirit you want. Do all that and after a while a parcel arrives…’ Harry paused. ‘Struggler’s planning Operation Soulcatcher. He’s so pleased with himself you’d hardly know him. Did you speak to him yesterday?’</p>
+<p>‘Yes. It was a strange conversation. First he made all sorts of vile insinuations and then suddenly he offered to help. “We’re in the same line of work, after all,”’ Hermione mimicked. ‘I don’t think I like him.’</p>
+<p>‘Oh, believe me, you’re in good company!’ Harry chuckled. ‘But credit where it’s due, Struggler really does a lot for the Auror Office. He’s not afraid to try new things. As a person, yes, I agree, you wouldn’t invite him to your gran’s birthday party. But as Head of the Auror Office he’s a bold innovator and reformer.’</p>
+<p>Hermione smiled faintly.</p>
+<p>‘How’s Malfoy?’</p>
+<p>‘He took quite a beating yesterday. Narcissa’s taken him back to the Manor.’</p>
+<p>‘When he was with us Malfoy was always itching to get out “in the field”. Wonder how he liked it,’ Harry grinned.</p>
+<p>‘Harry! If I didn’t know you better I’d think you were gloating. He could have died yesterday, you know.’</p>
+<p>Harry sobered.</p>
+<p>‘Ginny’s in my ear every day telling me you shouldn’t be doing this. And that Draco’s going to land you in it.’</p>
+<p>‘You know… I’ve been thinking about that. Well, I take it for granted Malfoy’s going to land me in it.’ Hermione winked at Harry and went on. ‘I mean the danger in general. And you know… Godelina came to you lot, didn’t she? I doubt you’d even have given Lewis a hearing. And we were able to help them.’ Hermione smoothed the parchment on the table and gave a wry smile. ‘It’s a miracle neither of us was seriously hurt, and we’ve our own carelessness and inexperience to blame for that. I think we can do something about both.’</p>
+<p>Hermione was silent for a moment, then looked Harry straight in the eye.</p>
+<p>‘But we were able to help.’</p>
+<p>Harry patted his friend’s shoulder.</p>
+<p>‘I told Ginny almost exactly the same thing.’ Harry smiled.</p>
+<p>‘Harry! How come you’re not worried yourself?’ Hermione was suddenly curious.</p>
+<p>‘I don’t know. I have faith in Malfoy. He’s trained, observant and quick on his feet. I have faith in you. You’re sensitive, sensible and resourceful. I have faith in the pair of you. Somehow I feel quite easy about it.’ Harry paused to study his hands, then added with a sly glint in his eye, ‘A tipsy Ron at a Peddle Cannons match gives me far more cause for concern.’</p>
+<p>Hermione snorted, remembering a couple of delicate situations at the stadium.</p>
+<p>‘What about Halloween?’ Harry changed the subject.</p>
+<p>‘Still on. Monday from six onwards, Joy’s expecting us all in the “sinister dungeons of Hogsmeade”.’ Hermione couldn’t help rolling her eyes. ‘Between them he and Lizzie have talked my ears off about that party.’</p>
+<p>‘Ahem.’ Harry grinned. ‘Who’s coming?’</p>
+<p>‘Well… I invited everybody.’ Hermione smiled. ‘Fair warning, we’re expecting a Slytherin contingent too.’</p>
+<p>‘I gathered.’ Harry pondered something for a moment, then asked, ‘How are you getting on with releasing ghosts from their spectral forms?’</p>
+<p>Hermione sighed and waved a hand at the mountain of tomes on the table.</p>
+<p>‘There you are. Though I have found something interesting.’ She glanced at her wristwatch. ‘I’m meeting Flitwick and Isabel Monty at the office at four. Isabel’s a medium. We’ll see what we can come up with.’</p>
+<p>Harry kissed Hermione on the cheek and left her with a parting ‘I have faith in you!’</p>
+<p>* * *</p>
+<p>‘Forgive us, Life, who held a part of you behind.</p>
+<p>We dared to stretch her journey past its end.</p>
+<p>She taught us we can love and still let go,</p>
+<p>Can trust the call that draws us to your wholeness…’ Isabel’s lilting voice intoned the lines in a steady chant. The Romani woman stood on the cliff, gazing into the setting sun.</p>
+<p>A little way off, Filius Flitwick softly echoed Isabel’s chant in Latin. Hermione watched the translucent Linda, who was smiling as though at last she could feel something again.</p>
+<p>Mrs Lewis, her face buried in her husband’s shoulder, couldn’t bring herself to look at her daughter. Jonathan couldn’t take his eyes off her. He didn’t even blink, drinking in every detail of the scene as though trying to burn a photographic negative on to his retina.</p>
+<p>Isabel signalled to Hermione, who began tracing intricate runes in the air, murmuring, ‘Texere in spatium!’<sup><a href="#note1" id="ref1">(1)</a></sup> ‘Redire domum…’<sup><a href="#note2" id="ref2">(2)</a></sup> Hermione raised her voice.</p>
+<p>With the faintest of smiles Linda floated over to say goodbye to her parents. She ran translucent fingers down her father’s wet cheek. She kissed her mother with weightless lips and something seemed to give way inside Mrs Lewis at last. She broke into great sobs, a low wail escaping her with each shuddering breath. Her little black-clad figure crumpled in her husband’s arms. Linda drifted away from her parents, looked from Hermione to Isabel to Flitwick, smiling warmly at them all, and nodded to Hermione.</p>
+<p>Over Isabel’s singing, Flitwick’s murmuring and Mrs Lewis’s weeping, Hermione cried out, feeling a tear creep down her cheek,</p>
+<p>‘Vade, deinceps in oblivion!’<sup><a href="#note3" id="ref3">(3)</a></sup></p>
+<p>Suddenly a light breeze sprang up. Somehow it was blowing upwards from below, lifting the hems of their robes and playing with their hair. Linda began to shine brighter and brighter until at last a blinding flash made them all screw up their eyes.</p>
+<p>When Hermione had blinked the light out of her eyes, Linda was gone from the cliff. The sun gave a last warm wink of farewell and slipped below the horizon.</p>
+<p>THE END</p>
+<p>To be continued</p>
+<p id="note1">1) Weave yourself into space!</p>
+<p><a href="#ref1">Back to the text</a></p>
+<p id="note2">2) Return home…</p>
+<p><a href="#ref2">Back to the text</a></p>
+<p id="note3">3) Go forth into oblivion!</p>
+<p><a href="#ref3">Back to the text</a></p></div><nav class="pn"><a href="154090.html"><span>← Part 2</span>Flufflings</a><a href="156148.html"><span>Part 4 →</span>A Sinful, Slutty Outfit</a></nav></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>

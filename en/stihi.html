@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Maria — Poetry</title>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;
+  --serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px;display:flex;justify-content:space-between}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:72px;align-items:end}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:46ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.hero figure img{width:100%;aspect-ratio:3/2;object-fit:cover;filter:grayscale(1)}
+.hero figcaption{font-size:12px;color:var(--muted);margin-top:10px}
+
+.toc{max-width:1240px;margin:56px auto 0;padding:0 48px;display:flex;gap:8px;flex-wrap:wrap}
+.toc a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);font-size:13px;font-weight:500;text-decoration:none;color:var(--muted);transition:background .2s,color .2s}
+.toc a:hover{background:var(--card);color:var(--ink)}
+
+article{max-width:1240px;margin:0 auto;padding:96px 48px 0}
+.meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:14px;align-items:center}
+.meta b{width:7px;height:7px;border-radius:50%;background:var(--dot)}
+article h2{font:500 clamp(40px,5vw,64px)/1 var(--serif);letter-spacing:-.01em;margin:14px 0 30px}
+.poem{font:500 clamp(21px,2vw,26px)/1.45 var(--serif)}
+.poem p{margin-bottom:1.1em}
+.poem span{display:block;padding-left:1em;text-indent:-1em}
+.rec{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;background:var(--card);border:1px solid var(--line);border-radius:999px;margin-bottom:32px;max-width:520px}
+.rec .pl{flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center}
+.rec .pl svg{width:16px;height:16px;fill:currentColor}
+.rec .pl .pa{display:none}
+.rec.on .pl .pa{display:block}
+.rec.on .pl .pp{display:none}
+.rec .tl{font-size:13px;font-weight:500;white-space:nowrap}
+.rec .bar{flex:1;height:3px;background:var(--line);border-radius:2px;position:relative;cursor:pointer;min-width:60px}
+.rec .bar i{position:absolute;left:0;top:0;bottom:0;background:var(--dot);border-radius:2px;width:0}
+.rec .tm{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+
+@media (max-width:900px){
+  .top{padding:20px 16px 0}
+  .hero{grid-template-columns:1fr;gap:32px;padding:44px 16px 0}
+  .toc{padding:0 16px;margin-top:40px}
+  article{padding:64px 16px 0}
+  .rec{max-width:none}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+</style>
+<link href="/language.css" rel="stylesheet"/>
+<script defer="" src="/language.js"></script>
+</head>
+<body>
+<a aria-label="Русский" class="language" href="/stihi.html" hreflang="ru" lang="ru">RU</a>
+<div class="top"><a href="./"><svg viewbox="0 0 24 24"><path d="M15 5l-7 7 7 7"></path></svg>Works</a></div>
+<header class="hero">
+<div>
+<h1>Poetry<i></i></h1>
+<p>2011–2022.</p>
+</div>
+<figure><img alt="Maria in front of the mural in her room" src="/img/stihi_room.jpg"/><figcaption>The lost mural in my room</figcaption></figure>
+</header>
+<nav class="toc">
+<a href="#s1">Dance</a>
+<a href="#s2">***</a>
+<a href="#s3">The Blogs Fell</a>
+<a href="#s4">A Voice in My Head</a>
+<a href="#s5">To the Lout in the Queue</a>
+</nav>
+<article id="s1">
+<div class="meta"><b></b>2014 · mysticism and esoterica</div>
+<h2>Dance</h2>
+<div class="rec" data-src="/audio/stihi-tanec.mp3"><button aria-label="Listen" class="pl"><svg class="pp" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg><svg class="pa" viewbox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></button><span class="tl">Read by the author in Russian</span><span class="bar"><i></i></span><span class="tm">0:34</span></div>
+<div class="poem"><p><span>What is dance to you — a sequence of positions?</span><span>And to that woman there, a marriage contract?</span><span>To me it is the force of concentration,</span><span>A charge coiled tight and strong.</span></p><p><span>Close your eyes, imagine lives entwined</span><span>And feel beneath your feet the very stuff</span><span>You are and always were.</span><span>Feel how it yields.</span></p><p><span>All around you matter has a spring to it,</span><span>It springs with physics and responds</span><span>To movement. You begin.</span><span>Space, your partner, will lead.</span></p><p><span>And if you add a thought</span><span>You risk a beating heart,</span><span>A rush of energies, a voice from space</span><span>Saying “Hello!”</span></p></div>
+</article>
+<article id="s2">
+<div class="meta"><b></b>2014 · blank and free verse</div>
+<h2>***</h2>
+<div class="rec" data-src="/audio/stihi-zvezdy.mp3"><button aria-label="Listen" class="pl"><svg class="pp" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg><svg class="pa" viewbox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></button><span class="tl">Read by the author in Russian</span><span class="bar"><i></i></span><span class="tm">0:42</span></div>
+<div class="poem"><p><span>I think it only fair to say</span><span>That if you find no ground beneath your feet,</span><span>Whose very existence is, mind you, in doubt,</span><span>You still have to find some ground.</span><span>And it matters that it take material form,</span><span>A likeness of your hopes and dreams</span><span>That look absurd from outside and so stir the spirit,</span><span>Provided, of course,</span><span>There is such a thing as spirit in this world.</span><span>It seems so natural</span><span>To stand with both feet on your own head,</span><span>Yet such is the illogic of consciousness</span><span>We line up in chains for one another</span><span>Where to shake the hand of your neighbour</span><span>You have to bang your head against a wall.</span><span>To speak and know that you’ve been heard,</span><span>Close your eyes, painfully interlock your lashes,</span><span>Spread your arms and fly to meet the floor-ceiling.</span><span>2011</span></p></div>
+</article>
+<article id="s3">
+<div class="meta"><b></b>2022 · satirical verse</div>
+<h2>The Blogs Fell</h2>
+<div class="rec" data-src="/audio/stihi-blogi.mp3"><button aria-label="Listen" class="pl"><svg class="pp" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg><svg class="pa" viewbox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></button><span class="tl">Read by the author in Russian</span><span class="bar"><i></i></span><span class="tm">0:18</span></div>
+<div class="poem"><p><span>The blogs fell.</span><span>The good got trampled…</span><span>Good gods, can you be right?!</span></p><p><span>Did you glide in the distance,</span><span>Did you give us the colour of fawn,</span><span>To hell with contrast?</span></p><p><span>Just in time to feed it,</span><span>Just in time to rig the count —</span><span>The colour of azure.</span></p><p><span>The blogs fell, the mists of</span><span>Bali</span><span>Straining to see.</span></p></div>
+</article>
+<article id="s4">
+<div class="meta"><b></b>2014 · religious verse</div>
+<h2>A Voice in My Head</h2>
+<div class="rec" data-src="/audio/stihi-golos.mp3"><button aria-label="Listen" class="pl"><svg class="pp" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg><svg class="pa" viewbox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></button><span class="tl">Read by the author in Russian</span><span class="bar"><i></i></span><span class="tm">0:57</span></div>
+<div class="poem"><p><span>How strange — I was afraid to say it</span><span>But with you I feel I can.</span><span>I hear a voice inside my head.</span><span>It goes by the name of God.</span></p><p><span>I drove it off, I kept my distance</span><span>And all the while it quietly weeps,</span><span>Though what it loves above all else is swearing</span><span>A holy blue streak in a general’s voice.</span></p><p><span>It tells me how things ought to be,</span><span>How there is one life we all share.</span><span>It whispers sundry truths to me</span><span>And tells me long, long fairy tales.</span></p><p><span>It says we made up money,</span><span>It’s too soon for it to be the measure of things.</span><span>It calls patience love</span><span>And scolds us for our suffering.</span></p><p><span>It sings to me in an angel’s voice</span><span>And sends goosebumps down my limbs.</span><span>You yourselves could have been eternity,</span><span>But pi crept into the universe.</span></p><p><span>It asks me not to cry,</span><span>It asks me to feel.</span><span>It has no answers to my questions</span><span>But asks me to take part.</span></p><p><span>It says it’s cold here without me,</span><span>It says just a little longer now,</span><span>It asks me to sleep and endure and feel.</span><span>And I cannot tell it no.</span></p></div>
+</article>
+<article id="s5">
+<div class="meta"><b></b>2014 · mysticism and esoterica</div>
+<h2>To the Lout in the Queue</h2>
+<div class="rec" data-src="/audio/stihi-hamu.mp3"><button aria-label="Listen" class="pl"><svg class="pp" viewbox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg><svg class="pa" viewbox="0 0 24 24"><path d="M7 5h4v14H7zM13 5h4v14h-4z"></path></svg></button><span class="tl">Read by the author in Russian</span><span class="bar"><i></i></span><span class="tm">0:29</span></div>
+<div class="poem"><p><span>When I was swept into the mountains</span><span>And a force raised me above the ground</span><span>I could hear you all like a television</span><span>But you blotted out the very thing itself</span></p><p><span>There’s silence there! And the sounds of the universe</span><span>Yet here you are dragging me back</span><span>Oh children, cruel children,</span><span>What for…?</span></p><p><span>You reach for what</span><span>You ought to run from.</span><span>You won’t bear it</span><span>Or you’ll be changed.</span></p><p><span>You’re so afraid of losing yourselves,</span><span>So innocently forgetting</span><span>That all you are is a permutation</span><span>Of constant parameters.</span></p><p><span>You forgot to grow a soul.</span></p></div>
+</article>
+<footer>Maria · poetry</footer>
+<script>
+const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+let playing = null;
+document.querySelectorAll('.rec').forEach(r => {
+  const a = new Audio();
+  a.preload = 'none';
+  const bar = r.querySelector('.bar'), fill = bar.querySelector('i'), tm = r.querySelector('.tm'), total = tm.textContent;
+  r.querySelector('.pl').onclick = () => {
+    if (!a.src) a.src = r.dataset.src;
+    if (a.paused) { if (playing && playing !== a) playing.pause(); a.play(); playing = a; } else a.pause();
+  };
+  a.onplay = () => r.classList.add('on');
+  a.onpause = () => r.classList.remove('on');
+  a.ontimeupdate = () => { if (a.duration) { fill.style.width = a.currentTime / a.duration * 100 + '%'; tm.textContent = fmt(a.currentTime) + ' / ' + total; } };
+  a.onended = () => { fill.style.width = '0'; tm.textContent = total; };
+  bar.onclick = e => {
+    if (!a.src) a.src = r.dataset.src;
+    const k = (e.clientX - bar.getBoundingClientRect().left) / bar.clientWidth;
+    const go = () => { a.currentTime = k * a.duration; if (a.paused) { if (playing && playing !== a) playing.pause(); a.play(); playing = a; } };
+    if (a.duration) go();
+    else { a.addEventListener('loadedmetadata', go, {once: true}); a.load(); }
+  };
+});
+</script>
+</body>
+</html>

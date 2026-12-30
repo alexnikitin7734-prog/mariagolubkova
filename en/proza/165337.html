@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Transmutation — Maria</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f0ea;--ink:#1c1a17;--muted:#7a746b;--line:#dcd6cc;--dot:#e0402f;--card:#fbf9f5;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Manrope',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{max-width:1240px;margin:0 auto;padding:28px 48px 0;font-size:13px}
+.top a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.top a:hover{color:var(--ink)}
+.top svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hero{max-width:1240px;margin:0 auto;padding:72px 48px 0}
+.hero h1{font:500 clamp(52px,8vw,112px)/.92 var(--serif);letter-spacing:-.02em;text-wrap:balance}
+.hero h1 i{width:.15em;height:.15em;border-radius:50%;background:var(--dot);display:inline-block;margin-left:.06em}
+.hero p{max-width:58ch;color:var(--muted);margin-top:22px;text-wrap:pretty}
+.list{max-width:1240px;margin:56px auto 0;padding:0 48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s}
+.card:hover{border-color:var(--ink)}
+.card .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.card h2{font:500 30px/1.05 var(--serif);text-wrap:balance}
+.card p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.card .more{margin-top:auto;font-size:13px;font-weight:500}
+.age{font:600 11px/1 var(--sans);letter-spacing:0;padding:4px 6px;border:1px solid currentColor;border-radius:4px}
+.age.a18{color:var(--dot)}
+footer{max-width:1240px;margin:120px auto 0;padding:32px 48px 48px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.read{max-width:816px;margin:0 auto;padding:0 48px}
+.read .toc{margin:40px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.read .toc a{padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;text-decoration:none;color:var(--muted)}
+.read .toc a:hover{color:var(--ink);background:var(--card)}
+.read h2{font:500 36px/1.1 var(--serif);margin:80px 0 28px}
+.read .txt p{font:400 20px/1.6 var(--serif);margin-bottom:.9em;text-wrap:pretty}
+.gate{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;padding:24px;text-align:center}
+.gate.on{display:grid}
+.gate b{font:500 64px/1 var(--serif);color:var(--dot)}
+.gate p{max-width:40ch;margin:18px auto 26px;color:var(--muted)}
+.gate button{font:600 14px var(--sans);padding:12px 22px;border-radius:999px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin:0 6px 10px}
+.gate button+button{background:none;color:var(--ink);border:1px solid var(--line)}
+@media (max-width:900px){
+  .top{padding:20px 16px 0}.hero{padding:44px 16px 0}
+  .list{grid-template-columns:1fr;padding:0 16px;margin-top:40px}
+  .read{padding:0 16px}.read .txt p{font-size:18px}
+  footer{padding:28px 16px 40px;margin-top:80px}
+}
+@media (min-width:901px){.list.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:901px) and (max-width:1100px){.list.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero.narrow{max-width:816px}
+.sh{max-width:1240px;margin:72px auto 0;padding:0 48px;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.sh h2{font:500 40px/1.05 var(--serif)}
+.sh span{color:var(--muted);font-size:14px}
+.season{max-width:1240px;margin:28px auto 0;padding:0 48px;list-style:none}
+.season li:first-child a{border-top:1px solid var(--line)}
+.season a{display:grid;grid-template-columns:72px minmax(0,1fr) minmax(0,1.4fr) auto;gap:24px;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .3s}
+.season a:hover{background:var(--card)}
+.season b{font:500 44px/1 var(--serif);color:var(--dot)}
+.season h3{font:500 28px/1.1 var(--serif);text-wrap:balance}
+.season p{color:var(--muted);font-size:14px;text-wrap:pretty}
+.season .meta{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;gap:10px;align-items:center;white-space:nowrap}
+.list.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.list.one{grid-template-columns:1fr}
+.sh.sub{margin-top:48px}
+.sh.sub h2{font-size:30px}
+.cap{max-width:1240px;margin:20px auto 0;padding:0 48px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.season{margin-top:12px}
+.list.after{margin-top:28px}
+.part{max-width:816px;margin:20px auto 0;padding:0 48px;font-size:14px;color:var(--muted)}
+.part a{color:var(--ink)}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:80px;padding-top:24px;border-top:1px solid var(--line)}
+.pn a{text-decoration:none;font:500 22px/1.2 var(--serif);color:var(--ink)}
+.pn a span{display:block;font:400 12px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.pn a+a{text-align:right;margin-left:auto}
+@media (max-width:900px){
+  .sh,.season,.part,.cap{padding:0 16px}.sh{margin-top:48px}.sh h2{font-size:32px}
+  .season a{grid-template-columns:44px minmax(0,1fr);gap:6px 14px}
+  .season b{font-size:32px;grid-row:span 3}
+  .list.two{grid-template-columns:1fr}
+}
+@media(max-width:480px){.hero.narrow h1{font-size:min(52px,12.5vw)}}
+</style>
+<link rel="stylesheet" href="/language.css">
+<script defer src="/language.js"></script>
+</head>
+<body>
+<a class="language" lang="ru" hreflang="ru" aria-label="Русский" href="/proza/165337.html">RU</a>
+
+<div class="top"><a href="../proza.html"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>Fiction</a></div>
+<header class="hero narrow"><h1>Transmutation<i></i></h1><p>Original fiction · Thriller · Short story · 2022 &nbsp;<span class="age">12+</span></p><p>Any ordinary morning on any ordinary day could be your last.</p></header>
+<main class="read"><div style="height:56px"></div><div class="txt">
+<p>Lesya burst out of the bathroom wearing nothing but a towel.</p>
+<p>“Ewww! Lesya-a-a! Will you please stop doing that!” begged Maxim, Max to his friends, turning away and making a great show of shielding his eyes with one hand.</p>
+<p>Lesya laughed as she tore down the hall like a small tornado.</p>
+<p>“Sorry, but I’m running late…”</p>
+<p>“I gathered,” Max grumbled. He went into her room and began rummaging through the heap of clothes dumped in the armchair in search of her dressing gown. He spotted the bright floral belt and gave a cry of triumph as he tugged it free. “Has anyone ever told you you’re an absolute slob?” he asked rhetorically, trying to ease the dressing gown out without bringing the whole tangled mountain of clothes crashing to the floor.</p>
+<p>“Pig,” Lesya muttered, hurtling into the room. A comb dangled from a lock of hair wound round its teeth. “You haven’t seen my hairdryer, have you?” With one hand she was turning over every sizeable object on the nearest horizontal surfaces. In the other she clutched a frankfurter, taking a bite now and then.</p>
+<p>“What would I want with your hairdryer?” Max asked irritably, handing his sister the dressing gown.</p>
+<p>She was forever losing things and in her opinion it was always her little brother’s fault. Presumably in her world he was supposed to get a kick out of watching her dash about endlessly looking for things. He didn’t.</p>
+<p>Maxim was neat and meticulous, and the chaos Lesya generated around her genuinely baffled him. Living together was hard on them both. But what choice did they have? Two newcomers from a tiny town in the back of beyond, they stood a better chance together in this big cold city.</p>
+<p>“Maybe you ate it…” Lesya muttered.</p>
+<p>She turned over a few books and bags of indeterminate contents one more time, then gave up for good when she realised that at this rate she’d definitely be late for work.</p>
+<p>“Damn it! Why does this always happen to me? Stupid bloody Murphy’s La-a-aw!” She was practically whimpering.</p>
+<p>“It’s because you get in such a flap,” Max reasoned calmly, leaning against the doorframe and watching his sister dart about. “If you’d just calm down… slow down… and try to remember when and where you last saw that hairdryer…”</p>
+<p>“Sometimes I think one of us is adopted,” she muttered.</p>
+<p>“Ha! Just… ha bloody ha!” Max pulled a face. Then, quite suddenly serious, he asked, “Which one?”</p>
+<p>“Well, judging by the fact that Mum washes the floor every single day…” Lesya lowered her voice, drawing out the last words in a stage whisper. “It’s oooobviously meeee!”</p>
+<p>Max grinned. Of course he knew she was joking. He was the spitting image of their father as a young man, and Lesya was practically a photocopy of their mother.</p>
+<p>Meanwhile Lesya had rummaged through the wardrobe, the armchair and a peculiar canvas bag, and disappeared into the bathroom with an armful of clothes.</p>
+<p>A couple of minutes later she shot out again fully dressed, touching up her lipstick as she went. She’d twisted her damp hair into a low bun.</p>
+<p>“You’re going out with wet hair?” Max was appalled.</p>
+<p>“What are my options?” she asked glumly, covering her head with a patterned scarf.</p>
+<p>“You’ll get ill!”</p>
+<p>“Don’t jinx it!” Lesya snapped. She put on her short sheepskin coat, kissed Max on the nose and fluttered away.</p>
+<p>“Women!” Max grumbled, wiping a smear of lipstick off his nose. It smelt of something waxy and perfumed.</p>
+<p>Max himself didn’t have to be at uni until the second lecture, so he could take his time and enjoy getting ready.</p>
+<p>They rented a shoebox of a flat on the outskirts of the city. The metro was always crowded in the mornings. Their stop was a few stations down the line and by the time the train reached them it was packed. Sometimes it was so bad you couldn’t wedge yourself into a carriage at all and had to let two or three trains go by. At first Max couldn’t get his head round the sheer number of people. Or the pace of a city where you couldn’t move at any speed other than flat out, let alone stop and look around, admire the architecture, say. Someone was bound to fall over you and then swear at you for good measure.</p>
+<p>By now Max was used to it. It was odd, this urge people had to be in the same place at the same time… But then he’d come here from somewhere else himself. Who was he to complain?</p>
+<p>Whenever he could skip the first lecture the crowds were thinner, and sometimes he even got a seat. Today, too, Max got on the first train without any trouble. There were even fewer people than usual, though. Max shook his head in surprise as he looked around. It was one of the new trains, with all the carriages joined together into a single long tunnel. On a straight stretch of track you could see practically the entire length of the train from any one carriage. It was like looking at a light through a long pipe with little bugs crawling along the sides.</p>
+<p>Right now the train was a third full at best. For a second Max wondered if he’d got his days mixed up. Was it the weekend? But Lesya had gone to work… He fished his phone out of his pocket to check the date, just in case.</p>
+<p>No, all present and correct. Thursday.</p>
+<p>Max shrugged. So it was quiet. Maybe they’d put on extra trains…</p>
+<p>A passenger went past, weaving oddly from side to side.</p>
+<p>Since he had his phone out, Max thought he might as well put a video on. He had a good twenty minutes to kill. But there was no internet. Even his mobile signal was behaving strangely. The bars kept disappearing, then popping up again for a moment, winking cheerfully at him.</p>
+<p>A few more people went past towards the front of the train.</p>
+<p>Max tried connecting to the Wi-Fi. No signal there either. Fine. He could listen to the tracks in his library, all of which he knew by heart and was heartily sick of.</p>
+<p>More people filed past, brushing against Max’s knee. Where were they all going? Max looked up.</p>
+<p>A small crowd had gathered at the front of the train. What, do they all need exactly the same exit to change lines? Max wondered. Come to think of it, what station were they at? Distracted by his phone, he’d lost track of the stops.</p>
+<p>The electronic display showing the stations was dead.</p>
+<p>Just then the train shot out of the tunnel and hurtled straight through a station without slowing down.</p>
+<p>Right.</p>
+<p>What was going on?</p>
+<p>Max jumped to his feet and yanked out his earbuds. Apart from the familiar roar of the metro, the carriage was silent. No announcements over the PA. Not even the sound of people talking. A handful of his fellow passengers sat staring blankly at their phones or dozing with their eyes closed.</p>
+<p>A little calmer now, even smiling at his own moment of panic, Max looked at the crowd up ahead again. He decided to go and join them. There was still a faint, nagging itch somewhere in his chest, a sense that something was wrong. He walked down the carriage swaying from side to side. The train seemed to be going awfully fast.</p>
+<p>The crowd ahead looked calm. Nobody was panicking. Nobody even seemed to be talking. Max had almost put his mind at rest. Maybe they were doing repairs at that station? The driver had made an announcement and Max hadn’t heard it over his music? Or maybe there was something wrong with the doors and you could only get out through the front carriage…</p>
+<p>The train began to slow and drew into a station. Halfway down the platform it stopped and the doors opened.</p>
+<p>That was it! Something was wrong with the train! Half of it was still in the tunnel. The crowd in the front carriage began to spill out onto the platform. All the other passengers who’d been sitting minding their own business started looking around in surprise, trying to work out what was going on. Max kept moving forward, intending to follow the majority and get off the faulty train.</p>
+<p>When he stepped onto the platform he saw the tail end of another train just ahead of theirs. It stood empty, lights on, doors open.</p>
+<p>The door of their driver’s cab opened and a bloke barely older than Max stepped out.</p>
+<p>“Hey, excuse me! What happened?” Max called to him.</p>
+<p>The driver walked straight past without a word or a backward glance.</p>
+<p>Bewildered passengers were emerging from the carriage.</p>
+<p>“What’s happened?” somebody asked.</p>
+<p>Max shrugged.</p>
+<p>“I don’t know. But the driver’s gone…”</p>
+<p>“What the bloody hell?!” a balding man was raging.</p>
+<p>Max had no desire to stand around guessing, so he turned and went the way the crowd from the train had gone, with the driver following behind.</p>
+<p>Only when he reached the middle of the platform did he realise there were empty trains on the opposite track too. The station was practically deserted. Max decided the whole metro system must have ground to a halt and he’d have to get to uni by bus. Stepping onto the moving escalator, he got his phone out to plan an alternative route. Still no internet. Max restarted his phone.</p>
+<p>A line of people began to rise up the escalator next to his, also going up.</p>
+<p>“Hey!” Max tried to get someone’s attention. Anyone’s. “What’s going on? He-e-ey!”</p>
+<p>Nobody so much as turned their head.</p>
+<p>“What the hell…?” Max muttered under his breath. He felt like throwing something at the people gliding past, just to shake them out of it.</p>
+<p>Meanwhile his phone had restarted and picked up a weak signal. With a strange knot of apprehension tightening inside him, Max tapped Lesya’s number.</p>
+<p>He listened to the long ringing tone… She didn’t pick up.</p>
+<p>Everyone had reached the top now and Max was alone again on the entire escalator. The attendant’s booth was empty. No security staff at the doors of the station. Nobody handing out newspapers, nobody coming down into the metro, nobody behind the ticket windows.</p>
+<p>Some sort of disaster? War?..</p>
+<p>Max broke into a run, wishing he’d tagged along with the people who’d overtaken him on the escalator. They’d looked calm and collected. It struck Max now that they must know something.</p>
+<p>He’d never been to this station before. The pedestrian subway branched off in so many directions he hesitated, unsure which way to run. Stalls and kiosks lined the walls, all deserted now, some with their doors wide open.</p>
+<p>Max took the first turning where he could see a dim patch of daylight up ahead. Just above him, at street level, a bleak grey winter morning awaited.</p>
+<p>Bursting out onto the street, Max tried to steady his breathing. Easier said than done. Panic welled up from somewhere deep inside him, rose like nausea in his throat, chilled the hair at the back of his neck with sweat and made his heart labour to pump the blood through it. Max could actually feel each almost painful contraction of his heart, feel the pressure of the blood pulsing against the walls of his veins.</p>
+<p>To his wild relief, things looked more or less normal above ground. In the distance he could make out a crowd in one of the streets. Little streams of people poured into it from all sides. And all of them were heading somewhere with a great sense of purpose.</p>
+<p>Empty buses and abandoned cars lined the roads.</p>
+<p>Was this what a revolution looked like?..</p>
+<p>Max checked his watch. Revolution or no revolution, nobody had cancelled his lecture. He looked around, trying to work out which way the city centre was. The plan was simple. Get on a bus and ask the driver for the best way to get to uni.</p>
+<p>Max walked over to a stop where, by his reckoning, the buses should be going his way. An old lady sat on the bench, fingers clamped round the handle of a bulging shopping trolley.</p>
+<p>“Excuse me!” Max addressed the old lady. “Do the buses here go into the centre?”</p>
+<p>“Eh?” said the old lady. “Speak up, love!”</p>
+<p>“I said, can I get into the centre from here?” Max bellowed.</p>
+<p>“You can, my dear, you can.” The old lady nodded.</p>
+<p>“And, um…” Max was already sorry he’d started. “Do you happen to know where everybody’s going?” He waved a hand towards the crowd.</p>
+<p>“No idea, love. Been walking all morning, they have. On and on and on…”</p>
+<p>Max had a sinking feeling.</p>
+<p>“Been a while since the last bus, has it?”</p>
+<p>“Whatever do you mean?” came the old lady’s puzzling reply. “Look how many’s come along. Only they’ve all stayed put. Been waiting here an hour and a half now, I reckon.”</p>
+<p>“I… I see. Thank you,” Max muttered, dismayed.</p>
+<p>So what now? Apparently there was no point waiting for a bus. Come to that, was there any point going to uni? If this crap was going on everywhere…</p>
+<p>An idea struck him. He pulled out his phone and noticed the mobile data icon was back. He tried several people on his course. Nobody answered. Then he rang Pasha and the line came to life.</p>
+<p>“Hey, Pash! You coming to calculus today? What, you’re ill? So you’re at home? O-okay… No, nothing… I’m on my way in and there’s something up with the transport here. Well, all right, see you. Get well soon.”</p>
+<p>Max hung up and called Lesya. Again she didn’t pick up. What if she’d got stuck somewhere on the way too?..</p>
+<p>Max opened the app that showed him the location of his sister’s phone on a map. The phone was in the city centre, some way from where Lesya worked.</p>
+<p>Max swore. Why the hell wasn’t she answering?!</p>
+<p>He pulled up the news on his phone.</p>
+<p>“Several flights forced to land early. Why didn’t the planes reach their destinations?”</p>
+<p>“Disruption to essential city services.”</p>
+<p>“Massive tailback on expressway.”</p>
+<p>Max scrolled down to the comments on the expressway story. There weren’t many, but still.</p>
+<p>“What’s going on?” one bewildered commenter wanted to know. “I’m in this traffic jam. People are just getting out of their cars and walking off somewhere. I saw a couple walk away and leave a little kid in the car! They’ve been gone forty minutes now. Can’t get through to the ambulance service, the police, emergency services, anybody…”</p>
+<p>“I’m in hospital. Only people left here are the ones who can’t get out of bed. All the staff have gone off somewhere…”</p>
+<p>“I’m in the centre. There’s a crowd heading for the stadium. I saw a police officer trying to stop people and ask what was happening. They all walked straight past without a word. When he tried to hold one bloke back, the guy just knocked him out cold with one punch. And get this. When the officer went down, nobody even stopped. People kept walking past, stepping on his leg…”</p>
+<p>Max felt the hairs stir on the back of his neck. This was insane, some kind of prank! It couldn’t actually be happening!</p>
+<p>What was he supposed to do now? Something was happening. Something terrifying and beyond his comprehension. Max could distinctly feel goosebumps chasing each other across his skin. He’d be lying if he said he wasn’t scared out of his wits. Worst of all was the uncertainty. The distinct sense that everything happening around him was wrong, unreal even, and at the same time he hadn’t the faintest idea what to do about it. Run somewhere? Save someone? Hide? Or should he be trying to help?..</p>
+<p>His head ached from the strain of his thoughts chasing each other round and round in circles. What should he do? Go home? Look for Lesya? Try to get to uni? Go to the police?..</p>
+<p>Now there was an idea!</p>
+<p>Max opened his maps app to look for the nearest police station. While he was at it he checked Lesya’s location again. It had changed. Damn it, so she was on the move and she certainly wasn’t heading for work. Max called his sister again. Still no answer.</p>
+<p>The police station lay in the direction the crowd had taken. So be it, Max thought. He’d go there and try to find out what the hell was going on.</p>
+<p>The streets were practically deserted. A car went by once in a blue moon. No pedestrians. Once, a balcony door closed on the second floor of a building across the street. Far ahead now, Max caught sight of the tail end of the retreating crowd and quickened his pace.</p>
+<p>He still hadn’t caught up with them when he finally reached the police station. He had to turn off the main road into a side street and go a little way into a maze of courtyards. There wasn’t a soul about the place. Max couldn’t even get in. The security desk at the entrance was deserted and the heavy iron door wouldn’t budge. Either they’re all out to lunch, Max thought wearily, or things are really bad. He glanced at his phone. Ten in the morning. Right. So much for lunch.</p>
+<p>He rattled the door. Gently at first, then harder and harder. He called out to the officers, politely at first, then louder and louder. By the end he was screaming at the top of his lungs, holding nothing back, pouring all his panic and helplessness into that scream. No response. Everything was still, as still as death.</p>
+<p>Max walked briskly back to the main road and set off after the crowd as fast as he could, breaking into a run now and then. Every so often he glanced at his phone to track the movement of his sister’s dot on the map. Lesya seemed to be heading further into the centre and, judging by her speed, she was on foot.</p>
+<p>With every step the anxiety in Max’s chest grew, along with the dull ache of knowing how powerless he was. Every breath, every beat of his heart carrying blood and oxygen through his veins sent the endless merry-go-round of a single panicked thought spinning faster. What do I do? It pulsed painfully in his brain, faster and shriller, biting into his mind, boring into it like a red-hot spike.</p>
+<p>Max needed a goal, something definite in this world of cotton wool thick with anxious uncertainty.</p>
+<p>Beyond the general sense of dread, the one thing he felt most keenly was fear for his sister. So Max decided to try to find Lesya. A phone’s location data was hardly a precision instrument, but at least he could narrow the search down to a neighbourhood.</p>
+<p>His mind made up, Max resumed his pursuit of the ever-elusive crowd.</p>
+<p>After a stretch of brisk walking he caught up with them and at last got a good look. Something was off. They all walked at a steady pace, neither overtaking nor bumping into one another, yet very, very close together. The way a group of old friends might walk.</p>
+<p>Nobody spoke. Nobody looked around. Nobody smoked. They seemed utterly indifferent to everything that was going on.</p>
+<p>Max ran to draw level with them. A scrawny lad was bringing up the rear and Max decided to talk to him.</p>
+<p>“Excuse me!” No reaction. “Hey, hi!” Maxim said more loudly. Nobody around him took the slightest notice. He had the strangest feeling that he was quite alone, that there was nobody there at all.</p>
+<p>Max reached out and gave the lad’s elbow a little shake, tugging him gently towards him. The lad’s body turned, though his head stayed facing straight ahead. He didn’t look round, didn’t look at Max. He showed no reaction whatsoever, as though he hadn’t even noticed the interruption.</p>
+<p>“Hey! What the fuck?!” Panic was turning to anger.</p>
+<p>Max gave the lad’s elbow such a yank that he stumbled to a halt. A blank, indifferent gaze slid over Max. There was absolutely nothing in it. No surprise, no anger, not a single living human emotion.</p>
+<p>The lad flung his arms up, shaking off Max’s hand. Once he’d freed himself he turned and went after the crowd, as silent as ever.</p>
+<p>“Wait! What’s happening?!” Max pleaded helplessly.</p>
+<p>Now he trudged along at the back of the crowd, head hanging, turning over what had just happened.</p>
+<p>He made several more attempts to strike up a conversation, picking out men and women of different ages. All in vain. They all had that glassy stare and they all seemed to look right through Max.</p>
+<p>One older man even gave Max a rough shove when he’d worked himself into a frenzy shaking him. But even that was oddly impersonal, almost automatic.</p>
+<p>In the end Max gave up trying to rouse anyone in the crowd and simply walked, following his sister’s progress on his phone. She was somewhere nearby. And deep down Max clung to the faint hope that they were all going to the same place.</p>
+<p>They walked in complete silence for quite a long time. Occasionally more silent pedestrians joined the crowd. Max kept looking around for normal people, as he’d privately labelled them. People like the old lady or his fellow passengers on the metro.</p>
+<p>The stadium loomed ahead. At one point the road curved in such a way that from the crest of a rise Max could see several entrances. The crowd ahead was slowly being drawn inside.</p>
+<p>When he reached the entrance Max noticed a small group standing off to one side. They seemed to be behaving normally. One of them even had a phone to his ear and appeared to be talking to someone. Heartened, Max peeled away from the crowd and went over to them.</p>
+<p>“What’s going on?” he asked without preamble. “Are you normal?”</p>
+<p>A man gave a mirthless chuckle.</p>
+<p>“We’re normal, we’re normal. Take it easy, kid.”</p>
+<p>“What’s that?” Max asked, pointing to the crowd. “Why are they like that?”</p>
+<p>The man shrugged.</p>
+<p>“We don’t know a hell of a lot. Sergei over there got a black eye for his trouble.” He nodded at a balding man with a bruise covering half his face.</p>
+<p>“How?”</p>
+<p>“His wife… turned into one of those zombies. Well, he tried to get her out of there. The whole lot of them jumped him. Gave him a bit of a kicking. Miracle they didn’t trample him to death!”</p>
+<p>“Zombies?” That was the only word Max had picked up from the man’s account.</p>
+<p>“None of them’s in their right mind. But try dragging one of them away and the others come charging in to get them back. They’re like robots. Like they aren’t real… Zombies!”</p>
+<p>“Don’t look much like zombies to me,” a younger man put in.</p>
+<p>“And I suppose you’re an expert,” the first man snapped.</p>
+<p>“Know a damn sight more about it than you do!” the other shot back. “Some kind of gas, I’m telling you. They’re high as kites. Either this is the start of an attack by the Yanks or our lot have screwed something up…”</p>
+<p>“What Yanks?!” The first man was warming to the argument. “If it was them we’d have missiles flying back and forth by now.”</p>
+<p>“Well, maybe the bloody Brits, then. I’m not married to the idea,” the second conceded. “The Anglo-Saxons have had it in for us for ages…”</p>
+<p>“Who’d bother with us?” the first countered. Max was sinking deeper into despair as he realised the people around him were every bit as lost as he was.</p>
+<p>“Well, what do you think it is, then?” the second man finally asked, scowling.</p>
+<p>“Some kind of virus! Or UFOs. Aliens, I mean.”</p>
+<p>“Pfft! So how come we’re normal?”</p>
+<p>“Immunity.”</p>
+<p>“What are we supposed to do now, though?” Max ventured.</p>
+<p>Both men looked at him and their faces fell in unison.</p>
+<p>“Wait,” said the first. “With any luck we’ll hear from the government.”</p>
+<p>The second shrugged.</p>
+<p>“Maybe we should stock up on stuff? Like in the films. Look, the shops are all open and there’s nobody in them.”</p>
+<p>“That’s called looting,” the first man growled.</p>
+<p>“What if I’m starving to death?” The second man took up the argument with relish.</p>
+<p>Max backed slowly away. Nobody knew anything. All he could do was wait.</p>
+<p>He looked at the stadium. The entire crowd had disappeared through the doors. Now and then one more silent figure slipped inside.</p>
+<p>Max took out his phone and couldn’t believe his eyes. Lesya was five hundred metres away. An uncomfortable suspicion dawned on him. She was in the stadium!</p>
+<p>There was a slim chance she was looking for him, but if he was honest with himself, Max suspected she was in that silent crowd, as mute and as meek as the rest of them.</p>
+<p>He strode purposefully towards the stadium.</p>
+<p>When he went in, the ground-floor lobby was empty. A door slammed somewhere up ahead. Max thought he could hear a sort of hum, a barely perceptible vibration in the air. He had the strangest sensation that the air had thickened into jelly and was quivering now with a fine, springy tremor. The feeling was so vivid that Max actually shook his head to dispel the illusion.</p>
+<p>Max went up to the nearest door to the stands, opened it a crack and peered in. He was met with a close-up view of several backs. He couldn’t quite tell why people were standing right by the door. Had they simply not had time to move on yet, or was the stadium already full to bursting?</p>
+<p>The strange hum seemed louder now. He could feel it more distinctly. He was just debating whether to squeeze past and make his way further into the stadium to see if he could get some idea of what was going on when a man turned round. His pale, glassy eyes came to rest on Max. No flicker of emotion crossed the man’s face. Nothing disturbed the set of his features. The face was empty and somehow unnatural, like a rigid mask.</p>
+<p>The man opened his mouth and out came a strange, hoarse, terribly loud sound. A curious cry, deafening and unpleasant, yet as pure as an eighth note in the scale. The nearest thing to it was a loud guttural “Ghhhyyyy” on the outbreath.</p>
+<p>Max recoiled, slammed the door behind him and ran. The fear that they’d come after him drove him on, faster and faster. Over the pounding of blood in his ears and his own frantic breathing he’d have been hard put to hear anything at all, but behind him all seemed quiet.</p>
+<p>He tried the handle of every door he passed. At last an inconspicuous staff door gave way and Max stumbled out onto a small landing. He slammed the door shut, braced his back against it and tried to catch his breath.</p>
+<p>Apparently nobody was following him.</p>
+<p>Max could feel his heart beating somewhere in his throat. He took a few deep breaths, in and out, to steady his breathing. But his breath refused to settle. Against his will he kept taking tiny, shallow, rhythmic breaths that brought him very little relief.</p>
+<p>After a while, when he’d recovered a little, Max started up the stairs.</p>
+<p>His plan was to get right up to the top somewhere, slip into the arena unseen and survey the scene. He had a vague idea there must be some sort of rigging for the lights and sound equipment just under the roof. That was where he wanted to be.</p>
+<p>Max counted four floors. The last two flights seemed disproportionately long compared with the others. On the final landing there was a door which, no matter how hard he tugged or shoved it with his shoulder, proved to be securely locked. Swearing, he gave the stubborn door one last kick and went down a floor. Here a tin full of cigarette ends stood by the door and a sheet of newspaper folded several times over stuck out between the door and the frame. With an inward whoop of delight Max took a firm grip on the handle.</p>
+<p>He eased the door open, silently praying it wouldn’t creak. The threat he felt from these people and their strange behaviour was quite tangible now. He stuck his head through the gap and made sure nobody was lurking anywhere in sight. Once through, he pulled the door carefully to behind him with a soft click.</p>
+<p>He moved slowly along the corridor, ears pricked for any suspicious rustle, freezing every so often to hold his breath and listen. Max looked around for something he could use as a weapon. He had no particular desire to hit anyone, but he hoped he’d feel better armed. Unfortunately there was nothing to hand. Not so much as a lousy mop.</p>
+<p>At first he peered cautiously into the offices whose countless doors lined the corridor to his left. So far there were no doors on the right, which Max suspected was where the arena itself lay. The corridor began to curve gently and at last a door appeared in the right-hand wall. Locked.</p>
+<p>Max swore. He ran on, but there were no more doors. He felt he’d been running for ever and would soon have done a complete circuit of the stadium. He went back to the locked door.</p>
+<p>He shoved it with his shoulder, tried kicking it in. No use. Max ducked into the nearest office to find something that would help him break down the door. A wild thought flitted through the back of his mind. What if he was hallucinating all these strange people and everything was actually fine? They’d have him up for breaking and entering, or vandalism. Lesya would be horrified…</p>
+<p>Max shook his head to clear it of useless thoughts. He was about to leave when, turning towards the door, he spotted a fire extinguisher hanging on the wall. Delighted, he lifted it off its bracket. It was heavy. Just what he needed.</p>
+<p>Back at the locked door, Max began hammering at the handle with the base of the extinguisher. It proved trickier than he’d expected. The extinguisher kept slipping out of his hands. He had a terribly awkward grip on the top of it, afraid he’d catch or press the wrong thing and set off an eruption of foam or powder. Max wasn’t even sure what kind of extinguisher he’d got hold of.</p>
+<p>Still he kept pounding the handle, hoping to work the lock cylinder loose. Another blow and the handle flew off and rolled across the floor with a metallic clatter. Max pushed the door. It still wouldn’t budge. He started throwing his shoulder against it. He thought he felt it give a fraction and, encouraged, redoubled his efforts.</p>
+<p>Suddenly the door flew open and hit the wall with a tremendous bang. His momentum carried him stumbling onto a narrow catwalk surrounded by suspended metal rigging. He’d made it to the service level under the stadium roof. Through gaps in the structure he could see everything below. The football pitch was packed with people, the stands filled to capacity too. The whole living sea was in constant motion. Everyone seemed to be moving to a common beat. Max could clearly make out concentric circles expanding and contracting in the movement of the crowd, the whorls of intricate spirals. And that hum!</p>
+<p>He could really feel it now. It made the air and the walls vibrate, brought his arms out in goosebumps and stood the fine hairs on end. There was nothing steady about the hum. It pulsed, swelling in power, then folding in on itself until it was barely there.</p>
+<p>Max gripped the metal railing convulsively and tried to catch his breath and gather his thoughts. Right, he’d got where he wanted to be. Now what? He checked the app on his phone. Lesya was definitely here.</p>
+<p>But how was he going to find her? Max was afraid to go down and wander about in the crowd. Clearly they’d recognise him as an outsider now. But something else bothered him more.</p>
+<p>What the hell was going on?!</p>
+<p>Everybody seemed out of it, the whole crowd in a trance. Yet he had the distinct impression that they were acting in concert, that every one of them knew exactly what to do. As if they’d all been handed instructions beforehand, learnt them by heart and were now carrying them out.</p>
+<p>Something was happening down below. Max peered closer. A wave of movement travelled outwards from the centre of the pitch towards the stands. People were sitting down right where they were, crossing their legs beneath them. The hum ceased. Only the rustle of clothes creasing as people sat down carried through the ominous silence.</p>
+<p>In that mass of people, in all that apparent chaos, he could discern a certain order. The people seemed to be arranged in concentric circles around some central point. The pattern held with absolute precision all the way out from the middle of the pitch to the stands.</p>
+<p>Once more the entire gathering stirred. Every person was rocking back and forth now, all in the same rhythm. At some point the movement changed and living patterns and intricate designs began to creep across the pitch. It was as though a choreographer had worked out this peculiar dance in advance.</p>
+<p>The eerie hum resumed too, and now it was clear that the crowd was producing it. Each person was humming at some low frequency and together they generated a vibration he could feel quite distinctly. Max shivered involuntarily.</p>
+<p>The tempo of the movement below kept building and the hum grew more piercing. Max suddenly remembered a film he’d seen recently about a cult. In that film too, people gathered together and did strange things. Sang strangely, danced strangely…</p>
+<p>Suddenly it all stopped. The people stopped moving and sat bolt upright. The sound cut out so abruptly that silence rang in his ears. Max thought his own breathing was so loud the others would hear him.</p>
+<p>Slowly a sound began to build. At first it was something indistinct on the very edge of hearing, but gradually it gathered strength and opened out into a loud, piercing whistle on a single note. Max couldn’t tell where it came from. It seemed to be everywhere at once.</p>
+<p>The sound was vaguely familiar. Max had that unpleasant feeling you get when there’s a tune running round your head but you can’t quite catch hold of it and remember how it goes. Just like that, he couldn’t pin down what it was about the sound that he recognised. It unsettled and irritated him.</p>
+<p>His head began to ache. The louder the sound grew, the worse the throbbing pain became. All at once Max felt very ill indeed. On top of the heaviness all over and the lump in his throat, Max began to feel his skin. It was as though he’d suddenly become aware that he possessed this organ and his sense of touch had sprung to life at full strength. Every cell seemed to feel the brush of his clothes, the slightest movement of air against his face. The intensity of it hurt. Max let go of the railing with a jerk, unable to stifle a low moan. The feel of cold metal under his fingers physically wounded him.</p>
+<p>He was frightened. He had no idea what to do to make himself feel better.</p>
+<p>Suddenly the crossbar of the railing in front of his eyes caught his attention. Something was very wrong with it. The sharp boundary between metal and air had blurred into an indistinct haze. Max blinked hard. The haze only thickened. The metal tube seemed to be growing thinner while the air around it was turning metallic, as if the metal were breaking up at the molecular or atomic level and flying away in tiny particles.</p>
+<p>Meanwhile the strange sound had changed, becoming a pure vibration of space itself and of every surface. It seemed to be this vibration that was making matter disintegrate, breaking it down into specks a micron across.</p>
+<p>Max’s eyes widened in horror. His mouth fell open and a rasping sound came out. He was aware of none of it.</p>
+<p>He sprang back from the rail. Something happening down on the pitch caught his eye. From all sides, translucent wisps of haze, just barely visible, stretched towards the centre. Like a many-coloured mist they wound into a spiral, drawing in the substance into which everything around him was dissolving.</p>
+<p>The people below began to sing without words, humming on a single note, and their chorus wove itself in astonishing harmony into the vibration that was unmaking matter.</p>
+<p>Max felt a coolness at his fingertips. He looked down at his hand and let out a loud, piercing scream. Before his eyes his flesh was coming apart into minute components and flying away to join the spiralling dance of all the rest of matter.</p>
+<p>That scream was the last thing to disturb the Transmuters. And once the last chance witness had been taken apart, the Great Work continued without further interruption.</p>
+</div></main>
+<footer>Maria · fiction · first published on fanfics.me</footer>
+</body>
+</html>
